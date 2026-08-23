@@ -1,0 +1,19 @@
+{
+  "name": "에픽 · 레투수 구종등급 계산기",
+  "short_name": "구종등급",
+  "description": "컴투스프로야구 레전드·에픽 투수의 구종 등급 컷을 확인하고 인게임 등급을 계산합니다.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "id": "rise-prime-pitch-grade",
+  "display": "standalone",
+  "background_color": "#0F1319",
+  "theme_color": "#0F1319",
+  "categories": ["sports", "utilities"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
