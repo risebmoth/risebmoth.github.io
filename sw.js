@@ -1,6 +1,6 @@
 /* 구종등급 계산기 — 오프라인 담당
    index.html 을 갈아끼울 때마다 아래 v1 을 v2, v3 … 로 올려주세요. */
-const V = "v1";
+const V = "v2";
 const SHELL = "shell-" + V;
 const FILES = ["./", "./index.html", "./manifest.json",
                "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png"];
