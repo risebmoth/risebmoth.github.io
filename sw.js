@@ -1,4 +1,4 @@
-const V = "v8";
+const V = "v9";
 const CACHE = "cpy-" + V;
 const ASSETS = [
   "./",
@@ -29,8 +29,9 @@ self.addEventListener("fetch", (e) => {
 
   // 페이지 요청: 네트워크 우선, 실패하면 캐시
   if (req.mode === "navigate") {
+    // 브라우저 HTTP 캐시를 건너뛰고 항상 서버에서 받아온다
     e.respondWith(
-      fetch(req)
+      fetch(req.url, { cache: "reload" })
         .then((res) => {
           const copy = res.clone();
           caches.open(CACHE).then((c) => c.put("./index.html", copy));
