@@ -1,4 +1,4 @@
-const V = "v11";
+const V = "v13";
 const CACHE = "cpy-" + V;
 const ASSETS = [
   "./",
@@ -55,3 +55,4 @@ self.addEventListener("fetch", (e) => {
     )
   );
 });
+
