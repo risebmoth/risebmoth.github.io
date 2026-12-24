@@ -411,6 +411,20 @@ table.settab .sub>span{flex:0 0 68px;font-size:10.5px;color:var(--ink-3);
   font-family:"IBM Plex Mono",monospace;font-weight:600;text-align:right}
 table.settab thead th.mine{color:var(--navy)}
 table.settab thead th.comp{color:var(--amber)}
+.gtip{position:fixed;left:12px;right:12px;bottom:14px;z-index:60;margin:0 auto;max-width:520px;
+  background:var(--panel);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 10px 30px rgba(0,0,0,.22);padding:13px 15px 12px}
+.gtip .t{margin:0 0 9px;font-size:13.5px;font-weight:700;color:var(--ink);padding-right:26px;line-height:1.4}
+.gtip .t u{text-decoration:none;font-weight:500;color:var(--ink-2)}
+.gtip .l{margin:0 0 6px;font-size:12.5px;color:var(--ink-2);display:flex;gap:9px;line-height:1.5}
+.gtip .l>span{flex:0 0 30px;font-size:10px;font-weight:700;color:var(--ink-3);
+  font-family:"IBM Plex Mono",monospace;padding-top:3px}
+.gtip .l i{font-style:normal;font-family:"IBM Plex Mono",monospace;font-weight:600;color:var(--ink)}
+.gtip .l em{display:block;font-style:normal;color:var(--amber);font-size:11.5px;margin-top:3px;
+  font-family:"IBM Plex Sans KR",sans-serif;font-weight:500}
+.gtip .x{position:absolute;top:7px;right:9px;appearance:none;border:0;background:transparent;
+  cursor:pointer;font-size:19px;line-height:1;color:var(--ink-3);padding:2px 7px}
+table.gtab td.gsel{outline:2px solid var(--navy);outline-offset:-2px}
 .glegend{margin-top:11px;font-size:11.5px;color:var(--ink-3);line-height:1.7}
 .glegend em{font-style:normal;display:inline-block;width:11px;height:11px;border-radius:3px;
   background:color-mix(in srgb, var(--amber) 22%, var(--panel));border:1px solid var(--amber);
@@ -704,8 +718,9 @@ table.settab thead th.comp{color:var(--amber)}
       <p class="lead">행은 스킬, 열은 그 스킬이 올려주는 능력치입니다. 각 행의 <b>내</b> · <b>비교</b> 버튼을 누르면
         아래 <b>내 세팅 / 비교 세팅</b>의 해당 칸에 바로 들어갑니다. 설명만 보고 싶을 때는 위 <b>도감</b>으로 넘어가세요.</p>
       <div class="gwrap"><table class="gtab" id="gTab"></table></div>
-      <p class="glegend"><em></em> 조건이 붙는 수치입니다. <b>셀에 마우스를 올리면</b> 능력치 이름과 발동 조건이 그대로 뜹니다.
-        휴대폰처럼 마우스가 없을 때는 위 <b>조건 표기</b>를 켜면 조건문이 셀 안에 펼쳐집니다.<br>
+      <div class="gtip" id="gTip" hidden></div>
+      <p class="glegend"><em></em> 조건이 붙는 수치입니다. <b>셀을 누르면</b> 능력치 이름과 발동 조건이 아래 작은 창에 뜹니다
+        (마우스를 올려도 같은 내용이 나옵니다). 모든 셀의 조건을 한눈에 보시려면 위 <b>조건 표기</b>를 켜세요.<br>
         빈 칸(·)은 그 스킬이 해당 능력치를 건드리지 않는다는 뜻입니다. 열 이름에 마우스를 올리면 전체 이름이 나옵니다.</p>
     </section>
 
@@ -1138,7 +1153,7 @@ function grid(){
   h+='</tr></thead><tbody>';
   rows.forEach(function(e){
     var inA=inSet("mine",e.i),inB=inSet("comp",e.i);
-    h+='<tr class="'+(inA?"pinA ":"")+(inB?"pinB":"")+'"><td class="gname">'+esc(e.name)+
+    h+='<tr data-nm="'+esc(e.name)+'" class="'+(inA?"pinA ":"")+(inB?"pinB":"")+'"><td class="gname">'+esc(e.name)+
        '<small>'+esc([e.grade,e.base].filter(Boolean).join(" · "))+'</small>'+
        '<div class="gacts"><button type="button" class="'+(inA?"on":"")+'" data-add="mine" data-i="'+e.i+'">내</button>'+
        '<button type="button" class="gb'+(inB?" on":"")+'" data-add="comp" data-i="'+e.i+'">비교</button></div></td>';
@@ -1146,7 +1161,51 @@ function grid(){
     h+='</tr>';
   });
   $("gTab").innerHTML=h+'</tbody>';
+  hideTip();
 }
+
+/* 셀을 눌러 조건 보기 (모바일에서 마우스오버 대체) */
+function hideTip(){
+  var t=$("gTip");if(t){t.hidden=true;t.innerHTML="";}
+  var sel=$("gTab").querySelector("td.gsel");if(sel)sel.classList.remove("gsel");
+}
+function showTip(td){
+  var prev=$("gTab").querySelector("td.gsel");
+  if(prev===td){hideTip();return;}
+  if(prev)prev.classList.remove("gsel");
+  td.classList.add("gsel");
+  var lines=(td.getAttribute("title")||"").split("\n"),ab=lines.shift()||"";
+  var nm=(td.parentNode&&td.parentNode.dataset.nm)||"";
+  var h='<button type="button" class="x" data-tipclose="1" aria-label="닫기">\u00d7</button>';
+  h+='<p class="t">'+esc(nm)+' <u>\u00b7 '+esc(ab)+'</u></p>';
+  lines.forEach(function(L){
+    var tag="",rest=L;
+    var m=L.match(/^(\uc0c1\uc2dc|\uc870\uac74)\s+([\s\S]*)$/);
+    if(m){tag=m[1];rest=m[2];}
+    var parts=rest.split("\u2190");
+    h+='<p class="l"><span>'+esc(tag)+'</span><span style="flex:1"><i>'+esc(parts[0].trim())+'</i>'+
+       (parts[1]?'<em>'+esc(parts[1].trim())+'</em>':'')+'</span></p>';
+  });
+  $("gTip").innerHTML=h;
+  $("gTip").hidden=false;
+}
+$("gTab").addEventListener("click",function(ev){
+  var t=ev.target;
+  while(t&&t!==this&&t.tagName!=="TD")t=t.parentNode;
+  if(!t||t.tagName!=="TD")return;
+  if(t.className.indexOf("gv")<0||!t.getAttribute("title")){hideTip();return;}
+  showTip(t);
+});
+document.addEventListener("click",function(ev){
+  var t=ev.target;
+  if(t&&t.dataset&&t.dataset.tipclose){hideTip();return;}
+  var n=t;
+  while(n&&n!==document.body){
+    if(n.id==="gTab"||n.id==="gTip")return;
+    n=n.parentNode;
+  }
+  hideTip();
+});
 
 function gSync(){
   var player=GS.src==="선수 고유능력",mc=GS.src==="마스터 코치";
@@ -1187,7 +1246,7 @@ $("gSrc").onchange=function(){GS.src=this.value;gSync();grid();};
 $("gCls").onchange=function(){GS.cls=this.value;grid();};
 $("gCond").onchange=function(){GS.cond=this.value;grid();};
 
-var BUILD="v10 \u00b7 2026-12-24";
+var BUILD="v11 \u00b7 2026-12-24";
 window.addEventListener("load",function(){
   var bt=$("buildTag");if(bt)bt.textContent="\ube4c\ub4dc "+BUILD;});
 
