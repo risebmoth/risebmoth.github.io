@@ -309,7 +309,7 @@ details.ref summary small{font-weight:400;font-size:12px;color:var(--ink-3);marg
   color:var(--ink-2);cursor:pointer}
 .abtog input{width:15px;height:15px;accent-color:var(--navy);margin:0}
 
-.ablist{display:flex;flex-direction:column;gap:8px;max-height:620px;overflow-y:auto;
+.ablist{display:flex;flex-direction:column;gap:8px;max-height:72vh;overflow-y:auto;
   margin:0 -4px;padding:2px 4px}
 .abrow{border:1px solid var(--line-soft);border-radius:9px;background:var(--panel-2);
   padding:11px 12px}
@@ -336,11 +336,21 @@ details.ref summary small{font-weight:400;font-size:12px;color:var(--ink-3);marg
 .abrow details summary{cursor:pointer;list-style:none;font-size:11.5px;font-weight:600;
   color:var(--ink-3);font-family:"IBM Plex Mono",monospace}
 .abrow details summary::-webkit-details-marker{display:none}
-.abrow details summary::before{content:"▸ S+ 펼치기";display:inline}
-.abrow details[open] summary::before{content:"▾ S+ 접기"}
+.abrow details summary::before{content:"▸ 원문 펼치기";display:inline}
+.abrow details[open] summary::before{content:"▾ 원문 접기"}
 .abrow details .sp{margin-top:7px;padding:9px 11px;border-left:2px solid var(--amber);
   background:var(--panel);border-radius:0 6px 6px 0;font-size:12.5px;color:var(--ink-2);line-height:1.6}
 .abempty{padding:26px 10px;text-align:center;color:var(--ink-3);font-size:13px}
+.srchead{position:sticky;top:0;z-index:1;background:var(--panel);padding:9px 2px 7px;
+  margin:8px 0 0;font-size:10.5px;letter-spacing:.11em;font-weight:700;color:var(--ink-3);
+  font-family:"IBM Plex Mono",monospace;text-transform:uppercase;
+  border-bottom:1px solid var(--line-soft);display:flex;justify-content:space-between}
+.srchead:first-child{margin-top:0}
+.srchead b{font-weight:500;letter-spacing:0;color:var(--ink-3)}
+.ablink{appearance:none;border:0;background:transparent;padding:0;margin:0;cursor:pointer;
+  font:inherit;color:inherit;border-bottom:1px dashed var(--line)}
+.ablink:hover{color:var(--navy);border-bottom-color:var(--navy)}
+.abrow .memo{margin-top:7px;font-size:11px;color:var(--ink-3);line-height:1.5}
 
 /* ====== 보기 전환 · 매트릭스 표 ====== */
 [hidden]{display:none!important}
@@ -583,8 +593,8 @@ table.settab thead th.comp{color:var(--amber)}
 
     <div class="abview">
       <div class="segsm" id="abView" role="group">
-        <button type="button" data-v="list" aria-pressed="true">목록형</button>
-        <button type="button" data-v="grid" aria-pressed="false">표형</button>
+        <button type="button" data-v="list" aria-pressed="false">도감</button>
+        <button type="button" data-v="grid" aria-pressed="true">세팅 비교</button>
       </div>
     </div>
 
@@ -618,9 +628,9 @@ table.settab thead th.comp{color:var(--amber)}
     </section>
 
     <section class="card abcard">
-      <h2>검색 결과 <small id="abCount"></small></h2>
-      <p class="lead">표시 기준은 <b>S등급</b>입니다. 선수 고유능력은 <b>S+ 펼치기</b>로 상위 수치를 볼 수 있습니다.
-        각 항목의 <b>고정 / A / B</b> 버튼으로 아래 조합 비교에 담습니다.</p>
+      <h2>도감 <small id="abCount"></small></h2>
+      <p class="lead">표시 기준은 <b>S등급</b>입니다. 효과의 <b>능력치 이름을 누르면</b> 그 능력치를 올려주는 항목만 모아 보여줍니다.
+        <b>원문 펼치기</b>로 게임 안 설명 그대로와 S+ 수치를 확인할 수 있습니다.</p>
       <div class="ablist" id="abList"></div>
     </section>
 
@@ -628,6 +638,13 @@ table.settab thead th.comp{color:var(--amber)}
       <h2>비슷한 유형 <small id="abSimLab"></small></h2>
       <p class="lead">선택한 능력치와 같은 계열에서, 다른 이름으로 같은 역할을 하는 효과들입니다.</p>
       <div class="ablist" id="abSim" style="max-height:420px"></div>
+    </section>
+
+    <section class="card abcard">
+      <h2>수록 범위</h2>
+      <div class="cutgrid" id="abStat"></div>
+      <p class="abnote">· 선수 고유능력은 S / S+ 두 기준, 그 외는 각 항목의 기준 등급(S · A · Lv.10 · 세트)만 수록했습니다.<br>
+        · 경기 상황 시너지처럼 %로 표기되는 효과는 수치 합산에서 빠지고 설명만 표시됩니다.</p>
     </section>
 
     </div><!-- /#viewList -->
@@ -683,16 +700,14 @@ table.settab thead th.comp{color:var(--amber)}
     </section>
 
     <section class="card abcard">
-      <h2>스킬 도감 <small id="gLab"></small></h2>
+      <h2>능력치 표 <small id="gLab"></small></h2>
       <p class="lead">행은 스킬, 열은 그 스킬이 올려주는 능력치입니다. 각 행의 <b>내</b> · <b>비교</b> 버튼을 누르면
-        아래 <b>내 세팅 / 비교 세팅</b>의 해당 칸에 바로 들어갑니다.</p>
+        아래 <b>내 세팅 / 비교 세팅</b>의 해당 칸에 바로 들어갑니다. 설명만 보고 싶을 때는 위 <b>도감</b>으로 넘어가세요.</p>
       <div class="gwrap"><table class="gtab" id="gTab"></table></div>
       <p class="glegend"><em></em> 조건이 붙는 수치입니다. <b>셀에 마우스를 올리면</b> 능력치 이름과 발동 조건이 그대로 뜹니다.
         휴대폰처럼 마우스가 없을 때는 위 <b>조건 표기</b>를 켜면 조건문이 셀 안에 펼쳐집니다.<br>
         빈 칸(·)은 그 스킬이 해당 능력치를 건드리지 않는다는 뜻입니다. 열 이름에 마우스를 올리면 전체 이름이 나옵니다.</p>
     </section>
-
-    </div><!-- /#viewGrid -->
 
     <section class="card abcard">
       <h2>세팅 비교</h2>
@@ -714,12 +729,7 @@ table.settab thead th.comp{color:var(--amber)}
           멘토 세트덱 D·C·B·A 등급. 표를 주시면 바로 채워 넣겠습니다.</p>
     </section>
 
-    <section class="card abcard">
-      <h2>수록 범위</h2>
-      <div class="cutgrid" id="abStat"></div>
-      <p class="abnote">· 선수 고유능력은 S / S+ 두 기준, 그 외는 각 항목의 기준 등급(S · A · Lv.10 · 세트)만 수록했습니다.<br>
-        · 경기 상황 시너지처럼 %로 표기되는 효과는 수치 합산에서 빠지고 설명만 표시됩니다.</p>
-    </section>
+    </div><!-- /#viewGrid -->
 
   </div><!-- /#tab-abil -->
 
@@ -783,10 +793,12 @@ Array.prototype.forEach.call($("abSide").children,function(b){
 });
 
 function vtxt(v){return v.map(function(n){return(n>0?"+":"")+n;}).join(" / ");}
-function effHTML(list){
+function effHTML(list,link){
   if(!list.length)return'<i><u>수치 효과 없음 (설명만 수록)</u></i>';
   return list.map(function(x){
-    var t='<i>'+esc(x.ab)+' <b>'+vtxt(x.v)+'</b>';
+    var nm=link?'<button type="button" class="ablink" data-ab="'+esc(x.ab)+'">'+esc(x.ab)+'</button>'
+               :esc(x.ab);
+    var t='<i>'+nm+' <b>'+vtxt(x.v)+'</b>';
     var tail=[];
     if(x.tgt&&x.tgt!=="본인")tail.push(x.tgt);
     if(x.cond)tail.push(x.cond);
@@ -804,19 +816,17 @@ function rowHTML(e,hit){
   h+='<span class="abtag">'+esc(e.src)+'</span>';
   if(e.grade)h+='<span class="abtag">'+esc(e.grade)+'</span>';
   h+='<span class="abtag">'+esc(e.base)+'</span></div>';
-  if(e.eff.length)h+='<div class="ef">'+effHTML(e.eff)+'</div>';
+  if(e.eff.length)h+='<div class="ef">'+effHTML(e.eff,1)+'</div>';
   else h+='<div class="ef"><i>'+esc(e.rawS)+'</i></div>';
   if(e.scope)h+='<div class="ef"><i><u>적용 범위 · '+esc(e.scope)+'</u></i></div>';
-  if(e.rawSP)h+='<details><summary></summary><div class="sp"><b>S+</b> '+esc(e.rawSP)+
-    (e.effp.length?'<div class="ef" style="margin-top:6px">'+effHTML(e.effp)+'</div>':'')+'</div></details>';
-  h+='<div class="acts">';
-  if(ROUTE[e.src])[["mine","내 세팅"],["comp","비교 세팅"]].forEach(function(p){
-    var on=inSet(p[0],e.i);
-    h+='<button class="abbtn'+(on?" on":"")+'" type="button" data-add="'+p[0]+'" data-i="'+e.i+'">'+p[1]+'</button>';
-  });
-  if(e.note)h+='<span style="font-size:11px;color:var(--ink-3)">'+esc(e.note)+'</span>';
-  h+='</div></div>';
-  return h;
+  if(e.note)h+='<p class="memo">'+esc(e.note)+'</p>';
+  if(e.eff.length||e.rawSP){
+    h+='<details><summary></summary><div class="sp"><b>S</b> '+esc(e.rawS);
+    if(e.rawSP)h+='<br><b>S+</b> '+esc(e.rawSP)+
+      (e.effp.length?'<div class="ef" style="margin-top:7px">'+effHTML(e.effp,0)+'</div>':'');
+    h+='</div></details>';
+  }
+  return h+'</div>';
 }
 
 function match(e){
@@ -849,9 +859,19 @@ function render(){
     .sort(function(a,b){return a[0]-b[0]||a[1]-b[1];})
     .map(function(x){return x[2];});}
   $("abCount").textContent=out.length+"건 / 전체 "+ENT.length+"건";
-  $("abList").innerHTML=out.length?out.map(function(e){
-    return rowHTML(e,!!q&&e.name.toLowerCase()===q);}).join(""):
-    '<div class="abempty">조건에 맞는 항목이 없습니다.</div>';
+  if(!out.length)$("abList").innerHTML='<div class="abempty">조건에 맞는 항목이 없습니다.</div>';
+  else if(q)$("abList").innerHTML=out.map(function(e){
+    return rowHTML(e,e.name.toLowerCase()===q);}).join("");
+  else{
+    var cnt={};out.forEach(function(e){cnt[e.src]=(cnt[e.src]||0)+1;});
+    var cur="",hh="";
+    out.forEach(function(e){
+      if(e.src!==cur){cur=e.src;
+        hh+='<div class="srchead"><span>'+esc(cur)+'</span><b>'+cnt[cur]+'종</b></div>';}
+      hh+=rowHTML(e,false);
+    });
+    $("abList").innerHTML=hh;
+  }
 
   var w=$("abSimWrap");
   if(S.abil&&GOF[S.abil]){
@@ -1018,6 +1038,8 @@ function setDiff(){
 
 document.addEventListener("click",function(ev){
   var t=ev.target;if(!t||!t.dataset)return;
+  if(t.dataset.ab){S.abil=t.dataset.ab;$("abAbil").value=t.dataset.ab;
+    render();$("abList").scrollTop=0;return;}
   if(t.dataset.add){addTo(t.dataset.add,+t.dataset.i);save();render();return;}
   if(t.dataset.clr){
     if(t.dataset.clr==="copy"){var m=SS("mine");SETS[GS.side].comp={};
@@ -1165,7 +1187,7 @@ $("gSrc").onchange=function(){GS.src=this.value;gSync();grid();};
 $("gCls").onchange=function(){GS.cls=this.value;grid();};
 $("gCond").onchange=function(){GS.cond=this.value;grid();};
 
-var BUILD="v9 \u00b7 2026-12-24";
+var BUILD="v10 \u00b7 2026-12-24";
 window.addEventListener("load",function(){
   var bt=$("buildTag");if(bt)bt.textContent="\ube4c\ub4dc "+BUILD;});
 
