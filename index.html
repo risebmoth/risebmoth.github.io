@@ -347,22 +347,26 @@ details.ref summary small{font-weight:400;font-size:12px;color:var(--ink-3);marg
 table.gtab{border-collapse:separate;border-spacing:0;min-width:100%;font-size:12px}
 table.gtab th,table.gtab td{border-bottom:1px solid var(--line-soft);border-right:1px solid var(--line-soft);
   padding:7px 9px;vertical-align:top}
-table.gtab thead th{position:sticky;top:0;z-index:3;background:var(--panel);font-size:11px;font-weight:700;
-  color:var(--ink-2);text-align:center;white-space:nowrap;line-height:1.3}
+table.gtab thead th{position:sticky;top:0;z-index:3;background:var(--panel);font-size:10.5px;font-weight:700;
+  color:var(--ink-2);text-align:center;line-height:1.3;max-width:76px}
 table.gtab th.gname,table.gtab td.gname{position:sticky;left:0;z-index:2;background:var(--panel);
-  min-width:128px;max-width:168px;text-align:left}
+  min-width:112px;max-width:152px;text-align:left}
 table.gtab thead th.gname{z-index:4;text-align:left}
 table.gtab td.gname{font-weight:700;color:var(--ink);font-size:12.5px}
 table.gtab td.gname small{display:block;font-weight:400;font-size:10.5px;color:var(--ink-3);margin-top:2px;
   font-family:"IBM Plex Mono",monospace}
 table.gtab td.gv{text-align:center;font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums;
-  color:var(--ink);font-weight:600;background:var(--panel);white-space:nowrap;min-width:128px}
+  color:var(--ink);font-weight:600;background:var(--panel);white-space:nowrap;min-width:56px}
 table.gtab td.gv.gnil{color:var(--line);font-weight:400;background:var(--panel-2)}
 table.gtab td.gv.gyel{background:color-mix(in srgb, var(--amber) 14%, var(--panel))}
 table.gtab td.gv i{display:block;font-style:normal;font-weight:500;font-size:10px;color:var(--amber);
   margin-top:4px;white-space:normal;line-height:1.4;text-align:left}
-table.gtab td.gv u{text-decoration:none;color:var(--ink-3);font-weight:500}
-table.gtab td.gv i u{color:inherit;opacity:.7}
+table.gtab td.gv u{display:block;text-decoration:none;color:var(--ink-3);font-weight:500;
+  font-size:10.5px;margin-top:1px}
+table.gtab td.gv i em{font-style:normal;opacity:.72}
+table.gtab.nocond td.gv i{display:none}
+table.gtab.nocond td.gv.gyel::after{content:"조건";display:block;font-size:9px;font-weight:600;
+  color:var(--amber);margin-top:2px;letter-spacing:.04em}
 table.gtab tr.pinA td.gname{box-shadow:inset 3px 0 0 var(--navy)}
 table.gtab tr.pinB td.gname{box-shadow:inset 3px 0 0 var(--amber)}
 table.gtab tr.pinA.pinB td.gname{box-shadow:inset 3px 0 0 var(--navy),inset 6px 0 0 var(--amber)}
@@ -372,6 +376,22 @@ table.gtab tr.pinA.pinB td.gname{box-shadow:inset 3px 0 0 var(--navy),inset 6px 
   font-family:"IBM Plex Mono",monospace;line-height:1.55}
 .gacts button.on{background:var(--navy);border-color:var(--navy);color:#fff}
 .gacts button.gb.on{background:var(--amber);border-color:var(--amber);color:#fff}
+/* 내 세팅 · 비교 세팅 */
+.setbar{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 13px}
+.setwrap{overflow-x:auto}
+table.settab{width:100%;border-collapse:collapse;font-size:12.5px}
+table.settab th,table.settab td{padding:6px 8px;border-bottom:1px solid var(--line-soft);
+  text-align:left;vertical-align:middle}
+table.settab thead th{font-size:10.5px;letter-spacing:.09em;color:var(--ink-3);font-weight:700;
+  font-family:"IBM Plex Mono",monospace;text-transform:uppercase}
+table.settab td.cat{font-weight:600;color:var(--ink-2);white-space:nowrap;width:1%;font-size:12px}
+table.settab select{width:100%;min-width:168px;box-sizing:border-box;padding:7px 9px;
+  border:1px solid var(--line);border-radius:7px;background:var(--panel-2);color:var(--ink);
+  font-family:"IBM Plex Sans KR",sans-serif;font-size:12.5px;appearance:none}
+table.settab td.mine select{border-color:color-mix(in srgb, var(--navy) 38%, var(--line))}
+table.settab td.comp select{border-color:color-mix(in srgb, var(--amber) 50%, var(--line))}
+table.settab thead th.mine{color:var(--navy)}
+table.settab thead th.comp{color:var(--amber)}
 .glegend{margin-top:11px;font-size:11.5px;color:var(--ink-3);line-height:1.7}
 .glegend em{font-style:normal;display:inline-block;width:11px;height:11px;border-radius:3px;
   background:color-mix(in srgb, var(--amber) 22%, var(--panel));border:1px solid var(--amber);
@@ -636,52 +656,48 @@ table.gtab tr.pinA.pinB td.gname{box-shadow:inset 3px 0 0 var(--navy),inset 6px 
         <div class="abf">
           <span class="ablab">셀 표기</span>
           <div class="segsm" id="gCell" role="group">
-            <button type="button" data-v="S" aria-pressed="false">S</button>
+            <button type="button" data-v="S" aria-pressed="true">S</button>
             <button type="button" data-v="SP" aria-pressed="false">S+</button>
-            <button type="button" data-v="both" aria-pressed="true">S · S+</button>
+            <button type="button" data-v="both" aria-pressed="false">S · S+</button>
           </div>
         </div>
         <div class="abf" id="gCondWrap" hidden>
           <span class="ablab">발동 조건</span>
           <select id="gCond"></select>
         </div>
-        <div class="abf"></div>
+        <div class="abf">
+          <span class="ablab">조건 표기</span>
+          <label class="abtog" style="margin-top:0"><input type="checkbox" id="gShowCond"><span>셀 안에 조건문 펼치기</span></label>
+        </div>
       </div>
     </section>
 
     <section class="card abcard">
       <h2>스킬 도감 <small id="gLab"></small></h2>
-      <p class="lead">행은 스킬, 열은 그 스킬이 올려주는 능력치입니다. 각 행의 <b>A</b>(기준) · <b>B</b>(비교) 버튼이
-        아래 조합 비교로 이어집니다 — 하나씩이면 1:1, 선수 카드처럼 셋씩 담으면 3:3 비교가 됩니다.</p>
+      <p class="lead">행은 스킬, 열은 그 스킬이 올려주는 능력치입니다. 각 행의 <b>내</b> · <b>비교</b> 버튼을 누르면
+        아래 <b>내 세팅 / 비교 세팅</b>의 해당 칸에 바로 들어갑니다.</p>
       <div class="gwrap"><table class="gtab" id="gTab"></table></div>
-      <p class="glegend"><em></em> 조건이 붙는 수치입니다. 조건은 셀 안에 함께 적혀 있습니다.<br>
-        빈 칸(·)은 그 스킬이 해당 능력치를 건드리지 않는다는 뜻입니다.</p>
+      <p class="glegend"><em></em> 조건이 붙는 수치입니다. 위 <b>조건 표기</b>를 켜면 조건문이 셀 안에 펼쳐집니다.<br>
+        빈 칸(·)은 그 스킬이 해당 능력치를 건드리지 않는다는 뜻입니다. 열 이름에 마우스를 올리면 전체 이름이 나옵니다.</p>
     </section>
 
     </div><!-- /#viewGrid -->
 
     <section class="card abcard">
-      <h2>조합 비교</h2>
-      <p class="lead"><b>고정</b>에 넣은 항목은 A·B 양쪽에 모두 더해집니다. 코치 구성·마스코트 세트처럼
-        바꿔볼 부분만 A와 B에 따로 넣으면 차이만 떨어져 나옵니다. 한 개씩이면 1:1, 선수 카드처럼 세 개씩이면 3:3 비교가 됩니다. 담은 내용은 브라우저에 저장됩니다.</p>
-      <div class="abslots">
-        <div class="abslot F" data-slot="F">
-          <div class="st"><span>고정 (공통)</span><button class="abbtn" type="button" data-clr="F">비우기</button></div>
-          <ul data-ul="F"></ul><p class="mt" data-mt="F">양쪽에 공통으로 적용할 항목</p>
-        </div>
-        <div class="abslot" data-slot="A">
-          <div class="st"><span>A 조합</span><button class="abbtn" type="button" data-clr="A">비우기</button></div>
-          <ul data-ul="A"></ul><p class="mt" data-mt="A">비교 기준</p>
-        </div>
-        <div class="abslot" data-slot="B">
-          <div class="st"><span>B 조합</span><button class="abbtn" type="button" data-clr="B">비우기</button></div>
-          <ul data-ul="B"></ul><p class="mt" data-mt="B">바꿔볼 구성</p>
-        </div>
+      <h2>세팅 비교</h2>
+      <p class="lead">왼쪽이 <b>지금 내 세팅</b>, 오른쪽이 <b>바꿔볼 세팅</b>입니다. 한 줄만 다르게 고르면
+        그 변화가 능력치 수치로 얼마인지 아래에 바로 나옵니다. 선택한 내용은 브라우저에 저장됩니다.</p>
+      <div class="setbar">
+        <button class="abbtn" type="button" data-clr="copy">비교 세팅 ← 내 세팅 복사</button>
+        <button class="abbtn" type="button" data-clr="mine">내 세팅 비우기</button>
+        <button class="abbtn" type="button" data-clr="comp">비교 세팅 비우기</button>
       </div>
-      <div class="abdiff" id="abDiff"></div>
+      <div class="setwrap"><table class="settab" id="setTab"></table></div>
+      <div class="abdiff" id="abDiff" style="margin-top:16px"></div>
       <p class="abnote">· 수치가 <b>1/2/3단계</b>로 쌓이는 효과는 <b>최대 발동 기준</b>으로 더합니다.<br>
-        · <b>대상</b>이 다른 효과는 합치지 않고 따로 셀니다. (본인 / 팀 타자 / 팀 투수 / 상대 등)<br>
-        · 마스코트·코어 세트처럼 세트 조건이 있는 수치는 조건을 충족했을 때 기준입니다.</p>
+        · <b>대상</b>이 다른 효과는 합치지 않고 따로 셉니다. (본인 / 팀 타자 / 팀 투수 / 상대 등)<br>
+        · 마스코트·코어 세트처럼 세트 조건이 있는 수치는 조건을 충족했을 때 기준입니다.<br>
+        · 목록에 나오는 항목은 위 <b>구분(타자/투수)</b> 선택을 따릅니다.</p>
     </section>
 
     <section class="card abcard">
@@ -713,11 +729,15 @@ var GRP=[["안타 계열",["안타","피안타 감소"]],["장타 계열",["장�
  ["전 능력치",["모든 능력치","체력 제외 능력치"]]];
 var GOF={};GRP.forEach(function(g){g[1].forEach(function(a){GOF[a]=g[0];});});
 
-var KEY="cpy-abil-v1";
-var S={side:"",abil:"",q:"",src:{},cond:true,slot:{F:[],A:[],B:[]}};
-try{var sv=JSON.parse(localStorage.getItem(KEY)||"null");
-    if(sv&&sv.slot)S.slot={F:sv.slot.F||[],A:sv.slot.A||[],B:sv.slot.B||[]};}catch(e){}
-function save(){try{localStorage.setItem(KEY,JSON.stringify({slot:S.slot}));}catch(e){}}
+var KEY="cpy-abil-v3";
+var S={side:"",abil:"",q:"",src:{},cond:true};
+var SETS={"타자":{mine:{},comp:{}},"투수":{mine:{},comp:{}}};
+var SAVED=null;
+try{SAVED=JSON.parse(localStorage.getItem(KEY)||"null");
+    if(SAVED&&SAVED.sets)["타자","투수"].forEach(function(k){
+      if(SAVED.sets[k])SETS[k]={mine:SAVED.sets[k].mine||{},comp:SAVED.sets[k].comp||{}};});}catch(e){}
+function SS(w){return SETS[GS.side][w];}
+function save(){try{localStorage.setItem(KEY,JSON.stringify({sets:SETS,side:GS.side}));}catch(e){}}
 
 var $=function(id){return document.getElementById(id);};
 
@@ -776,10 +796,9 @@ function rowHTML(e,hit){
   if(e.rawSP)h+='<details><summary></summary><div class="sp"><b>S+</b> '+esc(e.rawSP)+
     (e.effp.length?'<div class="ef" style="margin-top:6px">'+effHTML(e.effp)+'</div>':'')+'</div></details>';
   h+='<div class="acts">';
-  ["F","A","B"].forEach(function(k){
-    var on=S.slot[k].indexOf(e.i)>=0;
-    h+='<button class="abbtn'+(on?" on":"")+'" type="button" data-add="'+k+'" data-i="'+e.i+'">'+
-       (k==="F"?"고정":k)+'</button>';
+  [["mine","내 세팅"],["comp","비교 세팅"]].forEach(function(p){
+    var on=inSet(p[0],e.i);
+    h+='<button class="abbtn'+(on?" on":"")+'" type="button" data-add="'+p[0]+'" data-i="'+e.i+'">'+p[1]+'</button>';
   });
   if(e.note)h+='<span style="font-size:11px;color:var(--ink-3)">'+esc(e.note)+'</span>';
   h+='</div></div>';
@@ -836,23 +855,77 @@ function render(){
     w.hidden=false;
   }else w.hidden=true;
 
-  slots();diff();grid();
+  setSync();setDiff();grid();
 }
 
-function slots(){
-  ["F","A","B"].forEach(function(k){
-    var ul=document.querySelector('[data-ul="'+k+'"]');
-    ul.innerHTML=S.slot[k].map(function(i){
-      var e=ENT[i];
-      return '<li><button type="button" data-del="'+k+'" data-i="'+i+'">×</button>'+
-        '<span>'+esc(e.name)+' <u style="color:var(--ink-3);text-decoration:none">· '+esc(e.grade?e.grade+" · "+e.src:e.src)+'</u></span></li>';
-    }).join("");
-    document.querySelector('[data-mt="'+k+'"]').hidden=S.slot[k].length>0;
+/* ---- 내 세팅 / 비교 세팅 ---- */
+var CATS=[
+ {k:"s1",lab:"고유능력 \u2460",src:"선수 고유능력"},
+ {k:"s2",lab:"고유능력 \u2461",src:"선수 고유능력"},
+ {k:"s3",lab:"고유능력 \u2462",src:"선수 고유능력"},
+ {k:"t3",lab:"세 번째 고유능력",src:"세 번째 고유능력"},
+ {k:"mc",lab:"마스터 코치",src:"마스터 코치"},
+ {k:"cy",lab:"코치 · 연도 효과",src:"코치 연도·팀",f:function(e){return e.name.indexOf("연도")>=0;}},
+ {k:"ct",lab:"코치 · 팀 효과",src:"코치 연도·팀",f:function(e){return e.name.indexOf("팀 효과")>=0;}},
+ {k:"ms",lab:"마스코트",src:"마스코트"},
+ {k:"co",lab:"코어 특성",src:"코어 특성"},
+ {k:"gm",lab:"코어 보석 세트",src:"코어 보석 세트"},
+ {k:"mt",lab:"멘토 세트덱",src:"멘토 세트덱"}];
+var SKEYS=["s1","s2","s3"];
+function has(v){return v!==""&&v!==undefined&&v!==null;}
+function optLab(e){
+  var t=e.name;
+  if(e.grade)t+=" ("+e.grade+")";
+  if(e.src==="마스터 코치"&&e.eff.length&&e.eff[0].cond)t+=" · "+e.eff[0].cond;
+  return t;
+}
+function setBuild(){
+  var h='<thead><tr><th>항목</th><th class="mine">내 세팅</th><th class="comp">비교 세팅</th></tr></thead><tbody>';
+  CATS.forEach(function(c){
+    var opts=ENT.filter(function(e){
+      return e.src===c.src&&(e.side===GS.side||e.side==="공통")&&(!c.f||c.f(e));});
+    h+='<tr><td class="cat">'+esc(c.lab)+'</td>';
+    ["mine","comp"].forEach(function(w){
+      h+='<td class="'+w+'"><select data-set="'+w+'" data-k="'+c.k+'"><option value="">— 없음 —</option>'+
+         opts.map(function(e){return '<option value="'+e.i+'">'+esc(optLab(e))+'</option>';}).join("")+
+         '</select></td>';
+    });
+    h+='</tr>';
+  });
+  $("setTab").innerHTML=h+'</tbody>';
+}
+function setSync(){
+  var sels=$("setTab").getElementsByTagName("select");
+  Array.prototype.forEach.call(sels,function(sel){
+    var v=SS(sel.dataset.set)[sel.dataset.k];
+    sel.value=has(v)?String(v):"";
   });
 }
-function sum(keys){
-  var acc={};
-  keys.forEach(function(i){
+function inSet(w,i){
+  var set=SS(w);
+  for(var j=0;j<CATS.length;j++)if(set[CATS[j].k]===i)return true;
+  return false;
+}
+function addTo(w,i){
+  var e=ENT[i],set=SS(w),j,c;
+  if(!e)return;
+  if(e.src==="선수 고유능력"){
+    for(j=0;j<3;j++)if(set[SKEYS[j]]===i){set[SKEYS[j]]="";return;}
+    for(j=0;j<3;j++)if(!has(set[SKEYS[j]])){set[SKEYS[j]]=i;return;}
+    set.s3=i;return;
+  }
+  for(j=0;j<CATS.length;j++){
+    c=CATS[j];
+    if(c.src!==e.src)continue;
+    if(c.f&&!c.f(e))continue;
+    set[c.k]=(set[c.k]===i)?"":i;return;
+  }
+}
+function setSum(w){
+  var acc={},set=SS(w);
+  CATS.forEach(function(c){
+    var i=set[c.k];
+    if(!has(i)||!ENT[i])return;
     ENT[i].eff.forEach(function(x){
       if(!S.cond&&x.cond)return;
       var k=x.ab+"\u0001"+x.tgt;
@@ -861,20 +934,18 @@ function sum(keys){
   });
   return acc;
 }
-function diff(){
-  var box=$("abDiff");
-  if(!S.slot.A.length&&!S.slot.B.length&&!S.slot.F.length){
-    box.innerHTML='<div class="abempty">검색 결과에서 <b>고정 / A / B</b> 버튼을 눌러 항목을 담아 보세요.</div>';
+function setDiff(){
+  var box=$("abDiff"),a=setSum("mine"),b=setSum("comp");
+  var ks=Object.keys(a).concat(Object.keys(b)).filter(function(v,i,z){return z.indexOf(v)===i;});
+  if(!ks.length){
+    box.innerHTML='<div class="abempty">위 표에서 항목을 고르거나, 스킬 도감의 <b>내</b> · <b>비교</b> 버튼을 눌러 보세요.</div>';
     return;
   }
-  var a=sum(S.slot.F.concat(S.slot.A)),b=sum(S.slot.F.concat(S.slot.B));
-  var ks=Object.keys(a).concat(Object.keys(b)).filter(function(v,i,s){return s.indexOf(v)===i;});
   ks.sort();
-  if(!ks.length){box.innerHTML='<div class="abempty">담은 항목에 합산 가능한 수치가 없습니다.</div>';return;}
-  var h='<table><thead><tr><th>능력치</th><th>대상</th><th class="v">A</th><th class="v">B</th><th class="v">B − A</th></tr></thead><tbody>';
+  var h='<table><thead><tr><th>능력치</th><th>대상</th><th class="v">내 세팅</th><th class="v">비교 세팅</th><th class="v">차이</th></tr></thead><tbody>';
   ks.forEach(function(k){
     var p=k.split("\u0001"),av=a[k]||0,bv=b[k]||0,d=bv-av;
-    h+='<tr><td class="name">'+esc(p[0])+'</td><td style="color:var(--ink-3);font-size:12px">'+esc(p[1])+
+    h+='<tr><td>'+esc(p[0])+'</td><td style="color:var(--ink-3);font-size:12px">'+esc(p[1])+
        '</td><td class="v">'+(av>0?"+":"")+av+'</td><td class="v">'+(bv>0?"+":"")+bv+
        '</td><td class="d '+(d>0?"up":d<0?"dn":"eq")+'">'+(d>0?"+":"")+d+'</td></tr>';
   });
@@ -883,16 +954,19 @@ function diff(){
 
 document.addEventListener("click",function(ev){
   var t=ev.target;if(!t||!t.dataset)return;
-  if(t.dataset.add){
-    var k=t.dataset.add,i=+t.dataset.i,p=S.slot[k].indexOf(i);
-    if(p>=0)S.slot[k].splice(p,1);else S.slot[k].push(i);
-    save();render();return;
-  }
-  if(t.dataset.del){
-    var k2=t.dataset.del,p2=S.slot[k2].indexOf(+t.dataset.i);
-    if(p2>=0)S.slot[k2].splice(p2,1);save();render();return;
-  }
-  if(t.dataset.clr){S.slot[t.dataset.clr]=[];save();render();return;}
+  if(t.dataset.add){addTo(t.dataset.add,+t.dataset.i);save();render();return;}
+  if(t.dataset.clr){
+    if(t.dataset.clr==="copy"){var m=SS("mine");SETS[GS.side].comp={};
+      CATS.forEach(function(c){SETS[GS.side].comp[c.k]=m[c.k];});}
+    else SETS[GS.side][t.dataset.clr]={};
+    save();render();return;}
+});
+document.addEventListener("change",function(ev){
+  var t=ev.target;
+  if(!t||!t.dataset||!t.dataset.set)return;
+  SS(t.dataset.set)[t.dataset.k]=t.value===""?"":+t.value;
+  save();
+  if(GS.view==="list")render(); else {setDiff();grid();}
 });
 
 (function(){
@@ -908,7 +982,13 @@ var GORD={"타자":["모든 능력치","안타","장타","홈런","땅볼 억제
  "투수":["모든 능력치","체력 제외 능력치","피안타 감소","장타 억제","홈런 억제","땅볼","볼넷 억제","탈삼진",
  "범타 생성","타구의 위력","포심 착시효과","포심 외 구종 움직임","결정구 발동",
  "타격 타이밍 한 단계 저하","제구","구위","체력","체력 소모 감소%","직구","변화구"]};
-var GS={view:"list",side:"타자",src:"선수 고유능력",cls:"",cell:"both",cond:""};
+var GS={view:"grid",side:"타자",src:"선수 고유능력",cls:"",cell:"S",cond:"",showCond:false};
+var ABBR={"모든 능력치":"전체 능력치","체력 제외 능력치":"체력 외 전체",
+ "라인드라이브성 타구 생산":"라인드라이브","상대 투수 투구 위치 예측":"투구위치 예측",
+ "상대 투수 실투 유도":"실투 유도","타격 타이밍 한 단계 향상":"타이밍 \u2191",
+ "타격 타이밍 한 단계 저하":"타이밍 \u2193","포심 외 구종 움직임":"변화구 움직임",
+ "포심 착시효과":"포심 착시","체력 소모 감소%":"체력소모 \u2193","결정구 발동":"결정구",
+ "라인드라이브성 타구 생산":"라인드라이브"};
 
 function gMcConds(){
   var seen=[];
@@ -934,8 +1014,8 @@ function gCell(e,a,mode){
     return '<td class="gv gnil">·</td>';
   var h='<td class="gv'+((useS&&sC.length)||(useP&&pC.length)?" gyel":"")+'">',main=[];
   if(useS&&sB.length)main.push(vtxt(sB[0].v));
-  if(useP&&pB.length)main.push((main.length?'<u>S+ ':'<u>')+vtxt(pB[0].v)+'</u>');
-  if(main.length)h+=main.join(" ");
+  if(useP&&pB.length)main.push(main.length?'<u>S\u207A '+vtxt(pB[0].v)+'</u>':vtxt(pB[0].v));
+  if(main.length)h+=main.join("");
   var list=(useS&&sC.length)?sC:(useP?pC:[]);
   list.forEach(function(x,k){
     var v=vtxt(x.v),pm=null;
@@ -943,7 +1023,7 @@ function gCell(e,a,mode){
       for(var i=0;i<pC.length;i++)if(pC[i].cond===x.cond){pm=pC[i];break;}
       if(!pm&&pC.length===sC.length)pm=pC[k];
     }
-    if(pm)v+=' <u>S+ '+vtxt(pm.v)+'</u>';
+    if(pm)v+=' <em>S\u207A '+vtxt(pm.v)+'</em>';
     h+='<i>'+v+' · '+esc(x.cond)+'</i>';
   });
   if(!main.length&&!list.length)h+='·';
@@ -959,15 +1039,16 @@ function grid(){
   });
   var cols=GORD[GS.side].filter(function(a){return used[a];});
   $("gLab").textContent=GS.side+" · "+GS.src+" · "+rows.length+"종 / 능력치 "+cols.length+"열";
+  $("gTab").className="gtab"+(GS.showCond?"":" nocond");
   var h='<thead><tr><th class="gname">스킬</th>';
-  cols.forEach(function(a){h+='<th>'+esc(a)+'</th>';});
+  cols.forEach(function(a){h+='<th title="'+esc(a)+'">'+esc(ABBR[a]||a)+'</th>';});
   h+='</tr></thead><tbody>';
   rows.forEach(function(e){
-    var inA=S.slot.A.indexOf(e.i)>=0,inB=S.slot.B.indexOf(e.i)>=0;
+    var inA=inSet("mine",e.i),inB=inSet("comp",e.i);
     h+='<tr class="'+(inA?"pinA ":"")+(inB?"pinB":"")+'"><td class="gname">'+esc(e.name)+
        '<small>'+esc([e.grade,e.base].filter(Boolean).join(" · "))+'</small>'+
-       '<div class="gacts"><button type="button" class="'+(inA?"on":"")+'" data-add="A" data-i="'+e.i+'">A</button>'+
-       '<button type="button" class="gb'+(inB?" on":"")+'" data-add="B" data-i="'+e.i+'">B</button></div></td>';
+       '<div class="gacts"><button type="button" class="'+(inA?"on":"")+'" data-add="mine" data-i="'+e.i+'">내</button>'+
+       '<button type="button" class="gb'+(inB?" on":"")+'" data-add="comp" data-i="'+e.i+'">비교</button></div></td>';
     cols.forEach(function(a){h+=gCell(e,a,mode);});
     h+='</tr>';
   });
@@ -996,14 +1077,17 @@ function gView(v){
   $("viewList").hidden=v!=="list";
   $("viewGrid").hidden=v!=="grid";
   try{localStorage.setItem("cpy-abview",v);}catch(e){}
-  if(v==="grid"){gSync();grid();}
+  if(v==="grid")gSync();
+  render();
 }
 Array.prototype.forEach.call($("abView").children,function(b){
   b.onclick=function(){gView(b.dataset.v);};});
 Array.prototype.forEach.call($("gSide").children,function(b){
   b.onclick=function(){Array.prototype.forEach.call($("gSide").children,function(x){
     x.setAttribute("aria-pressed","false");});
-    b.setAttribute("aria-pressed","true");GS.side=b.dataset.v;gSync();grid();};});
+    b.setAttribute("aria-pressed","true");GS.side=b.dataset.v;
+    save();setBuild();setSync();setDiff();gSync();grid();};});
+$("gShowCond").onchange=function(){GS.showCond=this.checked;grid();};
 Array.prototype.forEach.call($("gCell").children,function(b){
   b.onclick=function(){GS.cell=b.dataset.v;gSync();grid();};});
 $("gSrc").onchange=function(){GS.src=this.value;gSync();grid();};
@@ -1023,8 +1107,14 @@ Array.prototype.forEach.call($("tabnav").children,function(b){
   b.onclick=function(){tab(b.dataset.tab);};});
 var t0="cut";try{t0=localStorage.getItem(TK)||"cut";}catch(e){}
 tab(t0==="abil"?"abil":"cut");
-var v0="list";try{v0=localStorage.getItem("cpy-abview")||"list";}catch(e){}
-gView(v0==="grid"?"grid":"list");
+if(SAVED&&(SAVED.side==="타자"||SAVED.side==="투수")){
+  GS.side=SAVED.side;
+  Array.prototype.forEach.call($("gSide").children,function(b){
+    b.setAttribute("aria-pressed",b.dataset.v===GS.side?"true":"false");});
+}
+gSync();setBuild();
+var v0="grid";try{v0=localStorage.getItem("cpy-abview")||"grid";}catch(e){}
+gView(v0==="list"?"list":"grid");
 
 render();
 })();
