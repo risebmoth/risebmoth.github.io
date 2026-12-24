@@ -1,4 +1,4 @@
-const V = "v6";
+const V = "v8";
 const CACHE = "cpy-" + V;
 const ASSETS = [
   "./",
