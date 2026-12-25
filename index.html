@@ -279,205 +279,121 @@ details.ref summary small{font-weight:400;font-size:12px;color:var(--ink-3);marg
   font-size:13.5px;font-weight:600;color:var(--ink-3);transition:background .18s ease,color .18s ease}
 .tabnav button[aria-pressed="true"]{background:var(--panel);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.09)}
 
-/* ====== 고유능력 탭 ====== */
-.abcard{margin-bottom:18px;padding:17px 18px 18px}
-.abcard h2{font-size:16px;margin:0 0 4px;font-weight:700}
-.abcard h2 small{font-weight:400;font-size:12px;color:var(--ink-3);margin-left:7px;
-  font-family:"IBM Plex Mono",monospace}
-.abcard p.lead{margin:0 0 13px;font-size:12.5px;color:var(--ink-2);line-height:1.6}
-.abgrid{display:grid;grid-template-columns:auto 1fr 1fr;gap:12px;align-items:end}
-@media (max-width:720px){.abgrid{grid-template-columns:1fr}}
-.abf{display:flex;flex-direction:column;gap:6px;min-width:0}
-.ablab{font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;
-  color:var(--ink-3);font-family:"IBM Plex Mono",monospace}
-.abf select,.abf input[type=search]{width:100%;box-sizing:border-box;padding:9px 11px;
-  border:1px solid var(--line);border-radius:8px;background:var(--panel-2);color:var(--ink);
-  font-family:"IBM Plex Sans KR",sans-serif;font-size:13px;appearance:none}
-.abf input[type=search]::placeholder{color:var(--ink-3)}
-.segsm{display:inline-flex;padding:3px;gap:3px;background:var(--panel-2);
-  border:1px solid var(--line);border-radius:8px}
-.segsm button{appearance:none;border:0;background:transparent;cursor:pointer;padding:6px 13px;
-  border-radius:6px;font-family:"IBM Plex Sans KR",sans-serif;font-size:12.5px;font-weight:600;
-  color:var(--ink-3)}
-.segsm button[aria-pressed="true"]{background:var(--navy);color:#fff}
-.abchips{display:flex;flex-wrap:wrap;gap:6px}
-.abchips button{appearance:none;cursor:pointer;padding:5px 11px;border-radius:99px;
-  border:1px solid var(--line);background:var(--panel-2);color:var(--ink-3);
-  font-family:"IBM Plex Sans KR",sans-serif;font-size:12px;font-weight:600}
-.abchips button[aria-pressed="true"]{border-color:var(--navy);background:var(--navy);color:#fff}
-.abtog{display:inline-flex;align-items:center;gap:7px;margin-top:13px;font-size:12.5px;
-  color:var(--ink-2);cursor:pointer}
-.abtog input{width:15px;height:15px;accent-color:var(--navy);margin:0}
-
-.ablist{display:flex;flex-direction:column;gap:8px;max-height:72vh;overflow-y:auto;
-  margin:0 -4px;padding:2px 4px}
-.abrow{border:1px solid var(--line-soft);border-radius:9px;background:var(--panel-2);
-  padding:11px 12px}
-.abrow.hit{border-color:var(--amber);box-shadow:0 0 0 1px var(--amber) inset}
-.abrow .h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
-.abrow .nm{font-size:13.5px;font-weight:700;color:var(--ink)}
-.abtag{font-size:10px;font-family:"IBM Plex Mono",monospace;font-weight:600;
-  padding:2px 7px;border-radius:99px;background:var(--panel);border:1px solid var(--line);
-  color:var(--ink-3);white-space:nowrap}
-.abtag.ba{color:var(--g-b);border-color:var(--g-b-bg);background:var(--g-b-bg)}
-.abtag.pi{color:var(--g-a);border-color:var(--g-a-bg);background:var(--g-a-bg)}
-.abrow .ef{margin-top:7px;display:flex;flex-direction:column;gap:3px}
-.abrow .ef i{font-style:normal;font-size:12.5px;color:var(--ink-2);line-height:1.5}
-.abrow .ef b{font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums;
-  color:var(--ink);font-weight:600}
-.abrow .ef u{text-decoration:none;color:var(--ink-3);font-size:11.5px}
-.abrow .acts{margin-top:9px;display:flex;gap:5px;flex-wrap:wrap;align-items:center}
-.abbtn{appearance:none;cursor:pointer;border:1px solid var(--line);background:var(--panel);
-  color:var(--ink-2);border-radius:6px;padding:4px 10px;font-size:11.5px;font-weight:600;
-  font-family:"IBM Plex Sans KR",sans-serif}
-.abbtn:hover{border-color:var(--navy);color:var(--navy)}
-.abbtn.on{background:var(--navy);border-color:var(--navy);color:#fff}
-.abrow details{margin-top:8px}
-.abrow details summary{cursor:pointer;list-style:none;font-size:11.5px;font-weight:600;
-  color:var(--ink-3);font-family:"IBM Plex Mono",monospace}
-.abrow details summary::-webkit-details-marker{display:none}
-.abrow details summary::before{content:"▸ 원문 펼치기";display:inline}
-.abrow details[open] summary::before{content:"▾ 원문 접기"}
-.abrow details .sp{margin-top:7px;padding:9px 11px;border-left:2px solid var(--amber);
-  background:var(--panel);border-radius:0 6px 6px 0;font-size:12.5px;color:var(--ink-2);line-height:1.6}
-.abempty{padding:26px 10px;text-align:center;color:var(--ink-3);font-size:13px}
-.srchead{position:sticky;top:0;z-index:1;background:var(--panel);padding:9px 2px 7px;
-  margin:8px 0 0;font-size:10.5px;letter-spacing:.11em;font-weight:700;color:var(--ink-3);
-  font-family:"IBM Plex Mono",monospace;text-transform:uppercase;
-  border-bottom:1px solid var(--line-soft);display:flex;justify-content:space-between}
-.srchead:first-child{margin-top:0}
-.srchead b{font-weight:500;letter-spacing:0;color:var(--ink-3)}
-.ablink{appearance:none;border:0;background:transparent;padding:0;margin:0;cursor:pointer;
-  font:inherit;color:inherit;border-bottom:1px dashed var(--line)}
-.ablink:hover{color:var(--navy);border-bottom-color:var(--navy)}
-.abrow .memo{margin-top:7px;font-size:11px;color:var(--ink-3);line-height:1.5}
-
-/* ====== 보기 전환 · 매트릭스 표 ====== */
+/* ====== 고유능력 탭 (v14) ====== */
 [hidden]{display:none!important}
-.abview{display:flex;gap:10px;align-items:center;margin-bottom:16px}
-.gwrap{overflow:auto;max-height:640px;border:1px solid var(--line-soft);border-radius:9px;background:var(--panel-2)}
-table.gtab{border-collapse:separate;border-spacing:0;min-width:100%;font-size:12px}
-table.gtab th,table.gtab td{border-bottom:1px solid var(--line-soft);border-right:1px solid var(--line-soft);
-  padding:7px 9px;vertical-align:top}
-table.gtab thead th{position:sticky;top:0;z-index:3;background:var(--panel);font-size:10.5px;font-weight:700;
-  color:var(--ink-2);text-align:center;line-height:1.3;max-width:76px}
-table.gtab th.gname,table.gtab td.gname{position:sticky;left:0;z-index:2;background:var(--panel);
-  min-width:112px;max-width:152px;text-align:left}
-table.gtab thead th.gname{z-index:4;text-align:left}
-table.gtab td.gname{font-weight:700;color:var(--ink);font-size:12.5px}
-table.gtab td.gname small{display:block;font-weight:400;font-size:10.5px;color:var(--ink-3);margin-top:2px;
-  font-family:"IBM Plex Mono",monospace}
-table.gtab td.gv[title]{cursor:help}
-table.gtab td.gv{text-align:center;font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums;
-  color:var(--ink);font-weight:600;background:var(--panel);white-space:nowrap;min-width:56px}
-table.gtab td.gv.gnil{color:var(--line);font-weight:400;background:var(--panel-2)}
-table.gtab td.gv.gyel{background:color-mix(in srgb, var(--amber) 14%, var(--panel))}
-table.gtab td.gv i{display:block;font-style:normal;font-weight:500;font-size:10px;color:var(--amber);
-  margin-top:4px;white-space:normal;line-height:1.4;text-align:left}
-table.gtab td.gv u{display:block;text-decoration:none;color:var(--ink-3);font-weight:500;
-  font-size:10.5px;margin-top:1px}
-table.gtab td.gv i em{font-style:normal;opacity:.72}
-table.gtab.nocond td.gv i{display:none}
-table.gtab.nocond td.gv.gyel::after{content:"조건";display:block;font-size:9px;font-weight:600;
-  color:var(--amber);margin-top:2px;letter-spacing:.04em}
-table.gtab tr.pinA td.gname{box-shadow:inset 3px 0 0 var(--navy)}
-table.gtab tr.pinB td.gname{box-shadow:inset 3px 0 0 var(--amber)}
-table.gtab tr.pinA.pinB td.gname{box-shadow:inset 3px 0 0 var(--navy),inset 6px 0 0 var(--amber)}
-.gacts{display:flex;gap:4px;margin-top:6px}
-.gacts button{appearance:none;cursor:pointer;border:1px solid var(--line);background:var(--panel-2);
-  color:var(--ink-3);border-radius:5px;padding:2px 9px;font-size:10.5px;font-weight:700;
-  font-family:"IBM Plex Mono",monospace;line-height:1.55}
-.gacts button.on{background:var(--navy);border-color:var(--navy);color:#fff}
-.gacts button.gb.on{background:var(--amber);border-color:var(--amber);color:#fff}
-/* 내 세팅 · 비교 세팅 */
-.setbar{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 13px}
-.sitbox{border:1px solid var(--line);border-radius:10px;background:var(--panel-2);
-  padding:13px 14px;margin:0 0 15px}
-.sitgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:10px}
-.sitgrid label{display:flex;flex-direction:column;gap:5px;min-width:0}
-.sitgrid label>span{font-size:10.5px;letter-spacing:.08em;font-weight:700;color:var(--ink-3);
-  font-family:"IBM Plex Mono",monospace}
-.sitgrid select{width:100%;box-sizing:border-box;padding:7px 9px;border:1px solid var(--line);
-  border-radius:7px;background:var(--panel);color:var(--ink);
-  font-family:"IBM Plex Sans KR",sans-serif;font-size:12.5px;appearance:none}
-details.brk{margin-top:16px;border:1px solid var(--line-soft);border-radius:9px;overflow:hidden}
-details.brk summary{cursor:pointer;list-style:none;padding:10px 13px;font-size:12.5px;font-weight:700;
-  color:var(--ink-2);background:var(--panel-2)}
-details.brk summary::-webkit-details-marker{display:none}
-details.brk summary::before{content:"\u25b8 조건별 내역 펼치기"}
-details.brk[open] summary::before{content:"\u25be 조건별 내역 접기"}
-table.brktab{width:100%;border-collapse:collapse;font-size:11.5px}
-table.brktab th,table.brktab td{padding:6px 10px;border-top:1px solid var(--line-soft);text-align:left}
-table.brktab thead th{font-size:10px;letter-spacing:.08em;color:var(--ink-3);
-  font-family:"IBM Plex Mono",monospace;font-weight:700;background:var(--panel-2)}
-table.brktab td.n{text-align:right;font-family:"IBM Plex Mono",monospace;font-weight:600;white-space:nowrap}
-table.brktab tr.off{color:var(--ink-3)}
-table.brktab tr.off td.n{color:var(--ink-3);font-weight:400}
-table.brktab td.w{font-weight:700;white-space:nowrap}
-table.brktab td.w.mine{color:var(--navy)}
-table.brktab td.w.comp{color:var(--amber)}
-table.brktab td.st{font-size:10.5px;white-space:nowrap}
-.setwrap{overflow-x:auto}
-table.settab{width:100%;border-collapse:collapse;font-size:12.5px}
-table.settab th,table.settab td{padding:6px 8px;border-bottom:1px solid var(--line-soft);
-  text-align:left;vertical-align:middle}
-table.settab thead th{font-size:10.5px;letter-spacing:.09em;color:var(--ink-3);font-weight:700;
-  font-family:"IBM Plex Mono",monospace;text-transform:uppercase}
-table.settab td.cat{font-weight:600;color:var(--ink-2);white-space:nowrap;width:1%;font-size:12px}
-table.settab select{width:100%;min-width:168px;box-sizing:border-box;padding:7px 9px;
-  border:1px solid var(--line);border-radius:7px;background:var(--panel-2);color:var(--ink);
-  font-family:"IBM Plex Sans KR",sans-serif;font-size:12.5px;appearance:none}
-table.settab td.mine select{border-color:color-mix(in srgb, var(--navy) 38%, var(--line))}
-table.settab td.comp select{border-color:color-mix(in srgb, var(--amber) 50%, var(--line))}
-table.settab tr.setgrp td{background:var(--panel-2);font-size:10.5px;letter-spacing:.12em;
-  font-weight:700;color:var(--ink-3);text-transform:uppercase;padding:9px 8px}
-table.settab .sub{display:flex;align-items:center;gap:8px}
-table.settab .sub+.sub{margin-top:5px}
-table.settab .sub>span{flex:0 0 68px;font-size:10.5px;color:var(--ink-3);
-  font-family:"IBM Plex Mono",monospace;font-weight:600;text-align:right}
-table.settab thead th.mine{color:var(--navy)}
-table.settab thead th.comp{color:var(--amber)}
-.gtip{position:fixed;left:12px;right:12px;bottom:14px;z-index:60;margin:0 auto;max-width:520px;
-  background:var(--panel);border:1px solid var(--line);border-radius:12px;
-  box-shadow:0 10px 30px rgba(0,0,0,.22);padding:13px 15px 12px}
-.gtip .t{margin:0 0 9px;font-size:13.5px;font-weight:700;color:var(--ink);padding-right:26px;line-height:1.4}
-.gtip .t u{text-decoration:none;font-weight:500;color:var(--ink-2)}
-.gtip .l{margin:0 0 6px;font-size:12.5px;color:var(--ink-2);display:flex;gap:9px;line-height:1.5}
-.gtip .l>span{flex:0 0 30px;font-size:10px;font-weight:700;color:var(--ink-3);
-  font-family:"IBM Plex Mono",monospace;padding-top:3px}
-.gtip .l i{font-style:normal;font-family:"IBM Plex Mono",monospace;font-weight:600;color:var(--ink)}
-.gtip .l em{display:block;font-style:normal;color:var(--amber);font-size:11.5px;margin-top:3px;
-  font-family:"IBM Plex Sans KR",sans-serif;font-weight:500}
-.gtip .x{position:absolute;top:7px;right:9px;appearance:none;border:0;background:transparent;
-  cursor:pointer;font-size:19px;line-height:1;color:var(--ink-3);padding:2px 7px}
-table.gtab td.gsel{outline:2px solid var(--navy);outline-offset:-2px}
-.glegend{margin-top:11px;font-size:11.5px;color:var(--ink-3);line-height:1.7}
-.glegend em{font-style:normal;display:inline-block;width:11px;height:11px;border-radius:3px;
-  background:color-mix(in srgb, var(--amber) 22%, var(--panel));border:1px solid var(--amber);
-  vertical-align:-1px;margin-right:5px}
-
-.abslots{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;margin-bottom:14px}
-@media (max-width:760px){.abslots{grid-template-columns:1fr}}
-.abslot{border:1px solid var(--line);border-radius:9px;background:var(--panel-2);padding:11px 12px;min-height:92px}
-.abslot .st{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
-.abslot .st span{font-size:11.5px;font-weight:700;letter-spacing:.06em;color:var(--ink-2);
-  font-family:"IBM Plex Mono",monospace}
-.abslot.F{border-color:var(--amber)}
-.abslot ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
-.abslot li{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--ink-2);line-height:1.4}
-.abslot li button{appearance:none;border:0;background:transparent;cursor:pointer;color:var(--ink-3);
-  font-size:14px;line-height:1;padding:0 2px;flex:0 0 auto}
-.abslot li button:hover{color:var(--g-d)}
-.abslot .mt{font-size:11.5px;color:var(--ink-3)}
-.abdiff{overflow-x:auto;border:1px solid var(--line-soft);border-radius:9px}
-.abdiff table{min-width:420px}
-.abdiff td.v,.abdiff th.v{text-align:right;font-family:"IBM Plex Mono",monospace;
-  font-variant-numeric:tabular-nums}
-.abdiff td.d{text-align:right;font-family:"IBM Plex Mono",monospace;font-weight:600}
-.abdiff td.d.up{color:var(--g-s)}
-.abdiff td.d.dn{color:var(--g-d)}
-.abdiff td.d.eq{color:var(--ink-3)}
-.abnote{margin-top:11px;font-size:11.5px;color:var(--ink-3);line-height:1.65}
+#tab-abil{--u:color-mix(in srgb,var(--amber) 14%,var(--panel));padding-bottom:70px;word-break:keep-all}
+:where(#tab-abil) :where(button,select,input){font:inherit;color:inherit}
+:where(#tab-abil) :where(button){cursor:pointer}
+#tab-abil :is(button,select,input,summary,td,section):focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+.k-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.k-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+#kSaved{font-size:12.5px;color:var(--ink-2)}#kSaved.bad{color:var(--g-d);font-weight:600}
+.k-box{padding:18px;margin-bottom:18px}
+.k-box h2{font-size:17px;margin:0;font-weight:700}.k-box h2 small,#tab-abil h3 small{font-weight:400;font-size:12.5px;color:var(--ink-2);margin-left:6px}
+#tab-abil h3{font-size:14px;margin:20px 0 8px;font-weight:700}
+.k-h{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 10px}
+.k-seg{display:inline-flex;gap:3px;padding:3px;border:1px solid var(--line);border-radius:9px;background:var(--panel-2)}
+.k-seg button{border:0;background:none;border-radius:6px;padding:0 13px;min-height:32px;font-size:13.5px;font-weight:600;color:var(--ink-2);white-space:nowrap}
+.k-seg button[aria-pressed=true],.k-sg button[aria-pressed=true]{background:var(--navy);color:var(--panel)}
+.k-ctl{display:flex;flex-wrap:wrap;gap:12px 14px;align-items:end;margin-bottom:14px}
+.k-f{display:flex;flex-direction:column;gap:5px;min-width:0}.k-f>span,.k-in>span{font-size:12.5px;color:var(--ink-2);font-weight:600}
+.k-f.grow{flex:1 1 240px}
+#tab-abil select,#tab-abil input[type=search],#tab-abil input[type=number]{width:100%;min-width:0;height:40px;padding:0 30px 0 10px;border:1px solid var(--line);border-radius:8px;background-color:var(--panel-2);font-size:14px;appearance:none;text-overflow:ellipsis}
+#tab-abil select{background-image:linear-gradient(45deg,transparent 50%,var(--ink-3) 50%),linear-gradient(-45deg,transparent 50%,var(--ink-3) 50%);background-size:5px 5px;background-position:right 15px center,right 10px center;background-repeat:no-repeat}
+#tab-abil input[type=search],#tab-abil input[type=number]{padding-right:10px}
+.k-chk{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;color:var(--ink-2);cursor:pointer;min-height:32px}
+.k-chk input{width:17px;height:17px;margin:0;accent-color:var(--navy);flex:none}
+.k-hint{margin:9px 0 0;font-size:13px;color:var(--ink-2)}
+.k-empty{margin:14px 0;font-size:14px;color:var(--ink-2)}
+.k-note{margin:0 0 16px;padding:12px 14px;border:1px solid var(--amber);border-radius:9px;background:var(--u);font-size:14px}
+#tab-abil :is(.k-note,.k-unk) button,.k-acts button,.k-toast button,.k-chips button{border:1px solid var(--line);background:var(--panel);border-radius:7px;padding:5px 10px;font-size:13px;font-weight:600}
+/* 표 */
+.k-tabw,.k-stick,.k-lv,.k-brk{position:relative}
+.k-tabw{overflow:auto;max-height:min(620px,72vh);border:1px solid var(--line);border-radius:9px}
+#kTab{border-collapse:separate;border-spacing:0;width:100%;font-size:13px}
+#kTab th,#kTab td{border:0;border-bottom:1px solid var(--line-soft);border-right:1px solid var(--line-soft);padding:8px 7px;vertical-align:top;text-align:center;letter-spacing:0;text-transform:none;background:var(--panel);font-family:inherit}
+#kTab thead th{position:sticky;top:0;z-index:2;font-size:12px;font-weight:700;color:var(--ink-2);white-space:normal;vertical-align:bottom;min-width:62px}
+#kTab tr>th:first-child{position:sticky;left:0;z-index:1;text-align:left;min-width:148px;width:148px}
+#kTab thead tr>th:first-child{z-index:3}
+#kTab tbody th b{font-size:14px;color:var(--ink)}#kTab tbody th small{display:block;font-weight:400;font-size:12px;color:var(--ink-2)}
+.k-add{display:flex;gap:4px;margin-top:6px}
+.k-add button{border:1px solid var(--line);background:var(--panel-2);border-radius:6px;padding:4px 7px;font-size:12px;font-weight:600;white-space:nowrap;color:var(--ink-2)}
+.k-add .mine.on{border-color:var(--navy);color:var(--navy)}.k-add .comp.on{border-color:var(--amber);color:var(--amber)}
+#kTab td.z{background:var(--panel-2)}
+#kTab td.v{cursor:pointer}#kTab td.v.c{background:var(--u)}#kTab td.sel{outline:2px solid var(--navy);outline-offset:-2px}
+#kTab td b{display:block;font-size:14.5px;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+#kTab td u,#kTab td em,#kTab td i{display:block;font-style:normal;text-decoration:none;font-size:12px;color:var(--ink-2);line-height:1.4}
+#kTab td u{white-space:nowrap}#kTab td i{text-align:left;margin-top:4px;min-width:104px;font-size:12px}
+/* 입력 */
+.k-ins{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:12px;margin-top:12px}
+.k-in{display:flex;flex-direction:column;gap:5px;justify-content:end}.k-in.ask :is(select,input){border-color:var(--amber)!important;background-color:var(--u)!important}
+.k-in.base>div{display:flex;gap:4px}.k-in.base button{flex:1;height:40px;border:1px solid var(--line);border-radius:8px;background:var(--panel-2);font-size:14px;font-weight:600;padding:0}
+.k-in.base button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:var(--panel)}
+/* 세팅 */
+.k-two{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);gap:18px;align-items:start}
+#tab-abil .k-stick{position:sticky;top:14px;max-height:calc(100vh - 28px);overflow:auto;scroll-margin-top:14px}
+.k-acts{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:12px}
+.k-head,.k-slot{display:grid;grid-template-columns:104px minmax(0,1fr) minmax(0,1fr);gap:9px;align-items:center}
+.k-head{font-size:13px;padding:0 6px 4px}.mine{color:var(--navy)}.comp{color:var(--amber)}
+.k-slot{padding:7px 6px;border-top:1px solid var(--line-soft)}.k-slot.chg{background:var(--u)}
+.k-lab b{font-size:13.5px;font-weight:600;display:block}.k-lab small{display:block;font-size:12px;color:var(--ink-2)}
+.k-lab em{display:inline-block;font-style:normal;font-size:11.5px;font-weight:700;color:var(--amber);border:1px solid var(--amber);border-radius:5px;padding:0 5px;margin-top:3px}
+.k-c{color:var(--ink);min-width:0}.k-c>span{display:none}
+.k-row{display:flex;gap:5px}.k-row select+select{flex:0 0 88px}
+.k-sg{display:flex;flex:none;border:1px solid var(--line);border-radius:8px;overflow:hidden}.k-sg button{border:0;background:var(--panel-2);width:34px;font-size:13px;font-weight:700;padding:0}
+.k-core{display:grid;grid-template-columns:1fr 1.2fr;gap:5px}
+#tab-abil .k-slot select{height:36px;font-size:13.5px;padding-left:8px;padding-right:24px;background-position:right 11px center,right 6px center}
+/* 결과 */
+.k-sum{margin:8px 0 12px;font-size:15px}
+.k-unk{border:1px solid var(--amber);background:var(--u);border-radius:9px;padding:11px 13px;font-size:13.5px;margin-bottom:12px}
+.k-unk ul{margin:7px 0 0;padding:0;list-style:none}.k-unk li{margin-top:5px;display:flex;justify-content:space-between;align-items:center;gap:8px}.k-unk li button{flex:none}
+#tab-abil :is(.k-res,.k-brk,.k-card) table{width:100%;border-collapse:collapse;font-size:14px;min-width:0}
+#tab-abil :is(.k-res,.k-brk,.k-card) :is(th,td){padding:8px 6px;border:0;border-bottom:1px solid var(--line-soft);text-align:right;vertical-align:top;letter-spacing:0;text-transform:none;font-family:inherit;font-size:14px;background:none;color:inherit;font-variant-numeric:tabular-nums}
+#tab-abil :is(.k-res,.k-brk,.k-card) thead th{font-size:12.5px;color:var(--ink-2);font-weight:600}
+#tab-abil :is(.k-res,.k-brk,.k-card) :is(th,td):first-child{text-align:left;padding-left:0}
+#tab-abil :is(.k-res,.k-brk,.k-card) small{display:block;font-size:12px;font-weight:400;color:var(--ink-2)}
+.k-res tbody th{font-weight:600}.k-d.up b{color:var(--cond-green)}.k-d.dn b{color:var(--cond-red)}
+.k-d i{font-style:normal;font-size:12px;font-weight:600;margin-left:5px}.k-d.up i{color:var(--cond-green)}.k-d.dn i{color:var(--cond-red)}
+.k-tip{font-size:13px;color:var(--ink-2);margin:8px 0}
+#tab-abil details{margin-top:10px}#tab-abil summary{cursor:pointer;font-size:14px;font-weight:600;padding:7px 0}
+.k-brk{overflow-x:auto}#tab-abil .k-brk :is(th,td){text-align:left;font-size:13px}#tab-abil .k-brk table{min-width:520px}.k-brk tr:is(.off,.ex){color:var(--ink-2)}
+.k-ul{margin:4px 0;padding-left:18px;font-size:13.5px;color:var(--ink-2)}.k-ul li{margin-bottom:5px}
+/* 도감 */
+.k-chips{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-top:8px;scroll-margin-top:12px;font-size:15px}.k-chips span{display:contents}.k-chips .all{border-color:transparent;background:none}
+.k-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:12px;align-items:start}
+.k-card{background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--r);padding:14px 16px;min-width:0}
+.k-card header{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.k-card h4{margin:0;font-size:16px}.k-card header span{font-size:12.5px;color:var(--ink-2);text-align:right}
+.k-card p{font-size:14px;margin:9px 0 0}.k-card .k-sc{font-size:13px;color:var(--ink-2);margin-top:7px}
+.k-ef tbody th{font-weight:400}.k-ef td{font-weight:600;white-space:nowrap}.k-ef td span{display:block}.k-ef td span small{display:inline;margin-right:5px}#tab-abil .k-ef .g{color:var(--ink-2);font-weight:400}
+#tab-abil .k-ef small.c{color:var(--amber)}
+.k-ab{border:0;background:none;padding:0;text-align:left;border-bottom:1px dashed var(--ink-3)}
+.k-lv{margin-top:10px;font-size:14px}.k-lv ol{display:grid;grid-template-columns:repeat(9,1fr);gap:2px;list-style:none;margin:7px 0 0;padding:0}.k-lv li{text-align:center;font-size:13px;font-variant-numeric:tabular-nums;padding:3px 0;border-radius:5px;white-space:nowrap}.k-lv li small{display:block;font-size:11px;color:var(--ink-2)}.k-lv li.m{background:var(--panel-2);font-weight:700}.k-lv li.m small{font-weight:400}
+/* 떠 있는 것 */
+.k-pop,.k-toast{position:fixed;left:12px;right:12px;bottom:76px;margin:0 auto;max-width:480px;z-index:60;background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.25);padding:14px 16px;font-size:14px}
+.k-pop dl{display:grid;grid-template-columns:1fr auto;gap:6px 14px;margin:9px 0 0}.k-pop dt{color:var(--ink-2)}.k-pop dd{margin:0;font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.k-pop button{float:right;border:0;background:none;font-size:20px;line-height:1;padding:4px 8px;margin:-4px -6px 0 8px}
+.k-toast{z-index:70;display:flex;align-items:center;justify-content:space-between;gap:12px}.k-toast button{flex:none}
+.k-bar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;align-items:center;justify-content:center;gap:16px;padding:9px 16px calc(9px + env(safe-area-inset-bottom));background:var(--panel);border-top:1px solid var(--line);font-size:14px}
+.k-bar button{border:0;border-radius:8px;background:var(--navy);color:var(--panel)!important;padding:9px 16px;font-size:14px;font-weight:600;white-space:nowrap}
+.k-bar.off{display:none}
+.k-dlg{border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--ink);padding:20px;width:min(420px,calc(100vw - 32px))}.k-dlg::backdrop{background:rgba(0,0,0,.45)}
+.k-dlg h2{font-size:17px;margin:0}.k-dlg p{font-size:14px;color:var(--ink-2);margin:6px 0 12px}
+.k-dlg [data-put]{display:flex;justify-content:space-between;gap:12px;width:100%;text-align:left;border:1px solid var(--line);background:var(--panel-2);border-radius:9px;padding:12px;margin-bottom:7px;font-size:14px}.k-dlg [data-put] span{color:var(--ink-2);text-align:right}
+.k-dlg .x{border:0;background:none;padding:10px 0;width:100%;font-size:14px}
+@media (max-width:1040px){.k-two{grid-template-columns:minmax(0,1fr)}#tab-abil .k-stick{position:relative;top:0;max-height:none}}
+@media (max-width:767px){
+  .k-box{padding:16px 14px}
+  #tab-abil :is(select,input[type=search],input[type=number]),#tab-abil .k-slot select{height:44px;font-size:16px}
+  .k-seg button{min-height:42px}.k-seg{max-width:100%}.k-f.wide,.k-f.wide .k-seg{width:100%}.k-f.wide .k-seg button{flex:1;padding:0 2px;font-size:13px}
+  .k-ctl>.k-f{flex:1 1 140px}.k-ctl>.k-f:has(.k-seg){flex:0 1 auto}.k-ctl>.k-f.wide,.k-ctl>.k-f.grow{flex:1 1 100%}
+  .k-ins{grid-template-columns:1fr 1fr}.k-in.base{grid-column:1/-1}.k-in.base button{height:44px}
+  .k-chk{min-height:44px}.k-add{flex-direction:column}.k-add button{min-height:36px}#kTab tr>th:first-child{min-width:112px;width:112px}
+  .k-head{display:none}.k-slot{grid-template-columns:minmax(0,1fr);gap:6px;padding:12px 8px}.k-lab{display:flex;align-items:baseline;gap:8px}
+  .k-c{display:grid;grid-template-columns:34px minmax(0,1fr);align-items:center;gap:6px}.k-c>span{display:block;font-size:13px;font-weight:700}.k-c.mine>span{color:var(--navy)}.k-c.comp>span{color:var(--amber)}
+  .k-sg button{width:44px}.k-core{grid-template-columns:1fr 1fr}
+  #tab-abil :is(.k-note,.k-unk) button,.k-acts button,.k-chips button,.k-toast button{min-height:40px}
+  .k-bar{justify-content:space-between}
+}
 </style>
 </head>
 <body>
@@ -489,7 +405,7 @@ table.gtab td.gsel{outline:2px solid var(--navy);outline-offset:-2px}
       <div>
         <p class="eyebrow">컴투스프로야구 · 구종등급 &amp; 고유능력 자료실</p>
         <h1>컴프야 <em>자료실</em></h1>
-        <p class="sub">구종등급 계산기와 고유능력 도감을 한곳에 모았습니다. 레전드·에픽 투수 182명의 구종별 인게임 등급을 계산하고, 선수·코치·마스코트·코어까지 283개 효과를 조건별로 찾아 비교할 수 있습니다.</p>
+        <p class="sub">구종등급 계산기와 고유능력 도감을 한곳에 모았습니다. 레전드·에픽 투수 182명의 구종별 인게임 등급을 계산하고, 선수·코치·마스코트·코어의 효과를 찾아보고 내 세팅과 바꿔볼 세팅을 비교할 수 있습니다.</p>
       </div>
     </div>
     <div class="mastbtns">
@@ -630,877 +546,722 @@ table.gtab td.gsel{outline:2px solid var(--navy);outline-offset:-2px}
     </div><!-- /#tab-cut -->
 
   <div id="tab-abil" hidden>
+    <div class="k-top">
+      <div class="k-seg" id="kView" role="group" aria-label="보기">
+        <button type="button" data-v="grid">세팅 비교</button><button type="button" data-v="list">도감</button>
+      </div>
+      <span id="kSaved" class=""></span>
+    </div>
+    <p class="k-note" id="kNote" hidden></p>
 
-    <div class="abview">
-      <div class="segsm" id="abView" role="group">
-        <button type="button" data-v="list" aria-pressed="false">도감</button>
-        <button type="button" data-v="grid" aria-pressed="true">세팅 비교</button>
+    <div id="kGridV" hidden>
+      <section class="card k-box">
+        <div class="k-ctl">
+          <div class="k-f"><span>구분</span><div class="k-seg" id="kSide" role="group" aria-label="구분"><button type="button" data-v="b">타자</button><button type="button" data-v="p">투수</button></div></div>
+          <label class="k-f"><span>종류</span><select id="kSrc"><option>선수 고유능력</option><option>세 번째 고유능력</option><option>마스터 코치</option><option>코어 특성</option></select></label>
+          <label class="k-f"><span id="kClsL">분류</span><select id="kCls"></select></label>
+          <div class="k-f" id="kCellW"><span>표에 보이는 등급</span><div class="k-seg" id="kCell" role="group" aria-label="표에 보이는 등급"><button type="button" data-v="S">S</button><button type="button" data-v="SP">S+</button><button type="button" data-v="both">둘 다</button></div></div>
+        </div>
+        <div class="k-h"><h2>능력치 표 <small id="kTabN"></small></h2><label class="k-chk"><input type="checkbox" id="kOpen"> 조건 펼치기</label></div>
+        <div class="k-tabw" id="kTabW"><table id="kTab"></table></div>
+        <p class="k-hint">노란 칸은 조건이 붙는 수치입니다. 칸을 누르면 조건이 나옵니다.</p>
+      </section>
+
+      <section class="card k-box">
+        <h2>내 상황</h2>
+        <div class="k-ctl">
+          <div class="k-f wide"><span>합산 기준</span><div class="k-seg" id="kMode" role="group" aria-label="합산 기준"><button type="button" data-v="base">상시만</button><button type="button" data-v="setup">라인업까지</button><button type="button" data-v="sit">이 상황에서</button><button type="button" data-v="max">최대치 참고</button></div></div>
+        </div>
+        <p class="k-hint" id="kModeTx"></p>
+        <div class="k-ins" id="kWho"></div>
+        <div id="kSit" hidden>
+          <h3>경기 장면 <small>고른 항목에 필요한 것만 나옵니다</small></h3>
+          <div class="k-ins" id="kSitIn"></div>
+          <label class="k-chk" id="kWildWrap"><input type="checkbox" id="kWild"> 타격 타이밍·결정구처럼 지정할 수 없는 조건도 발동한다고 가정</label>
+        </div>
+      </section>
+
+      <div class="k-two">
+        <section class="card k-box">
+          <div class="k-h"><h2>세팅</h2><label class="k-chk"><input type="checkbox" id="kChg"> 바뀐 항목만 보기</label></div>
+          <div class="k-acts"><button type="button" data-act="copy">내 세팅 → 비교 세팅 복사</button><button type="button" data-act="cm">내 세팅 비우기</button><button type="button" data-act="cc">비교 세팅 비우기</button></div>
+          <div id="kForm"></div>
+        </section>
+        <section class="card k-box k-stick" id="kResBox" tabindex="-1" aria-label="비교 결과">
+          <h2>비교 결과</h2>
+          <p class="k-sum" id="kSum"></p>
+          <div class="k-unk" id="kUnk" hidden></div>
+          <div class="k-res" id="kRes"></div>
+          <label class="k-chk" id="kHid"><input type="checkbox" id="kDiffOnly"> <span id="kHidTx"></span></label>
+          <p class="k-tip" id="kTip" hidden></p>
+          <details id="kBrkW"><summary>적용·제외 내역</summary><div class="k-brk" id="kBrk"></div></details>
+          <details><summary>계산 방식</summary><ul class="k-ul">
+            <li>도감에 적힌 수치를 단순히 더한 값입니다. 게임 안에서 실제로 겹치는 방식은 확인되지 않았습니다.</li>
+            <li>모든 능력치, 팀 전체, 앞 타자, 상대에게 걸리는 효과는 따로 셉니다.</li>
+            <li>아래 작은 <b>최대</b>는 경기 상황 조건을 전부 최대로 가정한 참고값입니다.</li>
+            <li>자료에 수석코치의 타자 적용 범위와 감독의 투수 적용 범위가 없어 전체로 계산합니다.</li>
+            <li>코어 Lv.9 수치는 확인되지 않았습니다. 레전드 코어 Lv.1~8은 노멀·플래티넘과 같은 표를 씁니다.</li></ul></details>
+        </section>
       </div>
     </div>
 
-    <div id="viewList">
+    <div id="kListV" hidden>
+      <section class="card k-box">
+        <div class="k-ctl">
+          <label class="k-f grow"><span>이름·효과 검색</span><input type="search" id="kfQ" placeholder="캡틴, 홈런, 득점권" autocomplete="off" spellcheck="false"></label>
+          <div class="k-f"><span>구분</span><div class="k-seg" id="kfSide" role="group" aria-label="구분"><button type="button" data-v="">전체</button><button type="button" data-v="b">타자</button><button type="button" data-v="p">투수</button></div></div>
+          <label class="k-f"><span>종류</span><select id="kfSrc"></select></label>
+          <label class="k-f"><span>효과</span><select id="kfAb"></select></label>
+        </div>
+        <label class="k-chk"><input type="checkbox" id="kfCond" checked> 효과로 찾을 때 조건부 효과도 포함</label>
+        <div class="k-chips"><b id="kCnt" aria-live="polite"></b><span id="kChips"></span></div>
+      </section>
+      <div id="kList"></div>
+      <p class="k-hint">수록: <span id="kRange"></span></p>
+    </div>
 
-    <section class="card abcard">
-      <p class="eyebrow">검색 조건</p>
-      <div class="abgrid">
-        <div class="abf">
-          <span class="ablab">구분</span>
-          <div class="segsm" id="abSide" role="group">
-            <button type="button" data-v="" aria-pressed="true">전체</button>
-            <button type="button" data-v="타자" aria-pressed="false">타자</button>
-            <button type="button" data-v="투수" aria-pressed="false">투수</button>
-          </div>
-        </div>
-        <div class="abf">
-          <span class="ablab">올려주는 능력치</span>
-          <select id="abAbil"></select>
-        </div>
-        <div class="abf">
-          <span class="ablab">스킬명 검색</span>
-          <input id="abQ" type="search" placeholder="예: 캡틴 / 약속의 8회 / 득점권" spellcheck="false">
-        </div>
-      </div>
-      <div class="abf" style="margin-top:13px">
-        <span class="ablab">출처</span>
-        <div class="abchips" id="abSrc"></div>
-      </div>
-      <label class="abtog"><input type="checkbox" id="abCondOn" checked><span>조건부 효과도 포함 (끄면 상시 효과만)</span></label>
-    </section>
-
-    <section class="card abcard">
-      <h2>도감 <small id="abCount"></small></h2>
-      <p class="lead">표시 기준은 <b>S등급</b>입니다. 효과의 <b>능력치 이름을 누르면</b> 그 능력치를 올려주는 항목만 모아 보여줍니다.
-        <b>원문 펼치기</b>로 게임 안 설명 그대로와 S+ 수치를 확인할 수 있습니다.</p>
-      <div class="ablist" id="abList"></div>
-    </section>
-
-    <section class="card abcard" id="abSimWrap" hidden>
-      <h2>비슷한 유형 <small id="abSimLab"></small></h2>
-      <p class="lead">선택한 능력치와 같은 계열에서, 다른 이름으로 같은 역할을 하는 효과들입니다.</p>
-      <div class="ablist" id="abSim" style="max-height:420px"></div>
-    </section>
-
-    <section class="card abcard">
-      <h2>수록 범위</h2>
-      <div class="cutgrid" id="abStat"></div>
-      <p class="abnote">· 선수 고유능력은 S / S+ 두 기준, 그 외는 각 항목의 기준 등급(S · A · Lv.10 · 세트)만 수록했습니다.<br>
-        · 경기 상황 시너지처럼 %로 표기되는 효과는 수치 합산에서 빠지고 설명만 표시됩니다.</p>
-    </section>
-
-    </div><!-- /#viewList -->
-
-    <div id="viewGrid" hidden>
-
-    <section class="card abcard" id="gCtl">
-      <p class="eyebrow">표 조건</p>
-      <div class="abgrid">
-        <div class="abf">
-          <span class="ablab">구분</span>
-          <div class="segsm" id="gSide" role="group">
-            <button type="button" data-v="타자" aria-pressed="true">타자</button>
-            <button type="button" data-v="투수" aria-pressed="false">투수</button>
-          </div>
-        </div>
-        <div class="abf">
-          <span class="ablab">출처</span>
-          <select id="gSrc">
-            <option value="선수 고유능력">선수 고유능력</option>
-            <option value="세 번째 고유능력">세 번째 고유능력</option>
-            <option value="마스터 코치">마스터 코치 전용</option>
-            <option value="코어 특성">코어 특성</option>
-          </select>
-        </div>
-        <div class="abf" id="gClsWrap">
-          <span class="ablab">등급 · 분류</span>
-          <select id="gCls">
-            <option value="">전체</option>
-            <option value="레전드">레전드</option>
-            <option value="플래티넘">플래티넘</option>
-          </select>
-        </div>
-      </div>
-      <div class="abgrid" style="margin-top:13px">
-        <div class="abf">
-          <span class="ablab">셀 표기</span>
-          <div class="segsm" id="gCell" role="group">
-            <button type="button" data-v="S" aria-pressed="false">S</button>
-            <button type="button" data-v="SP" aria-pressed="false">S+</button>
-            <button type="button" data-v="both" aria-pressed="true">S · S+</button>
-          </div>
-        </div>
-        <div class="abf" id="gCondWrap" hidden>
-          <span class="ablab">발동 조건</span>
-          <select id="gCond"></select>
-        </div>
-        <div class="abf">
-          <span class="ablab">조건 표기</span>
-          <label class="abtog" style="margin-top:0"><input type="checkbox" id="gShowCond"><span>셀 안에 조건문 펼치기</span></label>
-        </div>
-      </div>
-    </section>
-
-    <section class="card abcard">
-      <h2>능력치 표 <small id="gLab"></small></h2>
-      <p class="lead">행은 스킬, 열은 그 스킬이 올려주는 능력치입니다. 각 행의 <b>내</b> · <b>비교</b> 버튼을 누르면
-        아래 <b>내 세팅 / 비교 세팅</b>의 해당 칸에 바로 들어갑니다. 설명만 보고 싶을 때는 위 <b>도감</b>으로 넘어가세요.</p>
-      <div class="gwrap"><table class="gtab" id="gTab"></table></div>
-      <div class="gtip" id="gTip" hidden></div>
-      <p class="glegend"><em></em> 조건이 붙는 수치입니다. <b>셀을 누르면</b> 능력치 이름과 발동 조건이 아래 작은 창에 뜹니다
-        (마우스를 올려도 같은 내용이 나옵니다). 모든 셀의 조건을 한눈에 보시려면 위 <b>조건 표기</b>를 켜세요.<br>
-        빈 칸(·)은 그 스킬이 해당 능력치를 건드리지 않는다는 뜻입니다. 열 이름에 마우스를 올리면 전체 이름이 나옵니다.</p>
-    </section>
-
-    <section class="card abcard">
-      <h2>세팅 비교</h2>
-      <p class="lead">왼쪽이 <b>지금 내 세팅</b>, 오른쪽이 <b>바꿔볼 세팅</b>입니다. 한 줄만 다르게 고르면
-        그 변화가 능력치 수치로 얼마인지 아래에 바로 나옵니다.
-        선택한 값은 <b>이 브라우저에만</b> 저장되고 비우기 전까지 유지됩니다 — 같은 주소로 접속한 다른 사람에게는 보이지 않습니다.</p>
-      <div class="abgrid" style="margin-bottom:15px">
-        <div class="abf">
-          <span class="ablab">합산 기준</span>
-          <div class="segsm" id="sBasis" role="group">
-            <button type="button" data-v="base" aria-pressed="false">상시만</button>
-            <button type="button" data-v="setup" aria-pressed="true">세팅 조건까지</button>
-            <button type="button" data-v="sit" aria-pressed="false">이 상황에서</button>
-            <button type="button" data-v="max" aria-pressed="false">전부 최대</button>
-          </div>
-        </div>
-        <div class="abf">
-          <span class="ablab">등급 기준</span>
-          <div class="segsm" id="sGrade" role="group">
-            <button type="button" data-v="S" aria-pressed="true">S</button>
-            <button type="button" data-v="SP" aria-pressed="false">S+</button>
-          </div>
-        </div>
-        <div class="abf"></div>
-      </div>
-      <div class="sitbox" id="sitBox" hidden>
-        <div class="sitgrid">
-          <label><span>주자</span><select id="sRun">
-            <option value="0">없음</option><option value="1">1명</option>
-            <option value="2">2명 · 득점권</option><option value="3">만루</option></select></label>
-          <label><span>아웃</span><select id="sOut">
-            <option value="0">0아웃</option><option value="1">1아웃</option><option value="2">2아웃</option></select></label>
-          <label><span>이닝</span><select id="sInn">
-            <option value="1">1회</option><option value="2">2회</option><option value="3">3회</option>
-            <option value="4">4회</option><option value="5">5회</option><option value="6">6회</option>
-            <option value="7">7회</option><option value="8">8회</option><option value="9">9회 이후</option></select></label>
-          <label><span>상대 손</span><select id="sHand">
-            <option value="R">우</option><option value="L">좌</option></select></label>
-          <label><span>점수</span><select id="sScore">
-            <option>동점</option><option>1~2점 리드</option><option>3점 리드</option><option>4점 이상 리드</option>
-            <option>1~2점 열세</option><option>3점 열세</option><option>4점 이상 열세</option></select></label>
-          <label><span>컨디션</span><select id="sCond">
-            <option>최상</option><option>보통</option><option>나쁨</option></select></label>
-          <label><span>경기 기록</span><select id="sProg">
-            <option value="0">없음</option><option value="1">1단계</option>
-            <option value="2">2단계</option><option value="3">3단계</option></select></label>
-          <label><span>실점</span><select id="sScored">
-            <option value="0">무실점</option><option value="1">실점 후</option></select></label>
-        </div>
-        <label class="abtog"><input type="checkbox" id="sWild"><span>타격 타이밍·결정구처럼 지정할 수 없는 조건도 발동한다고 가정</span></label>
-      </div>
-      <div class="setbar">
-        <button class="abbtn" type="button" data-clr="copy">비교 세팅 ← 내 세팅 복사</button>
-        <button class="abbtn" type="button" data-clr="mine">내 세팅 비우기</button>
-        <button class="abbtn" type="button" data-clr="comp">비교 세팅 비우기</button>
-      </div>
-      <div class="setwrap"><table class="settab" id="setTab"></table></div>
-      <div class="abdiff" id="abDiff" style="margin-top:16px"></div>
-      <details class="brk" id="brkWrap" hidden><summary></summary>
-        <div style="overflow-x:auto"><table class="brktab" id="brkTab"></table></div></details>
-      <p class="abnote">· <b>합산 기준</b> — <b>상시만</b>은 조건 없이 늘 붙는 수치만, <b>세팅 조건까지</b>는 타순·보직·세트처럼
-          맞춰두면 항상 참인 조건을 포함, <b>전부 최대</b>는 경기 상황 조건까지 전부 최대로 더합니다.
-          <b>이 상황에서</b>는 주자·아웃·이닝 같은 장면을 지정하면 그 장면에서 실제로 터지는 효과만, 단계까지 맞춰서 더합니다.
-          괄호 안 <b>최대</b>는 언제나 전부 최대로 계산한 값입니다. 아래 <b>조건별 내역</b>에서 무엇이 왜 빠졌는지 줄 단위로 볼 수 있습니다.<br>
-        · 수치가 <b>1/2/3단계</b>로 쌓이는 효과는 최대 발동 기준으로 더합니다.<br>
-        · <b>대상</b>이 다른 효과는 합치지 않고 따로 셉니다. (본인 / 팀 타자 / 팀 투수 / 상대 등)<br>
-        · 코치 네 자리는 위 <b>구분</b>에 따라 바뀝니다 — 타자는 감독·수석·타격·주&amp;수, 투수는 감독·수석·투수·불펜.
-          감독·수석 자리에 반대 구분 카드를 넣었다면 그 줄은 <b>없음</b>으로 두세요.<br>
-        · <b>코어 3칸</b>은 티어가 고정돼 있지 않습니다. 각 칸에서 특성을 고르고 그 안에서 레벨을 고르면 됩니다
-          (Lv.6 노멀 최대 · Lv.8 플래티넘 최대 · Lv.10 레전드 최대). Lv.9 수치만 아직 확인되지 않았습니다.<br>
-        · <b>멘토 세트덱</b>은 E~S 여섯 등급이 모두 들어 있고, 등급별 효과는 누적되지 않습니다.</p>
-    </section>
-
-    </div><!-- /#viewGrid -->
-
+    <div class="k-pop" id="kPop" role="status" hidden></div>
+    <div class="k-toast" id="kToast" role="status" hidden></div>
+    <div class="k-bar" id="kBar" hidden><span id="kBarTx"></span><button type="button" data-jump="1">결과 보기</button></div>
+    <div class="k-vh" id="kLive" aria-live="polite"></div>
+    <dialog class="k-dlg" id="kDlg" aria-labelledby="kDlgT"><h2 id="kDlgT"></h2><p id="kDlgP"></p><div id="kDlgL"></div><button type="button" class="x" data-dlgx="1">취소</button></dialog>
   </div><!-- /#tab-abil -->
 
 <script>
 (function(){
-var P={"AB":["상대 투수 실투 유도","안타","모든 능력치","장타","파워","정확","홈런","상대 투수 투구 위치 예측","도루 성공","타격 타이밍 한 단계 향상","라인드라이브성 타구 생산","범타 생성","포심 착시효과","피안타 감소","포심 외 구종 움직임","탈삼진","구위","체력 소모 감소%","제구","장타 억제","타격 타이밍 한 단계 저하","체력 제외 능력치","결정구 발동","땅볼 억제","볼넷","삼진 억제","타구의 위력","땅볼","홈런 억제","선구","주력","수비","체력","직구","변화구","볼넷 억제"],"CD":["","루상 주자 1/2/3명일 때","루상 주자 1/2/3명","앞 타자에게 우산효과","에게 우산효과","팀 장타 수 1/2/3개 이상","선수 안타 수 1/2/3개 이상","3~5번 타자","3~5번 모두 보유","3~5번 타자 모두 보유","2점 차 이하 승부 시","2점 차 이하 승부","네 번째 타석 전까지","타석과 루상에 있을 때","가장 좋은 타격 타이밍","컨디션 보통/최상","타격 타이밍이 가장 좋을 때","종합 능력치가 더 높을 때","득점권에서","1번 타순","4번 타순","홈런 후","홈런 후 도루 성공 후","도루 성공 후","경기 중 안타 1개 이상 기록 시","경기 중 안타 1개 이상 기록","8회부터","탈삼진 2~3/4~5/6개 이상","2~3/4~5/6이닝 이상","조건 충족 시 추가","1~3선발","1~3선발 모두 보유 시","1~3선발 모두 보유","선발 등판 시","체력 능력치 15당","선발 투수로 등판 시","등판 후 3이닝 동안","경기 중 출루했던 타자 상대 시","와 주자의","루상 주자가 자책일 때","루상 주자가 자책일 때 감소된 능력치 복구","상대","2스트라이크에서","결정구 투구 시","결정구를 던지면","9회 이후 동점 또는 리드 중","첫 실점 이후","첫 실점 이후 노아웃 상황에서","첫 실점 이후 노아웃 상황","아웃 카운트 2개마다","등판 두 번째 이닝부터 첫 타자 상대 시","아웃 카운트 2개를 잡을 때마다","등판 두 번째 이닝부터 첫 타자를 상대할 때","첫 실점 전까지","4회 이후 중간계투 또는 마무리 등판 시","등판한 이닝","4회 이후 중간계투나 마무리로 등판하면","등판한 이닝에는","1아웃 이상","득점권(주자 2루 이상)","주자 없음(0명)","주자 있음(1명 이상)","노아웃","2아웃","좌투수 상대","우투수 상대","좌타자 상대","우타자 상대","1~2번 타자","6~9번 타자","동일 팀 선수 7명 이하일 때 모든 선수","국가대표 1~5번 타자","국가대표 5~9번 타자","1~2선발","3~5선발","1~2중계·마무리","3~5중계","국가대표 1~5선발","국가대표 불펜","해당 연도 선수 · 오버롤 상한 이하","해당 팀 선수 · 오버롤 상한 이하","해당 연도 선수 · 정확 상한 이하","해당 팀 선수 · 체력 상한 이하","해당 연도 선수 · 파워 상한 이하","해당 팀 선수 · 선구 상한 이하","해당 연도 선수 · 주력 상한 이하","해당 팀 선수 · 수비 상한 이하","해당 연도 선수 · 구위 상한 이하","해당 팀 선수 · 직구 상한 이하","해당 연도 선수 · 제구 상한 이하","해당 팀 선수 · 변화구 상한 이하","3세트 · 주자 1명 이상","6세트 · 3점 이내 승부","같은 색 코어 3개 장착","멘토 등록 타자 1명 이상","멘토 등록 타자 2명 이상","멘토 등록 타자 4명 이상","멘토 등록 타자 7명 이상","멘토 등록 타자 10명 이상","멘토 등록 타자 14명 이상","멘토 등록 투수 1명 이상","멘토 등록 투수 2명 이상","멘토 등록 투수 4명 이상","멘토 등록 투수 6명 이상","멘토 등록 투수 8명 이상","멘토 등록 투수 11명 이상"],"SRC":["선수 고유능력","마스터 코치","세 번째 고유능력","코치 연도·팀","코어 특성","마스코트","코어 보석 세트","멘토 세트덱","경기 상황 시너지","세트덱"],"TG":["본인","팀 타자","앞 타자","상대","팀 투수","대상 선수","장착 선수","멘토 등록 선수"],"GR":["","레전드","플래티넘","일반","마스터","Lv.1","Lv.2","Lv.3","Lv.4","Lv.5","Lv.6 · 노멀 최대","Lv.7","Lv.8 · 플래티넘 최대","Lv.10 · 레전드 최대","E","D","C","B","A","S"],"BS":["S","A","Lv.1","Lv.2","Lv.3","Lv.4","Lv.5","Lv.6","Lv.7","Lv.8","Lv.10","세트","E","D","C","B"],"NT":["","실투 유도와 안타 강화","개인 효과와 팀 타자 효과를 함께 제공","주자가 많을수록 안타 강화","본인과 바로 앞 타자 장타 지원","능력치와 안타를 함께 강화","보유 선수 수가 아닌 팀 장타 기록 조건","본인의 안타 기록에 따라 강화","중심 타순 배치 및 공동 보유 조건","접전에서 장타 추가","홈런·장타 강화","이름은 레전드지만 분류는 플래티넘","출루 후에도 상대 투수 약화","투구 위치 예측","도루 강화","타격 타이밍 보정","최상 타이밍·컨디션 조건","강한 투수 상대 조건","라인드라이브 강화","득점권 장타 강화","1번 타자용 타이밍 보정","4번 타자용 라인드라이브 강화","홈런과 도루 기록에 따른 추가 효과","첫 안타 이후 장타 추가","후반 장타 추가","포심 추가 효과","개인 효과와 팀 투수 효과를 함께 제공","주자가 많을수록 피안타 억제 강화","포심 외 구종 추가 효과","능력치와 범타 생성을 함께 강화","탈삼진 기록에 따라 강화","투구 이닝에 따라 강화","선발 순번과 공동 보유 조건","접전에서 장타 억제 추가","선발·체력 능력치 조건","등판 초기 추가 효과","이미 출루한 타자 상대 강화","타자와 주자를 함께 약화","본인 책임 주자가 있는 상황의 강화","상대 타격 타이밍 저하","2스트라이크 이후 결정구 강화","강한 타자 상대 조건","후반 동점·리드 상황 강화","실점 이후 효과, 노아웃 추가 조건","아웃 누적 및 이닝 첫 타자 조건","무실점 유지 중 효과","구원 등판 조건, 등판 이닝 추가 효과","아웃 확보 후 장타 억제 추가","후반 장타 억제 추가","조건 7종 × 효과 7종","대상별 단일 능력치 +6","오버롤 기준치 이하 선수에만 적용","정확 기준치 이하 선수에만 적용","체력 기준치 이하 선수에만 적용","파워 기준치 이하 선수에만 적용","선구 기준치 이하 선수에만 적용","주력 기준치 이하 선수에만 적용","수비 기준치 이하 선수에만 적용","구위 기준치 이하 선수에만 적용","직구 기준치 이하 선수에만 적용","제구 기준치 이하 선수에만 적용","변화구 기준치 이하 선수에만 적용","중간 레벨 · Lv.9 수치 미확인","노멀 최대 레벨 · Lv.9 수치 미확인","플래티넘 최대 레벨 · Lv.9 수치 미확인","레전드 최대 레벨 · Lv.9 수치 미확인","세트 조건 충족 시에만 적용","코어 최대 3개 장착","등급별 효과는 누적되지 않음","%는 화면 표기 · 시뮬레이션에서는 별도 환산","해당 구단 세트덱 착용","해당 연도 세트덱 착용","구성 요건 완화","해당 팀·연도 선수 11명 이하","보강 적용 및 전체 슬롯 활성화 필요"],"SC":["","해당 선수","감독 1~9번 · 타격코치 1~5번 · 주&수코치 6~9번","수석코치 1~5선발·중계·마무리 · 투수코치 1~5선발 · 불펜코치 중계·마무리","1~2번 타자","3~5번 타자","6~9번 타자","동일 팀 선수 7명 이하일 때 모든 선수","국가대표 1~5번 타자","국가대표 5~9번 타자","1~2선발","3~5선발","1~2중계·마무리","3~5중계","국가대표 1~5선발","국가대표 불펜","감독 / 연도 효과","감독 / 팀 효과","수석코치 / 연도 효과","수석코치 / 팀 효과","타격코치 / 연도 효과","타격코치 / 팀 효과","주&수코치 / 연도 효과","주&수코치 / 팀 효과","투수코치 / 연도 효과","투수코치 / 팀 효과","불펜코치 / 연도 효과","불펜코치 / 팀 효과","장착 선수","같은 팀 선수","멘토가 등록된 선수","주자 없음","주자 1루 이상","주자 2루 이상","만루","해당 구단 세트덱 착용","해당 연도 세트덱 착용","구성 요건 완화","해당 팀·연도 선수 11명 이하","보강 적용 및 전체 슬롯 활성화 필요"],"E":[["타자",0,1,"위압감",0,1,1,"상대 투수 실투 유도 +48; 안타 +56","상대 투수 실투 유도 능력 +54; 안타 능력 +62",[[0,[48],0,0],[1,[56],0,0]],[[0,[54],0,0],[1,[62],0,0]]],["타자",0,1,"캡틴",0,1,2,"본인 모든 능력치 +6, 안타 +31; 본인 포함 모든 타자 모든 능력치 +6","본인 모든 능력치 +7; 안타 능력 +36; 조건·추가: 본인 포함 모든 타자의 모든 능력치 +7",[[2,[6],0,0],[1,[31],0,0],[2,[6],0,1]],[[2,[7],0,0],[1,[36],0,0],[2,[7],0,1]]],["타자",0,1,"슈퍼스타",0,1,3,"안타 +46; 루상 주자 1/2/3명일 때 안타 +46/+92/+138 추가","안타 능력 +50; 조건·추가: 루상 주자 1/2/3명: 안타 능력 +50/+100/+150 추가",[[1,[46],0,0],[1,[46,92,138],1,0]],[[1,[50],0,0],[1,[50,100,150],2,0]]],["타자",0,1,"핵심타자",0,1,4,"장타 +70; 앞 타자에게 우산효과: 장타 +35","장타 능력 +78; 조건·추가: 앞 타자에게 우산효과: 장타 능력 +39",[[3,[70],0,0],[3,[35],3,0]],[[3,[78],0,0],[3,[39],4,2]]],["타자",0,1,"베테랑",0,1,5,"모든 능력치 +16; 안타 +32","모든 능력치 +17; 안타 능력 +40",[[2,[16],0,0],[1,[32],0,0]],[[2,[17],0,0],[1,[40],0,0]]],["타자",0,1,"대포군단",0,1,6,"장타 +76, 파워 +3; 팀 장타 수 1/2/3개 이상: 장타 +8/+15/+23, 파워 +1/+2/+3 추가","장타 능력 +83; 파워 능력치 +3; 조건·추가: 팀 장타 수 1/2/3개 이상: 장타 +8/+17/+25, 파워 +1/+2/+3 추가",[[3,[76],0,0],[4,[3],0,0],[3,[8,15,23],5,0],[4,[1,2,3],5,0]],[[3,[83],0,0],[4,[3],0,0],[3,[8,17,25],5,0],[4,[1,2,3],5,0]]],["타자",0,1,"타격의 달인",0,1,7,"안타 +74, 정확 +3; 선수 안타 수 1/2/3개 이상: 안타 +7/+15/+22, 정확 +1/+2/+3 추가","안타 능력 +81; 정확 능력 +3; 조건·추가: 선수 안타 수 1/2/3개 이상: 안타 +8/+16/+24, 정확 +1/+2/+3 추가",[[1,[74],0,0],[5,[3],0,0],[1,[7,15,22],6,0],[5,[1,2,3],6,0]],[[1,[81],0,0],[5,[3],0,0],[1,[8,16,24],6,0],[5,[1,2,3],6,0]]],["타자",0,1,"다이너마이트",0,1,8,"장타 +76; 3~5번 타자: 상대 투수 실투 유도 +36; 3~5번 모두 보유: 정확·파워 각각 +5","장타 능력 +82; 조건·추가: 3~5번 타자: 상대 투수 실투 유도 +40; 3~5번 타자 모두 보유: 정확·파워 각각 +5",[[3,[76],0,0],[0,[36],7,0],[5,[5],8,0],[4,[5],8,0]],[[3,[82],0,0],[0,[40],7,0],[5,[5],9,0],[4,[5],9,0]]],["타자",0,1,"불굴의 승부사",0,1,9,"모든 능력치 +17, 안타 +36; 2점 차 이하 승부 시 장타 +8","모든 능력치 +18; 안타 능력 +39; 조건·추가: 2점 차 이하 승부: 장타 능력 +9",[[2,[17],0,0],[1,[36],0,0],[3,[8],10,0]],[[2,[18],0,0],[1,[39],0,0],[3,[9],11,0]]],["타자",0,2,"슬러거",0,1,10,"홈런 +39, 장타 +20","홈런 능력 +43; 장타 능력 +22",[[6,[39],0,0],[3,[20],0,0]],[[6,[43],0,0],[3,[22],0,0]]],["타자",0,2,"레전드",0,1,11,"모든 능력치 +8; 네 번째 타석 전까지 모든 능력치 +3 추가, 안타 +24","모든 능력치 +9; 조건·추가: 네 번째 타석 전까지: 모든 능력치 +3 추가, 안타 능력 +26",[[2,[8],0,0],[2,[3],12,0],[1,[24],12,0]],[[2,[9],0,0],[2,[3],12,0],[1,[26],12,0]]],["타자",0,2,"카리스마",0,1,12,"타석과 루상에 있을 때 상대 투수 모든 능력치 -9","상대 투수의 모든 능력치 -10; 조건·추가: 본인이 타석 또는 루상에 있을 때",[[2,[-9],13,3]],[[2,[-10],0,3]]],["타자",0,2,"예지력",0,1,13,"상대 투수 투구 위치 예측 능력 +45","상대 투수의 투구 위치 예측 능력 +48",[[7,[45],0,0]],[[7,[48],0,0]]],["타자",0,2,"주루도사",0,1,14,"도루 성공 능력 +49","도루 성공 능력 +53",[[8,[49],0,0]],[[8,[53],0,0]]],["타자",0,2,"배팅머신",0,1,15,"타격 타이밍 한 단계 향상 능력 +42; 가장 좋은 타이밍·헛스윙에는 미발동","타격 타이밍을 한 단계 끌어올릴 능력 +45; 조건·추가: 가장 좋은 타이밍과 헛스윙에는 발동하지 않음",[[9,[42],0,0]],[[9,[45],0,0]]],["타자",0,2,"게스히터",0,1,16,"가장 좋은 타격 타이밍: 홈런 +60; 컨디션 보통/최상: 홈런 +10/+20 추가","타격 타이밍이 가장 좋을 때 홈런 능력 +65; 조건·추가: 컨디션 보통/최상: 홈런 능력 +10/+20 추가",[[6,[60],14,0],[6,[10,20],15,0]],[[6,[65],16,0],[6,[10,20],15,0]]],["타자",0,2,"에이스킬러",0,1,17,"상대 투수 종합 능력치가 더 높을 때 안타 +48","안타 능력 +52; 조건·추가: 상대 투수의 종합 능력치가 더 높을 때",[[1,[48],17,3]],[[1,[52],0,0]]],["타자",0,2,"스프레이 히터",0,1,18,"라인드라이브성 타구 생산 +56","라인드라이브성 타구 생산 능력 +60",[[10,[56],0,0]],[[10,[60],0,0]]],["타자",0,2,"클러치 히터",0,1,19,"득점권에서 장타 +58","장타 능력 +62; 조건·추가: 득점권에서",[[3,[58],18,0]],[[3,[62],0,0]]],["타자",0,2,"리드오프",0,1,20,"1번 타순: 타격 타이밍 한 단계 향상 능력 +60; 가장 좋은 타이밍·헛스윙에는 미발동","타격 타이밍을 한 단계 끌어올릴 능력 +63; 조건·추가: 1번 타순; 가장 좋은 타이밍과 헛스윙에는 발동하지 않음",[[9,[60],19,0]],[[9,[63],0,0]]],["타자",0,2,"파워히터",0,1,21,"4번 타순: 라인드라이브성 타구 생산 +70","라인드라이브성 타구 생산 능력 +75; 조건·추가: 4번 타순에서",[[10,[70],20,0]],[[10,[75],0,0]]],["타자",0,2,"호타준족",0,1,22,"장타 +38, 도루 성공 +30; 홈런 후 도루 성공 +9, 도루 성공 후 장타 +12 추가","장타 능력 +42; 도루 성공 능력 +33; 조건·추가: 홈런 후 도루 성공 능력 +10; 도루 성공 후 장타 능력 +13 추가",[[3,[38],0,0],[8,[30],0,0],[8,[9],21,0],[3,[12],22,0]],[[3,[42],0,0],[8,[33],0,0],[8,[10],21,0],[3,[13],23,0]]],["타자",0,2,"멀티히터",0,1,23,"안타 +64; 경기 중 안타 1개 이상 기록 시 장타 +15","안타 능력 +69; 조건·추가: 경기 중 안타 1개 이상 기록: 장타 능력 +16",[[1,[64],0,0],[3,[15],24,0]],[[1,[69],0,0],[3,[16],25,0]]],["타자",0,2,"약속의 8회",0,1,24,"안타 +60; 8회부터 장타 +22","안타 능력 +66; 조건·추가: 8회부터 장타 능력 +24",[[1,[60],0,0],[3,[22],26,0]],[[1,[66],0,0],[3,[24],26,0]]],["투수",0,1,"라이징 패스트볼",0,1,25,"범타 생성 +72; 포심 투구 시 착시효과 +49","범타 생성 능력 +78; 조건·추가: 포심 투구 시 착시효과 +55",[[11,[72],0,0],[12,[49],0,0]],[[11,[78],0,0],[12,[55],0,0]]],["투수",0,1,"캡틴",0,1,26,"본인 모든 능력치 +6, 피안타 감소 +36; 본인 포함 모든 투수의 모든 능력치 +6","본인 모든 능력치 +7; 피안타 감소 능력 +40; 조건·추가: 본인 포함 모든 투수의 모든 능력치 +7",[[2,[6],0,0],[13,[36],0,0],[2,[6],0,4]],[[2,[7],0,0],[13,[40],0,0],[2,[7],0,4]]],["투수",0,1,"슈퍼스타",0,1,27,"피안타 감소 +30; 루상 주자 1/2/3명일 때 피안타 감소 +30/+60/+90 추가","피안타 감소 능력 +33; 조건·추가: 루상 주자 1/2/3명: 피안타 감소 능력 +33/+66/+99 추가",[[13,[30],0,0],[13,[30,60,90],1,0]],[[13,[33],0,0],[13,[33,66,99],2,0]]],["투수",0,1,"팔색조",0,1,28,"범타 생성 +55; 포심 외 구종 사용 시 공의 움직임 +47","범타 생성 능력 +59; 조건·추가: 포심을 제외한 구종 사용 시 공의 움직임 +51",[[11,[55],0,0],[14,[47],0,0]],[[11,[59],0,0],[14,[51],0,0]]],["투수",0,1,"베테랑",0,1,29,"모든 능력치 +16, 범타 생성 +48","모든 능력치 +17; 범타 생성 능력 +56",[[2,[16],0,0],[11,[48],0,0]],[[2,[17],0,0],[11,[56],0,0]]],["투수",0,1,"닥터K",0,1,30,"피안타 감소 +49, 탈삼진 +50, 구위 +3; 탈삼진 2~3/4~5/6개 이상: 피안타 감소 +5/+10/+15, 탈삼진 +5/+10/+15, 구위 +1/+2/+3 추가","피안타 감소 능력 +53; 탈삼진 능력 +55; 구위 능력치 +3; 조건·추가: 탈삼진 2~3/4~5/6개 이상: 피안타 감소 +5/+11/+16, 탈삼진 +6/+11/+17, 구위 +1/+2/+3 추가",[[13,[49],0,0],[15,[50],0,0],[16,[3],0,0],[13,[5,10,15],27,0],[15,[5,10,15],27,0],[16,[1,2,3],27,0]],[[13,[53],0,0],[15,[55],0,0],[16,[3],0,0],[13,[5,11,16],27,0],[15,[6,11,17],27,0],[16,[1,2,3],27,0]]],["투수",0,1,"투혼",0,1,31,"피안타 감소 +66, 체력 소모량 10% 감소; 2~3/4~5/6이닝 이상: 피안타 감소 +13/+33/+66, 체력 소모량 5/10/20% 추가 감소","피안타 감소 능력 +72; 체력 수치 소모량 10% 감소; 조건·추가: 2~3/4~5/6이닝 이상: 피안타 감소 +14/+36/+72; 체력 수치 소모량 5/10/20% 추가 감소",[[13,[66],0,0],[13,[13,33,66],28,0],[17,[10],0,0],[17,[5,10,20],29,0]],[[13,[72],0,0],[13,[14,36,72],28,0],[17,[10],0,0],[17,[5,10,20],29,0]]],["투수",0,1,"선발 트로이카",0,1,32,"피안타 감소 +60; 1~3선발: 포심 외 구종 움직임 +23, 포심 착시효과 +24; 1~3선발 모두 보유 시 제구·구위 각각 +5","피안타 감소 능력 +65; 조건·추가: 1~3선발: 포심 외 구종 움직임 +24, 포심 착시효과 +25; 1~3선발 모두 보유: 제구·구위 각각 +5",[[13,[60],0,0],[14,[23],30,0],[12,[24],30,0],[18,[5],31,0],[16,[5],31,0]],[[13,[65],0,0],[14,[24],30,0],[12,[25],30,0],[18,[5],32,0],[16,[5],32,0]]],["투수",0,1,"불굴의 승부사",0,1,33,"모든 능력치 +17, 피안타 감소 +54; 2점 차 이하 승부 시 장타 억제 +8","모든 능력치 +18; 피안타 감소 능력 +59; 조건·추가: 2점 차 이하 승부: 장타 억제 능력 +9",[[2,[17],0,0],[13,[54],0,0],[19,[8],10,0]],[[2,[18],0,0],[13,[59],0,0],[19,[9],11,0]]],["투수",0,2,"이닝이터",0,1,34,"선발 등판 시 범타 생성 +30; 체력 능력치 15당 범타 생성 +1 추가","선발 투수로 등판 시 범타 생성 능력 +32; 조건·추가: 체력 능력치 15당 범타 생성 능력 +1 추가",[[11,[30],33,0],[11,[1],34,0]],[[11,[32],35,0],[11,[1],34,0]]],["투수",0,2,"에이스",0,1,35,"모든 능력치 +8; 등판 후 3이닝 동안 모든 능력치 +3 추가, 범타 생성 +24","모든 능력치 +9; 조건·추가: 등판 후 3이닝 동안 모든 능력치 +3 추가, 범타 생성 능력 +26",[[2,[8],0,0],[2,[3],36,0],[11,[24],36,0]],[[2,[9],0,0],[2,[3],36,0],[11,[26],36,0]]],["투수",0,2,"투지",0,1,36,"경기 중 출루했던 타자 상대 시 타격 타이밍 한 단계 저하 능력 +39, 범타 생성 +49","타격 타이밍을 한 단계 끌어내릴 능력 +42; 범타 생성 능력 +53; 조건·추가: 경기 중 출루했던 타자를 상대할 때",[[20,[39],37,0],[11,[49],37,0]],[[20,[42],0,0],[11,[53],0,0]]],["투수",0,2,"끝판왕",0,1,37,"상대 타자와 주자의 모든 능력치 -8","상대 타자와 주자의 모든 능력치 -9",[[2,[-8],38,3]],[[2,[-9],38,3]]],["투수",0,2,"결자해지",0,1,38,"루상 주자가 자책일 때 체력 제외 능력치 +8, 감소된 능력치 복구, 피안타 감소 +24","체력 제외 능력치 +9; 감소된 능력치 복구; 피안타 감소 능력 +26; 조건·추가: 루상의 주자가 자책일 때",[[21,[8],39,0],[13,[24],40,0]],[[21,[9],0,0],[13,[26],0,0]]],["투수",0,2,"언터처블",0,1,39,"상대 타격 타이밍 한 단계 저하 능력 +42","상대 타자의 타격 타이밍을 한 단계 끌어내릴 능력 +45",[[20,[42],41,0]],[[20,[45],0,0]]],["투수",0,2,"결정구",0,1,40,"2스트라이크에서 결정구 발동 능력 +42; 결정구 투구 시 탈삼진 +44; 한 타석당 한 번","결정구 발동 능력 +44; 결정구를 던지면 탈삼진 능력 +47; 조건·추가: 2스트라이크 상황; 한 타석당 한 번만 발동",[[22,[42],42,0],[15,[44],43,0]],[[22,[44],0,0],[15,[47],44,0]]],["투수",0,2,"자이언트 킬러",0,1,41,"상대 타자 종합 능력치가 더 높을 때 범타 생성 +72","범타 생성 능력 +78; 조건·추가: 상대 타자의 종합 능력치가 더 높을 때",[[11,[72],17,3]],[[11,[78],0,0]]],["투수",0,2,"수호신",0,1,42,"9회 이후 동점 또는 리드 중 모든 능력치 +20","모든 능력치 +22; 조건·추가: 9회 이후 동점이거나 리드 중일 때",[[2,[20],45,0]],[[2,[22],0,0]]],["투수",0,2,"각성",0,1,43,"첫 실점 이후 모든 능력치 +10; 첫 실점 이후 노아웃 상황에서 피안타 감소 +72","첫 실점 이후 모든 능력치 +11; 조건·추가: 첫 실점 이후 노아웃 상황: 피안타 감소 능력 +78",[[2,[10],46,0],[13,[72],47,0]],[[2,[11],46,0],[13,[78],48,0]]],["투수",0,2,"뒷심",0,1,44,"아웃 카운트 2개마다 모든 능력치 +1; 등판 두 번째 이닝부터 첫 타자 상대 시 피안타 감소 +72","아웃 카운트 2개를 잡을 때마다 모든 능력치 +1; 조건·추가: 등판 두 번째 이닝부터 첫 타자를 상대할 때 피안타 감소 능력 +78",[[2,[1],49,0],[13,[72],50,0]],[[2,[1],51,0],[13,[78],52,0]]],["투수",0,2,"버닝",0,1,45,"첫 실점 전까지 모든 능력치 +10, 피안타 감소 +20","모든 능력치 +11; 피안타 감소 능력 +21; 조건·추가: 첫 실점 전까지",[[2,[10],53,0],[13,[20],53,0]],[[2,[11],0,0],[13,[21],0,0]]],["투수",0,2,"벌떼야구",0,1,46,"4회 이후 중간계투 또는 마무리 등판 시 모든 능력치 +13; 등판한 이닝 피안타 감소 +60","4회 이후 중간계투나 마무리로 등판하면 모든 능력치 +14; 조건·추가: 등판한 이닝에는 피안타 감소 능력 +65",[[2,[13],54,0],[13,[60],55,0]],[[2,[14],56,0],[13,[65],57,0]]],["투수",0,2,"이닝 장악",0,1,47,"피안타 감소 +52; 1아웃 이상 장타 억제 +17","피안타 감소 능력 +56; 조건·추가: 1아웃 이상: 장타 억제 능력 +18",[[13,[52],0,0],[19,[17],58,0]],[[13,[56],0,0],[19,[18],58,0]]],["투수",0,2,"약속의 8회",0,1,48,"피안타 감소 +58; 8회부터 장타 억제 +21","피안타 감소 능력 +62; 조건·추가: 8회부터 장타 억제 능력 +23",[[13,[58],0,0],[19,[21],26,0]],[[13,[62],0,0],[19,[23],26,0]]],["타자",1,0,"안타 증가",0,2,49,"득점권(주자 2루 이상): 안타 능력 +32","",[[1,[32],59,0]],[]],["타자",1,0,"장타 증가",0,2,49,"득점권(주자 2루 이상): 장타 능력 +33","",[[3,[33],59,0]],[]],["타자",1,0,"땅볼 감소",0,2,49,"득점권(주자 2루 이상): 땅볼 억제 능력 +32","",[[23,[32],59,0]],[]],["타자",1,0,"볼넷 증가",0,2,49,"득점권(주자 2루 이상): 상대 투수 투구 위치 예측 능력 +9; 볼넷 능력 +10","",[[7,[9],59,0],[24,[10],59,0]],[]],["타자",1,0,"삼진 감소",0,2,49,"득점권(주자 2루 이상): 상대 투수 투구 위치 예측 능력 +9; 삼진 억제 능력 +12","",[[7,[9],59,0],[25,[12],59,0]],[]],["타자",1,0,"비거리 증가",0,2,49,"득점권(주자 2루 이상): 타구의 위력 +33","",[[26,[33],59,0]],[]],["타자",1,0,"홈런 증가",0,2,49,"득점권(주자 2루 이상): 홈런 능력 +32","",[[6,[32],59,0]],[]],["타자",1,0,"안타 증가",0,2,49,"주자 없음(0명): 안타 능력 +32","",[[1,[32],60,0]],[]],["타자",1,0,"장타 증가",0,2,49,"주자 없음(0명): 장타 능력 +33","",[[3,[33],60,0]],[]],["타자",1,0,"땅볼 감소",0,2,49,"주자 없음(0명): 땅볼 억제 능력 +32","",[[23,[32],60,0]],[]],["타자",1,0,"볼넷 증가",0,2,49,"주자 없음(0명): 상대 투수 투구 위치 예측 능력 +9; 볼넷 능력 +10","",[[7,[9],60,0],[24,[10],60,0]],[]],["타자",1,0,"삼진 감소",0,2,49,"주자 없음(0명): 상대 투수 투구 위치 예측 능력 +9; 삼진 억제 능력 +12","",[[7,[9],60,0],[25,[12],60,0]],[]],["타자",1,0,"비거리 증가",0,2,49,"주자 없음(0명): 타구의 위력 +33","",[[26,[33],60,0]],[]],["타자",1,0,"홈런 증가",0,2,49,"주자 없음(0명): 홈런 능력 +32","",[[6,[32],60,0]],[]],["타자",1,0,"안타 증가",0,2,49,"주자 있음(1명 이상): 안타 능력 +32","",[[1,[32],61,0]],[]],["타자",1,0,"장타 증가",0,2,49,"주자 있음(1명 이상): 장타 능력 +33","",[[3,[33],61,0]],[]],["타자",1,0,"땅볼 감소",0,2,49,"주자 있음(1명 이상): 땅볼 억제 능력 +32","",[[23,[32],61,0]],[]],["타자",1,0,"볼넷 증가",0,2,49,"주자 있음(1명 이상): 상대 투수 투구 위치 예측 능력 +9; 볼넷 능력 +10","",[[7,[9],61,0],[24,[10],61,0]],[]],["타자",1,0,"삼진 감소",0,2,49,"주자 있음(1명 이상): 상대 투수 투구 위치 예측 능력 +9; 삼진 억제 능력 +12","",[[7,[9],61,0],[25,[12],61,0]],[]],["타자",1,0,"비거리 증가",0,2,49,"주자 있음(1명 이상): 타구의 위력 +33","",[[26,[33],61,0]],[]],["타자",1,0,"홈런 증가",0,2,49,"주자 있음(1명 이상): 홈런 능력 +32","",[[6,[32],61,0]],[]],["타자",1,0,"안타 증가",0,2,49,"노아웃: 안타 능력 +32","",[[1,[32],62,0]],[]],["타자",1,0,"장타 증가",0,2,49,"노아웃: 장타 능력 +33","",[[3,[33],62,0]],[]],["타자",1,0,"땅볼 감소",0,2,49,"노아웃: 땅볼 억제 능력 +32","",[[23,[32],62,0]],[]],["타자",1,0,"볼넷 증가",0,2,49,"노아웃: 상대 투수 투구 위치 예측 능력 +9; 볼넷 능력 +10","",[[7,[9],62,0],[24,[10],62,0]],[]],["타자",1,0,"삼진 감소",0,2,49,"노아웃: 상대 투수 투구 위치 예측 능력 +9; 삼진 억제 능력 +12","",[[7,[9],62,0],[25,[12],62,0]],[]],["타자",1,0,"비거리 증가",0,2,49,"노아웃: 타구의 위력 +33","",[[26,[33],62,0]],[]],["타자",1,0,"홈런 증가",0,2,49,"노아웃: 홈런 능력 +32","",[[6,[32],62,0]],[]],["타자",1,0,"안타 증가",0,2,49,"2아웃: 안타 능력 +32","",[[1,[32],63,0]],[]],["타자",1,0,"장타 증가",0,2,49,"2아웃: 장타 능력 +33","",[[3,[33],63,0]],[]],["타자",1,0,"땅볼 감소",0,2,49,"2아웃: 땅볼 억제 능력 +32","",[[23,[32],63,0]],[]],["타자",1,0,"볼넷 증가",0,2,49,"2아웃: 상대 투수 투구 위치 예측 능력 +9; 볼넷 능력 +10","",[[7,[9],63,0],[24,[10],63,0]],[]],["타자",1,0,"삼진 감소",0,2,49,"2아웃: 상대 투수 투구 위치 예측 능력 +9; 삼진 억제 능력 +12","",[[7,[9],63,0],[25,[12],63,0]],[]],["타자",1,0,"비거리 증가",0,2,49,"2아웃: 타구의 위력 +33","",[[26,[33],63,0]],[]],["타자",1,0,"홈런 증가",0,2,49,"2아웃: 홈런 능력 +32","",[[6,[32],63,0]],[]],["타자",1,0,"안타 증가",0,2,49,"좌투수 상대: 안타 능력 +32","",[[1,[32],64,0]],[]],["타자",1,0,"장타 증가",0,2,49,"좌투수 상대: 장타 능력 +33","",[[3,[33],64,0]],[]],["타자",1,0,"땅볼 감소",0,2,49,"좌투수 상대: 땅볼 억제 능력 +32","",[[23,[32],64,0]],[]],["타자",1,0,"볼넷 증가",0,2,49,"좌투수 상대: 상대 투수 투구 위치 예측 능력 +9; 볼넷 능력 +10","",[[7,[9],64,0],[24,[10],64,0]],[]],["타자",1,0,"삼진 감소",0,2,49,"좌투수 상대: 상대 투수 투구 위치 예측 능력 +9; 삼진 억제 능력 +12","",[[7,[9],64,0],[25,[12],64,0]],[]],["타자",1,0,"비거리 증가",0,2,49,"좌투수 상대: 타구의 위력 +33","",[[26,[33],64,0]],[]],["타자",1,0,"홈런 증가",0,2,49,"좌투수 상대: 홈런 능력 +32","",[[6,[32],64,0]],[]],["타자",1,0,"안타 증가",0,2,49,"우투수 상대: 안타 능력 +32","",[[1,[32],65,0]],[]],["타자",1,0,"장타 증가",0,2,49,"우투수 상대: 장타 능력 +33","",[[3,[33],65,0]],[]],["타자",1,0,"땅볼 감소",0,2,49,"우투수 상대: 땅볼 억제 능력 +32","",[[23,[32],65,0]],[]],["타자",1,0,"볼넷 증가",0,2,49,"우투수 상대: 상대 투수 투구 위치 예측 능력 +9; 볼넷 능력 +10","",[[7,[9],65,0],[24,[10],65,0]],[]],["타자",1,0,"삼진 감소",0,2,49,"우투수 상대: 상대 투수 투구 위치 예측 능력 +9; 삼진 억제 능력 +12","",[[7,[9],65,0],[25,[12],65,0]],[]],["타자",1,0,"비거리 증가",0,2,49,"우투수 상대: 타구의 위력 +33","",[[26,[33],65,0]],[]],["타자",1,0,"홈런 증가",0,2,49,"우투수 상대: 홈런 능력 +32","",[[6,[32],65,0]],[]],["투수",1,0,"안타 감소",0,3,49,"득점권(주자 2루 이상): 피안타 감소 능력 +32","",[[13,[32],59,0]],[]],["투수",1,0,"장타 감소",0,3,49,"득점권(주자 2루 이상): 장타 억제 능력 +31","",[[19,[31],59,0]],[]],["투수",1,0,"땅볼 증가",0,3,49,"득점권(주자 2루 이상): 땅볼 능력 +31","",[[27,[31],59,0]],[]],["투수",1,0,"볼넷 감소",0,3,49,"득점권(주자 2루 이상): 제구 +32","",[[18,[32],59,0]],[]],["투수",1,0,"삼진 증가",0,3,49,"득점권(주자 2루 이상): 탈삼진 능력 +18","",[[15,[18],59,0]],[]],["투수",1,0,"비거리 감소",0,3,49,"득점권(주자 2루 이상): 타구의 위력 -31","",[[26,[-31],59,0]],[]],["투수",1,0,"홈런 감소",0,3,49,"득점권(주자 2루 이상): 홈런 억제 능력 +32","",[[28,[32],59,0]],[]],["투수",1,0,"안타 감소",0,3,49,"주자 없음(0명): 피안타 감소 능력 +32","",[[13,[32],60,0]],[]],["투수",1,0,"장타 감소",0,3,49,"주자 없음(0명): 장타 억제 능력 +31","",[[19,[31],60,0]],[]],["투수",1,0,"땅볼 증가",0,3,49,"주자 없음(0명): 땅볼 능력 +31","",[[27,[31],60,0]],[]],["투수",1,0,"볼넷 감소",0,3,49,"주자 없음(0명): 제구 +32","",[[18,[32],60,0]],[]],["투수",1,0,"삼진 증가",0,3,49,"주자 없음(0명): 탈삼진 능력 +18","",[[15,[18],60,0]],[]],["투수",1,0,"비거리 감소",0,3,49,"주자 없음(0명): 타구의 위력 -31","",[[26,[-31],60,0]],[]],["투수",1,0,"홈런 감소",0,3,49,"주자 없음(0명): 홈런 억제 능력 +32","",[[28,[32],60,0]],[]],["투수",1,0,"안타 감소",0,3,49,"주자 있음(1명 이상): 피안타 감소 능력 +32","",[[13,[32],61,0]],[]],["투수",1,0,"장타 감소",0,3,49,"주자 있음(1명 이상): 장타 억제 능력 +31","",[[19,[31],61,0]],[]],["투수",1,0,"땅볼 증가",0,3,49,"주자 있음(1명 이상): 땅볼 능력 +31","",[[27,[31],61,0]],[]],["투수",1,0,"볼넷 감소",0,3,49,"주자 있음(1명 이상): 제구 +32","",[[18,[32],61,0]],[]],["투수",1,0,"삼진 증가",0,3,49,"주자 있음(1명 이상): 탈삼진 능력 +18","",[[15,[18],61,0]],[]],["투수",1,0,"비거리 감소",0,3,49,"주자 있음(1명 이상): 타구의 위력 -31","",[[26,[-31],61,0]],[]],["투수",1,0,"홈런 감소",0,3,49,"주자 있음(1명 이상): 홈런 억제 능력 +32","",[[28,[32],61,0]],[]],["투수",1,0,"안타 감소",0,3,49,"노아웃: 피안타 감소 능력 +32","",[[13,[32],62,0]],[]],["투수",1,0,"장타 감소",0,3,49,"노아웃: 장타 억제 능력 +31","",[[19,[31],62,0]],[]],["투수",1,0,"땅볼 증가",0,3,49,"노아웃: 땅볼 능력 +31","",[[27,[31],62,0]],[]],["투수",1,0,"볼넷 감소",0,3,49,"노아웃: 제구 +32","",[[18,[32],62,0]],[]],["투수",1,0,"삼진 증가",0,3,49,"노아웃: 탈삼진 능력 +18","",[[15,[18],62,0]],[]],["투수",1,0,"비거리 감소",0,3,49,"노아웃: 타구의 위력 -31","",[[26,[-31],62,0]],[]],["투수",1,0,"홈런 감소",0,3,49,"노아웃: 홈런 억제 능력 +32","",[[28,[32],62,0]],[]],["투수",1,0,"안타 감소",0,3,49,"2아웃: 피안타 감소 능력 +32","",[[13,[32],63,0]],[]],["투수",1,0,"장타 감소",0,3,49,"2아웃: 장타 억제 능력 +31","",[[19,[31],63,0]],[]],["투수",1,0,"땅볼 증가",0,3,49,"2아웃: 땅볼 능력 +31","",[[27,[31],63,0]],[]],["투수",1,0,"볼넷 감소",0,3,49,"2아웃: 제구 +32","",[[18,[32],63,0]],[]],["투수",1,0,"삼진 증가",0,3,49,"2아웃: 탈삼진 능력 +18","",[[15,[18],63,0]],[]],["투수",1,0,"비거리 감소",0,3,49,"2아웃: 타구의 위력 -31","",[[26,[-31],63,0]],[]],["투수",1,0,"홈런 감소",0,3,49,"2아웃: 홈런 억제 능력 +32","",[[28,[32],63,0]],[]],["투수",1,0,"안타 감소",0,3,49,"좌타자 상대: 피안타 감소 능력 +32","",[[13,[32],66,0]],[]],["투수",1,0,"장타 감소",0,3,49,"좌타자 상대: 장타 억제 능력 +31","",[[19,[31],66,0]],[]],["투수",1,0,"땅볼 증가",0,3,49,"좌타자 상대: 땅볼 능력 +31","",[[27,[31],66,0]],[]],["투수",1,0,"볼넷 감소",0,3,49,"좌타자 상대: 제구 +32","",[[18,[32],66,0]],[]],["투수",1,0,"삼진 증가",0,3,49,"좌타자 상대: 탈삼진 능력 +18","",[[15,[18],66,0]],[]],["투수",1,0,"비거리 감소",0,3,49,"좌타자 상대: 타구의 위력 -31","",[[26,[-31],66,0]],[]],["투수",1,0,"홈런 감소",0,3,49,"좌타자 상대: 홈런 억제 능력 +32","",[[28,[32],66,0]],[]],["투수",1,0,"안타 감소",0,3,49,"우타자 상대: 피안타 감소 능력 +32","",[[13,[32],67,0]],[]],["투수",1,0,"장타 감소",0,3,49,"우타자 상대: 장타 억제 능력 +31","",[[19,[31],67,0]],[]],["투수",1,0,"땅볼 증가",0,3,49,"우타자 상대: 땅볼 능력 +31","",[[27,[31],67,0]],[]],["투수",1,0,"볼넷 감소",0,3,49,"우타자 상대: 제구 +32","",[[18,[32],67,0]],[]],["투수",1,0,"삼진 증가",0,3,49,"우타자 상대: 탈삼진 능력 +18","",[[15,[18],67,0]],[]],["투수",1,0,"비거리 감소",0,3,49,"우타자 상대: 타구의 위력 -31","",[[26,[-31],67,0]],[]],["투수",1,0,"홈런 감소",0,3,49,"우타자 상대: 홈런 억제 능력 +32","",[[28,[32],67,0]],[]],["타자",2,0,"상위 타선 · 정확",0,4,50,"1~2번 타자: 정확 +6","",[[5,[6],68,5]],[]],["타자",2,0,"상위 타선 · 파워",0,4,50,"1~2번 타자: 파워 +6","",[[4,[6],68,5]],[]],["타자",2,0,"상위 타선 · 선구",0,4,50,"1~2번 타자: 선구 +6","",[[29,[6],68,5]],[]],["타자",2,0,"상위 타선 · 주력",0,4,50,"1~2번 타자: 주력 +6","",[[30,[6],68,5]],[]],["타자",2,0,"상위 타선 · 수비",0,4,50,"1~2번 타자: 수비 +6","",[[31,[6],68,5]],[]],["타자",2,0,"중심 타선 · 정확",0,5,50,"3~5번 타자: 정확 +6","",[[5,[6],7,5]],[]],["타자",2,0,"중심 타선 · 파워",0,5,50,"3~5번 타자: 파워 +6","",[[4,[6],7,5]],[]],["타자",2,0,"중심 타선 · 선구",0,5,50,"3~5번 타자: 선구 +6","",[[29,[6],7,5]],[]],["타자",2,0,"중심 타선 · 주력",0,5,50,"3~5번 타자: 주력 +6","",[[30,[6],7,5]],[]],["타자",2,0,"중심 타선 · 수비",0,5,50,"3~5번 타자: 수비 +6","",[[31,[6],7,5]],[]],["타자",2,0,"하위 타선 · 정확",0,6,50,"6~9번 타자: 정확 +6","",[[5,[6],69,5]],[]],["타자",2,0,"하위 타선 · 파워",0,6,50,"6~9번 타자: 파워 +6","",[[4,[6],69,5]],[]],["타자",2,0,"하위 타선 · 선구",0,6,50,"6~9번 타자: 선구 +6","",[[29,[6],69,5]],[]],["타자",2,0,"하위 타선 · 주력",0,6,50,"6~9번 타자: 주력 +6","",[[30,[6],69,5]],[]],["타자",2,0,"하위 타선 · 수비",0,6,50,"6~9번 타자: 수비 +6","",[[31,[6],69,5]],[]],["타자",2,0,"외인구단 · 정확",0,7,50,"동일 팀 선수 7명 이하일 때 모든 선수: 정확 +6","",[[5,[6],70,5]],[]],["타자",2,0,"외인구단 · 파워",0,7,50,"동일 팀 선수 7명 이하일 때 모든 선수: 파워 +6","",[[4,[6],70,5]],[]],["타자",2,0,"외인구단 · 선구",0,7,50,"동일 팀 선수 7명 이하일 때 모든 선수: 선구 +6","",[[29,[6],70,5]],[]],["타자",2,0,"외인구단 · 주력",0,7,50,"동일 팀 선수 7명 이하일 때 모든 선수: 주력 +6","",[[30,[6],70,5]],[]],["타자",2,0,"외인구단 · 수비",0,7,50,"동일 팀 선수 7명 이하일 때 모든 선수: 수비 +6","",[[31,[6],70,5]],[]],["타자",2,0,"국가대표 상위 타선 · 정확",0,8,50,"국가대표 1~5번 타자: 정확 +6","",[[5,[6],71,5]],[]],["타자",2,0,"국가대표 상위 타선 · 파워",0,8,50,"국가대표 1~5번 타자: 파워 +6","",[[4,[6],71,5]],[]],["타자",2,0,"국가대표 상위 타선 · 선구",0,8,50,"국가대표 1~5번 타자: 선구 +6","",[[29,[6],71,5]],[]],["타자",2,0,"국가대표 상위 타선 · 주력",0,8,50,"국가대표 1~5번 타자: 주력 +6","",[[30,[6],71,5]],[]],["타자",2,0,"국가대표 상위 타선 · 수비",0,8,50,"국가대표 1~5번 타자: 수비 +6","",[[31,[6],71,5]],[]],["타자",2,0,"국가대표 하위 타선 · 정확",0,9,50,"국가대표 5~9번 타자: 정확 +6","",[[5,[6],72,5]],[]],["타자",2,0,"국가대표 하위 타선 · 파워",0,9,50,"국가대표 5~9번 타자: 파워 +6","",[[4,[6],72,5]],[]],["타자",2,0,"국가대표 하위 타선 · 선구",0,9,50,"국가대표 5~9번 타자: 선구 +6","",[[29,[6],72,5]],[]],["타자",2,0,"국가대표 하위 타선 · 주력",0,9,50,"국가대표 5~9번 타자: 주력 +6","",[[30,[6],72,5]],[]],["타자",2,0,"국가대표 하위 타선 · 수비",0,9,50,"국가대표 5~9번 타자: 수비 +6","",[[31,[6],72,5]],[]],["투수",2,0,"원투 펀치 · 제구",0,10,50,"1~2선발: 제구 +6","",[[18,[6],73,5]],[]],["투수",2,0,"원투 펀치 · 구위",0,10,50,"1~2선발: 구위 +6","",[[16,[6],73,5]],[]],["투수",2,0,"원투 펀치 · 체력",0,10,50,"1~2선발: 체력 +6","",[[32,[6],73,5]],[]],["투수",2,0,"원투 펀치 · 직구",0,10,50,"1~2선발: 직구 +6","",[[33,[6],73,5]],[]],["투수",2,0,"원투 펀치 · 변화구",0,10,50,"1~2선발: 변화구 +6","",[[34,[6],73,5]],[]],["투수",2,0,"5선발 체계 · 제구",0,11,50,"3~5선발: 제구 +6","",[[18,[6],74,5]],[]],["투수",2,0,"5선발 체계 · 구위",0,11,50,"3~5선발: 구위 +6","",[[16,[6],74,5]],[]],["투수",2,0,"5선발 체계 · 체력",0,11,50,"3~5선발: 체력 +6","",[[32,[6],74,5]],[]],["투수",2,0,"5선발 체계 · 직구",0,11,50,"3~5선발: 직구 +6","",[[33,[6],74,5]],[]],["투수",2,0,"5선발 체계 · 변화구",0,11,50,"3~5선발: 변화구 +6","",[[34,[6],74,5]],[]],["투수",2,0,"철벽 계투 · 제구",0,12,50,"1~2중계·마무리: 제구 +6","",[[18,[6],75,5]],[]],["투수",2,0,"철벽 계투 · 구위",0,12,50,"1~2중계·마무리: 구위 +6","",[[16,[6],75,5]],[]],["투수",2,0,"철벽 계투 · 체력",0,12,50,"1~2중계·마무리: 체력 +6","",[[32,[6],75,5]],[]],["투수",2,0,"철벽 계투 · 직구",0,12,50,"1~2중계·마무리: 직구 +6","",[[33,[6],75,5]],[]],["투수",2,0,"철벽 계투 · 변화구",0,12,50,"1~2중계·마무리: 변화구 +6","",[[34,[6],75,5]],[]],["투수",2,0,"뒷심 확보 · 제구",0,13,50,"3~5중계: 제구 +6","",[[18,[6],76,5]],[]],["투수",2,0,"뒷심 확보 · 구위",0,13,50,"3~5중계: 구위 +6","",[[16,[6],76,5]],[]],["투수",2,0,"뒷심 확보 · 체력",0,13,50,"3~5중계: 체력 +6","",[[32,[6],76,5]],[]],["투수",2,0,"뒷심 확보 · 직구",0,13,50,"3~5중계: 직구 +6","",[[33,[6],76,5]],[]],["투수",2,0,"뒷심 확보 · 변화구",0,13,50,"3~5중계: 변화구 +6","",[[34,[6],76,5]],[]],["투수",2,0,"외인구단 · 제구",0,7,50,"동일 팀 선수 7명 이하일 때 모든 선수: 제구 +6","",[[18,[6],70,5]],[]],["투수",2,0,"외인구단 · 구위",0,7,50,"동일 팀 선수 7명 이하일 때 모든 선수: 구위 +6","",[[16,[6],70,5]],[]],["투수",2,0,"외인구단 · 체력",0,7,50,"동일 팀 선수 7명 이하일 때 모든 선수: 체력 +6","",[[32,[6],70,5]],[]],["투수",2,0,"외인구단 · 직구",0,7,50,"동일 팀 선수 7명 이하일 때 모든 선수: 직구 +6","",[[33,[6],70,5]],[]],["투수",2,0,"외인구단 · 변화구",0,7,50,"동일 팀 선수 7명 이하일 때 모든 선수: 변화구 +6","",[[34,[6],70,5]],[]],["투수",2,0,"국가대표 선발 투수 · 제구",0,14,50,"국가대표 1~5선발: 제구 +6","",[[18,[6],77,5]],[]],["투수",2,0,"국가대표 선발 투수 · 구위",0,14,50,"국가대표 1~5선발: 구위 +6","",[[16,[6],77,5]],[]],["투수",2,0,"국가대표 선발 투수 · 체력",0,14,50,"국가대표 1~5선발: 체력 +6","",[[32,[6],77,5]],[]],["투수",2,0,"국가대표 선발 투수 · 직구",0,14,50,"국가대표 1~5선발: 직구 +6","",[[33,[6],77,5]],[]],["투수",2,0,"국가대표 선발 투수 · 변화구",0,14,50,"국가대표 1~5선발: 변화구 +6","",[[34,[6],77,5]],[]],["투수",2,0,"국가대표 불펜 투수 · 제구",0,15,50,"국가대표 불펜: 제구 +6","",[[18,[6],78,5]],[]],["투수",2,0,"국가대표 불펜 투수 · 구위",0,15,50,"국가대표 불펜: 구위 +6","",[[16,[6],78,5]],[]],["투수",2,0,"국가대표 불펜 투수 · 체력",0,15,50,"국가대표 불펜: 체력 +6","",[[32,[6],78,5]],[]],["투수",2,0,"국가대표 불펜 투수 · 직구",0,15,50,"국가대표 불펜: 직구 +6","",[[33,[6],78,5]],[]],["투수",2,0,"국가대표 불펜 투수 · 변화구",0,15,50,"국가대표 불펜: 변화구 +6","",[[34,[6],78,5]],[]],["타자",3,3,"감독 · 연도 효과",1,16,51,"모든 능력치 +5","",[[2,[5],79,5]],[]],["타자",3,4,"감독 · 연도 효과",1,16,51,"모든 능력치 +6","",[[2,[6],79,5]],[]],["투수",3,3,"감독 · 팀 효과",1,17,51,"모든 능력치 +5","",[[2,[5],80,5]],[]],["투수",3,4,"감독 · 팀 효과",1,17,51,"모든 능력치 +6","",[[2,[6],80,5]],[]],["타자",3,3,"수석코치 · 연도 효과",1,18,52,"정확 +5","",[[5,[5],81,5]],[]],["타자",3,4,"수석코치 · 연도 효과",1,18,52,"정확 +6","",[[5,[6],81,5]],[]],["투수",3,3,"수석코치 · 팀 효과",1,19,53,"체력 +5","",[[32,[5],82,5]],[]],["투수",3,4,"수석코치 · 팀 효과",1,19,53,"체력 +6","",[[32,[6],82,5]],[]],["타자",3,3,"타격코치 · 연도 효과",1,20,54,"파워 +5","",[[4,[5],83,5]],[]],["타자",3,4,"타격코치 · 연도 효과",1,20,54,"파워 +6","",[[4,[6],83,5]],[]],["타자",3,3,"타격코치 · 팀 효과",1,21,55,"선구 +5","",[[29,[5],84,5]],[]],["타자",3,4,"타격코치 · 팀 효과",1,21,55,"선구 +6","",[[29,[6],84,5]],[]],["타자",3,3,"주&수코치 · 연도 효과",1,22,56,"주력 +5","",[[30,[5],85,5]],[]],["타자",3,4,"주&수코치 · 연도 효과",1,22,56,"주력 +6","",[[30,[6],85,5]],[]],["타자",3,3,"주&수코치 · 팀 효과",1,23,57,"수비 +5","",[[31,[5],86,5]],[]],["타자",3,4,"주&수코치 · 팀 효과",1,23,57,"수비 +6","",[[31,[6],86,5]],[]],["투수",3,3,"투수코치 · 연도 효과",1,24,58,"구위 +5","",[[16,[5],87,5]],[]],["투수",3,4,"투수코치 · 연도 효과",1,24,58,"구위 +6","",[[16,[6],87,5]],[]],["투수",3,3,"투수코치 · 팀 효과",1,25,59,"직구 +5","",[[33,[5],88,5]],[]],["투수",3,4,"투수코치 · 팀 효과",1,25,59,"직구 +6","",[[33,[6],88,5]],[]],["투수",3,3,"불펜코치 · 연도 효과",1,26,60,"제구 +5","",[[18,[5],89,5]],[]],["투수",3,4,"불펜코치 · 연도 효과",1,26,60,"제구 +6","",[[18,[6],89,5]],[]],["투수",3,3,"불펜코치 · 팀 효과",1,27,61,"변화구 +5","",[[34,[5],90,5]],[]],["투수",3,4,"불펜코치 · 팀 효과",1,27,61,"변화구 +6","",[[34,[6],90,5]],[]],["타자",4,5,"안타 증가",2,28,62,"안타 +1","",[[1,[1],0,6]],[]],["타자",4,6,"안타 증가",3,28,62,"안타 +2","",[[1,[2],0,6]],[]],["타자",4,7,"안타 증가",4,28,62,"안타 +3","",[[1,[3],0,6]],[]],["타자",4,8,"안타 증가",5,28,62,"안타 +4","",[[1,[4],0,6]],[]],["타자",4,9,"안타 증가",6,28,62,"안타 +5","",[[1,[5],0,6]],[]],["타자",4,10,"안타 증가",7,28,63,"안타 +6","",[[1,[6],0,6]],[]],["타자",4,11,"안타 증가",8,28,62,"안타 +9","",[[1,[9],0,6]],[]],["타자",4,12,"안타 증가",9,28,64,"안타 +12","",[[1,[12],0,6]],[]],["타자",4,13,"안타 증가",10,28,65,"안타 +20","",[[1,[20],0,6]],[]],["타자",4,5,"장타 증가",2,28,62,"장타 +1","",[[3,[1],0,6]],[]],["타자",4,6,"장타 증가",3,28,62,"장타 +2","",[[3,[2],0,6]],[]],["타자",4,7,"장타 증가",4,28,62,"장타 +4","",[[3,[4],0,6]],[]],["타자",4,8,"장타 증가",5,28,62,"장타 +5","",[[3,[5],0,6]],[]],["타자",4,9,"장타 증가",6,28,62,"장타 +6","",[[3,[6],0,6]],[]],["타자",4,10,"장타 증가",7,28,63,"장타 +7","",[[3,[7],0,6]],[]],["타자",4,11,"장타 증가",8,28,62,"장타 +10","",[[3,[10],0,6]],[]],["타자",4,12,"장타 증가",9,28,64,"장타 +12","",[[3,[12],0,6]],[]],["타자",4,13,"장타 증가",10,28,65,"장타 +20","",[[3,[20],0,6]],[]],["타자",4,5,"땅볼 감소",2,28,62,"땅볼 억제 +1","",[[23,[1],0,6]],[]],["타자",4,6,"땅볼 감소",3,28,62,"땅볼 억제 +2","",[[23,[2],0,6]],[]],["타자",4,7,"땅볼 감소",4,28,62,"땅볼 억제 +4","",[[23,[4],0,6]],[]],["타자",4,8,"땅볼 감소",5,28,62,"땅볼 억제 +5","",[[23,[5],0,6]],[]],["타자",4,9,"땅볼 감소",6,28,62,"땅볼 억제 +6","",[[23,[6],0,6]],[]],["타자",4,10,"땅볼 감소",7,28,63,"땅볼 억제 +7","",[[23,[7],0,6]],[]],["타자",4,11,"땅볼 감소",8,28,62,"땅볼 억제 +10","",[[23,[10],0,6]],[]],["타자",4,12,"땅볼 감소",9,28,64,"땅볼 억제 +12","",[[23,[12],0,6]],[]],["타자",4,13,"땅볼 감소",10,28,65,"땅볼 억제 +21","",[[23,[21],0,6]],[]],["타자",4,5,"볼넷 증가",2,28,62,"상대 투수 투구 위치 예측 +1 ; 볼넷 +1","",[[7,[1],0,6],[24,[1],0,6]],[]],["타자",4,6,"볼넷 증가",3,28,62,"상대 투수 투구 위치 예측 +2 ; 볼넷 +2","",[[7,[2],0,6],[24,[2],0,6]],[]],["타자",4,7,"볼넷 증가",4,28,62,"상대 투수 투구 위치 예측 +3 ; 볼넷 +2","",[[7,[3],0,6],[24,[2],0,6]],[]],["타자",4,8,"볼넷 증가",5,28,62,"상대 투수 투구 위치 예측 +4 ; 볼넷 +3","",[[7,[4],0,6],[24,[3],0,6]],[]],["타자",4,9,"볼넷 증가",6,28,62,"상대 투수 투구 위치 예측 +4 ; 볼넷 +4","",[[7,[4],0,6],[24,[4],0,6]],[]],["타자",4,10,"볼넷 증가",7,28,63,"상대 투수 투구 위치 예측 +5 ; 볼넷 +5","",[[7,[5],0,6],[24,[5],0,6]],[]],["타자",4,11,"볼넷 증가",8,28,62,"상대 투수 투구 위치 예측 +6 ; 볼넷 +6","",[[7,[6],0,6],[24,[6],0,6]],[]],["타자",4,12,"볼넷 증가",9,28,64,"상대 투수 투구 위치 예측 +8 ; 볼넷 +8","",[[7,[8],0,6],[24,[8],0,6]],[]],["타자",4,13,"볼넷 증가",10,28,65,"상대 투수 투구 위치 예측 +13 ; 볼넷 +13","",[[7,[13],0,6],[24,[13],0,6]],[]],["타자",4,5,"삼진 감소",2,28,62,"상대 투수 투구 위치 예측 +1 ; 삼진 억제 +1","",[[7,[1],0,6],[25,[1],0,6]],[]],["타자",4,6,"삼진 감소",3,28,62,"상대 투수 투구 위치 예측 +2 ; 삼진 억제 +2","",[[7,[2],0,6],[25,[2],0,6]],[]],["타자",4,7,"삼진 감소",4,28,62,"상대 투수 투구 위치 예측 +3 ; 삼진 억제 +2","",[[7,[3],0,6],[25,[2],0,6]],[]],["타자",4,8,"삼진 감소",5,28,62,"상대 투수 투구 위치 예측 +4 ; 삼진 억제 +3","",[[7,[4],0,6],[25,[3],0,6]],[]],["타자",4,9,"삼진 감소",6,28,62,"상대 투수 투구 위치 예측 +4 ; 삼진 억제 +4","",[[7,[4],0,6],[25,[4],0,6]],[]],["타자",4,10,"삼진 감소",7,28,63,"상대 투수 투구 위치 예측 +5 ; 삼진 억제 +5","",[[7,[5],0,6],[25,[5],0,6]],[]],["타자",4,11,"삼진 감소",8,28,62,"상대 투수 투구 위치 예측 +6 ; 삼진 억제 +6","",[[7,[6],0,6],[25,[6],0,6]],[]],["타자",4,12,"삼진 감소",9,28,64,"상대 투수 투구 위치 예측 +8 ; 삼진 억제 +8","",[[7,[8],0,6],[25,[8],0,6]],[]],["타자",4,13,"삼진 감소",10,28,65,"상대 투수 투구 위치 예측 +13 ; 삼진 억제 +13","",[[7,[13],0,6],[25,[13],0,6]],[]],["타자",4,5,"비거리 증가",2,28,62,"타구의 위력 +1","",[[26,[1],0,6]],[]],["타자",4,6,"비거리 증가",3,28,62,"타구의 위력 +2","",[[26,[2],0,6]],[]],["타자",4,7,"비거리 증가",4,28,62,"타구의 위력 +4","",[[26,[4],0,6]],[]],["타자",4,8,"비거리 증가",5,28,62,"타구의 위력 +5","",[[26,[5],0,6]],[]],["타자",4,9,"비거리 증가",6,28,62,"타구의 위력 +6","",[[26,[6],0,6]],[]],["타자",4,10,"비거리 증가",7,28,63,"타구의 위력 +7","",[[26,[7],0,6]],[]],["타자",4,11,"비거리 증가",8,28,62,"타구의 위력 +10","",[[26,[10],0,6]],[]],["타자",4,12,"비거리 증가",9,28,64,"타구의 위력 +12","",[[26,[12],0,6]],[]],["타자",4,13,"비거리 증가",10,28,65,"타구의 위력 +20","",[[26,[20],0,6]],[]],["타자",4,5,"홈런 증가",2,28,62,"홈런 +1","",[[6,[1],0,6]],[]],["타자",4,6,"홈런 증가",3,28,62,"홈런 +3","",[[6,[3],0,6]],[]],["타자",4,7,"홈런 증가",4,28,62,"홈런 +4","",[[6,[4],0,6]],[]],["타자",4,8,"홈런 증가",5,28,62,"홈런 +5","",[[6,[5],0,6]],[]],["타자",4,9,"홈런 증가",6,28,62,"홈런 +7","",[[6,[7],0,6]],[]],["타자",4,10,"홈런 증가",7,28,63,"홈런 +8","",[[6,[8],0,6]],[]],["타자",4,11,"홈런 증가",8,28,62,"홈런 +11","",[[6,[11],0,6]],[]],["타자",4,12,"홈런 증가",9,28,64,"홈런 +13","",[[6,[13],0,6]],[]],["타자",4,13,"홈런 증가",10,28,65,"홈런 +20","",[[6,[20],0,6]],[]],["투수",4,5,"안타 감소",2,28,62,"피안타 감소 +1","",[[13,[1],0,6]],[]],["투수",4,6,"안타 감소",3,28,62,"피안타 감소 +2","",[[13,[2],0,6]],[]],["투수",4,7,"안타 감소",4,28,62,"피안타 감소 +3","",[[13,[3],0,6]],[]],["투수",4,8,"안타 감소",5,28,62,"피안타 감소 +4","",[[13,[4],0,6]],[]],["투수",4,9,"안타 감소",6,28,62,"피안타 감소 +5","",[[13,[5],0,6]],[]],["투수",4,10,"안타 감소",7,28,63,"피안타 감소 +6","",[[13,[6],0,6]],[]],["투수",4,11,"안타 감소",8,28,62,"피안타 감소 +9","",[[13,[9],0,6]],[]],["투수",4,12,"안타 감소",9,28,64,"피안타 감소 +12","",[[13,[12],0,6]],[]],["투수",4,13,"안타 감소",10,28,65,"피안타 감소 +20","",[[13,[20],0,6]],[]],["투수",4,5,"장타 감소",2,28,62,"장타 억제 +1","",[[19,[1],0,6]],[]],["투수",4,6,"장타 감소",3,28,62,"장타 억제 +2","",[[19,[2],0,6]],[]],["투수",4,7,"장타 감소",4,28,62,"장타 억제 +4","",[[19,[4],0,6]],[]],["투수",4,8,"장타 감소",5,28,62,"장타 억제 +5","",[[19,[5],0,6]],[]],["투수",4,9,"장타 감소",6,28,62,"장타 억제 +6","",[[19,[6],0,6]],[]],["투수",4,10,"장타 감소",7,28,63,"장타 억제 +7","",[[19,[7],0,6]],[]],["투수",4,11,"장타 감소",8,28,62,"장타 억제 +10","",[[19,[10],0,6]],[]],["투수",4,12,"장타 감소",9,28,64,"장타 억제 +12","",[[19,[12],0,6]],[]],["투수",4,13,"장타 감소",10,28,65,"장타 억제 +20","",[[19,[20],0,6]],[]],["투수",4,5,"땅볼 증가",2,28,62,"땅볼 +1","",[[27,[1],0,6]],[]],["투수",4,6,"땅볼 증가",3,28,62,"땅볼 +2","",[[27,[2],0,6]],[]],["투수",4,7,"땅볼 증가",4,28,62,"땅볼 +4","",[[27,[4],0,6]],[]],["투수",4,8,"땅볼 증가",5,28,62,"땅볼 +5","",[[27,[5],0,6]],[]],["투수",4,9,"땅볼 증가",6,28,62,"땅볼 +6","",[[27,[6],0,6]],[]],["투수",4,10,"땅볼 증가",7,28,63,"땅볼 +7","",[[27,[7],0,6]],[]],["투수",4,11,"땅볼 증가",8,28,62,"땅볼 +10","",[[27,[10],0,6]],[]],["투수",4,12,"땅볼 증가",9,28,64,"땅볼 +12","",[[27,[12],0,6]],[]],["투수",4,13,"땅볼 증가",10,28,65,"땅볼 +21","",[[27,[21],0,6]],[]],["투수",4,5,"볼넷 감소",2,28,62,"제구 +1","",[[18,[1],0,6]],[]],["투수",4,6,"볼넷 감소",3,28,62,"제구 +2","",[[18,[2],0,6]],[]],["투수",4,7,"볼넷 감소",4,28,62,"제구 +4","",[[18,[4],0,6]],[]],["투수",4,8,"볼넷 감소",5,28,62,"제구 +5","",[[18,[5],0,6]],[]],["투수",4,9,"볼넷 감소",6,28,62,"제구 +6","",[[18,[6],0,6]],[]],["투수",4,10,"볼넷 감소",7,28,63,"제구 +7","",[[18,[7],0,6]],[]],["투수",4,11,"볼넷 감소",8,28,62,"제구 +10","",[[18,[10],0,6]],[]],["투수",4,12,"볼넷 감소",9,28,64,"제구 +12","",[[18,[12],0,6]],[]],["투수",4,13,"볼넷 감소",10,28,65,"제구 +20","",[[18,[20],0,6]],[]],["투수",4,5,"삼진 증가",2,28,62,"탈삼진 +1","",[[15,[1],0,6]],[]],["투수",4,6,"삼진 증가",3,28,62,"탈삼진 +2","",[[15,[2],0,6]],[]],["투수",4,7,"삼진 증가",4,28,62,"탈삼진 +4","",[[15,[4],0,6]],[]],["투수",4,8,"삼진 증가",5,28,62,"탈삼진 +5","",[[15,[5],0,6]],[]],["투수",4,9,"삼진 증가",6,28,62,"탈삼진 +6","",[[15,[6],0,6]],[]],["투수",4,10,"삼진 증가",7,28,63,"탈삼진 +7","",[[15,[7],0,6]],[]],["투수",4,11,"삼진 증가",8,28,62,"탈삼진 +10","",[[15,[10],0,6]],[]],["투수",4,12,"삼진 증가",9,28,64,"탈삼진 +12","",[[15,[12],0,6]],[]],["투수",4,13,"삼진 증가",10,28,65,"탈삼진 +20","",[[15,[20],0,6]],[]],["투수",4,5,"비거리 감소",2,28,62,"타구의 위력 -1","",[[26,[-1],0,6]],[]],["투수",4,6,"비거리 감소",3,28,62,"타구의 위력 -2","",[[26,[-2],0,6]],[]],["투수",4,7,"비거리 감소",4,28,62,"타구의 위력 -4","",[[26,[-4],0,6]],[]],["투수",4,8,"비거리 감소",5,28,62,"타구의 위력 -5","",[[26,[-5],0,6]],[]],["투수",4,9,"비거리 감소",6,28,62,"타구의 위력 -6","",[[26,[-6],0,6]],[]],["투수",4,10,"비거리 감소",7,28,63,"타구의 위력 -7","",[[26,[-7],0,6]],[]],["투수",4,11,"비거리 감소",8,28,62,"타구의 위력 -10","",[[26,[-10],0,6]],[]],["투수",4,12,"비거리 감소",9,28,64,"타구의 위력 -12","",[[26,[-12],0,6]],[]],["투수",4,13,"비거리 감소",10,28,65,"타구의 위력 -20","",[[26,[-20],0,6]],[]],["투수",4,5,"홈런 감소",2,28,62,"홈런 억제 +1","",[[28,[1],0,6]],[]],["투수",4,6,"홈런 감소",3,28,62,"홈런 억제 +3","",[[28,[3],0,6]],[]],["투수",4,7,"홈런 감소",4,28,62,"홈런 억제 +4","",[[28,[4],0,6]],[]],["투수",4,8,"홈런 감소",5,28,62,"홈런 억제 +5","",[[28,[5],0,6]],[]],["투수",4,9,"홈런 감소",6,28,62,"홈런 억제 +7","",[[28,[7],0,6]],[]],["투수",4,10,"홈런 감소",7,28,63,"홈런 억제 +8","",[[28,[8],0,6]],[]],["투수",4,11,"홈런 감소",8,28,62,"홈런 억제 +11","",[[28,[11],0,6]],[]],["투수",4,12,"홈런 감소",9,28,64,"홈런 억제 +13","",[[28,[13],0,6]],[]],["투수",4,13,"홈런 감소",10,28,65,"홈런 억제 +20","",[[28,[20],0,6]],[]],["타자",5,0,"정밀 승부",0,29,66,"기본 안타 +16 / 3세트 안타 +14 / 6세트 안타 +13","",[[1,[16],0,0],[1,[14],91,0],[1,[13],92,0]],[]],["타자",5,0,"정면 승부",0,29,66,"기본 장타 +15 / 3세트 장타 +12 / 6세트 장타 +9","",[[3,[15],0,0],[3,[12],91,0],[3,[9],92,0]],[]],["타자",5,0,"영점 야구",0,29,66,"기본 상대 투수 투구 위치 예측 +9; 볼넷 +6; 삼진 억제 +7 / 3세트 상대 투수 투구 위치 예측 +6; 볼넷 +5; 삼진 억제 +7 / 6세트 상대 투수 투구 위치 예측 +3; 볼넷 +5; 삼진 억제 +6","",[[7,[9],0,0],[24,[6],0,0],[25,[7],0,0],[7,[6],91,0],[24,[5],91,0],[25,[7],91,0],[7,[3],92,0],[24,[5],92,0],[25,[6],92,0]],[]],["타자",5,0,"땅볼 승부",0,29,66,"기본 땅볼 억제 +15 / 3세트 땅볼 억제 +13 / 6세트 땅볼 억제 +12","",[[23,[15],0,0],[23,[13],91,0],[23,[12],92,0]],[]],["투수",5,0,"정밀 승부",0,29,66,"기본 피안타 감소 +16 / 3세트 피안타 감소 +14 / 6세트 피안타 감소 +11","",[[13,[16],0,0],[13,[14],91,0],[13,[11],92,0]],[]],["투수",5,0,"정면 승부",0,29,66,"기본 장타 억제 +15 / 3세트 장타 억제 +12 / 6세트 장타 억제 +8","",[[19,[15],0,0],[19,[12],91,0],[19,[8],92,0]],[]],["투수",5,0,"영점 야구",0,29,66,"기본 볼넷 억제 +6; 탈삼진 +8 / 3세트 볼넷 억제 +5; 탈삼진 +6 / 6세트 볼넷 억제 +3; 탈삼진 +5","",[[35,[6],0,0],[15,[8],0,0],[35,[5],91,0],[15,[6],91,0],[35,[3],92,0],[15,[5],92,0]],[]],["투수",5,0,"땅볼 승부",0,29,66,"기본 땅볼 +15 / 3세트 땅볼 +12 / 6세트 땅볼 +9","",[[27,[15],0,0],[27,[12],91,0],[27,[9],92,0]],[]],["타자",6,0,"빨간색 3개 세트",11,28,67,"정확 +3","",[[5,[3],93,6]],[]],["투수",6,0,"빨간색 3개 세트",11,28,67,"제구 +3","",[[18,[3],93,6]],[]],["타자",6,0,"파란색 3개 세트",11,28,67,"파워 +3","",[[4,[3],93,6]],[]],["투수",6,0,"파란색 3개 세트",11,28,67,"구위 +3","",[[16,[3],93,6]],[]],["타자",6,0,"주황색 3개 세트",11,28,67,"선구 +3","",[[29,[3],93,6]],[]],["투수",6,0,"주황색 3개 세트",11,28,67,"체력 +3","",[[32,[3],93,6]],[]],["타자",6,0,"초록색 3개 세트",11,28,67,"주력 +3","",[[30,[3],93,6]],[]],["투수",6,0,"초록색 3개 세트",11,28,67,"직구 +3","",[[33,[3],93,6]],[]],["타자",6,0,"흰색 3개 세트",11,28,67,"수비 +3","",[[31,[3],93,6]],[]],["투수",6,0,"흰색 3개 세트",11,28,67,"변화구 +3","",[[34,[3],93,6]],[]],["타자",7,14,"멘토 세트덱 E",12,30,68,"안타 +6 · 타자 1명 이상","",[[1,[6],94,7]],[]],["타자",7,15,"멘토 세트덱 D",13,30,68,"안타 +12 · 타자 2명 이상","",[[1,[12],95,7]],[]],["타자",7,16,"멘토 세트덱 C",14,30,68,"안타 +18 · 타자 4명 이상","",[[1,[18],96,7]],[]],["타자",7,17,"멘토 세트덱 B",15,30,68,"안타 +24 · 타자 7명 이상","",[[1,[24],97,7]],[]],["타자",7,18,"멘토 세트덱 A",1,30,68,"안타 +30 · 타자 10명 이상","",[[1,[30],98,7]],[]],["타자",7,19,"멘토 세트덱 S",0,30,68,"안타 +36 · 타자 14명 이상","",[[1,[36],99,7]],[]],["투수",7,14,"멘토 세트덱 E",12,30,68,"피안타 감소 +5 · 투수 1명 이상","",[[13,[5],100,7]],[]],["투수",7,15,"멘토 세트덱 D",13,30,68,"피안타 감소 +11 · 투수 2명 이상","",[[13,[11],101,7]],[]],["투수",7,16,"멘토 세트덱 C",14,30,68,"피안타 감소 +16 · 투수 4명 이상","",[[13,[16],102,7]],[]],["투수",7,17,"멘토 세트덱 B",15,30,68,"피안타 감소 +22 · 투수 6명 이상","",[[13,[22],103,7]],[]],["투수",7,18,"멘토 세트덱 A",1,30,68,"피안타 감소 +27 · 투수 8명 이상","",[[13,[27],104,7]],[]],["투수",7,19,"멘토 세트덱 S",0,30,68,"피안타 감소 +32 · 투수 11명 이상","",[[13,[32],105,7]],[]],["공통",8,0,"압도",10,31,69,"상대 야수 반응 시작 시간 50% 증가","",[],[]],["공통",8,0,"작전 야구",10,32,69,"번트·도루 성공 확률 11% 증가","",[],[]],["공통",8,0,"영웅 스윙",10,33,69,"타자 비거리 10% 증가","",[],[]],["공통",8,0,"팀 배팅",10,34,69,"땅볼 확률 10% 감소, 비거리 10% 증가","",[],[]],["공통",8,0,"안방 마님",10,32,69,"폭투 확률 11% 감소, 도루 저지 11% 증가","",[],[]],["공통",8,0,"철벽 수비",10,33,69,"야수 수비 이동 속도 10% 증가","",[],[]],["공통",8,0,"빅 픽처",10,34,69,"상대 타자 비거리 10% 감소","",[],[]],["공통",9,0,"구단덱 강화",11,35,70,"모든 능력치 +1","",[[2,[1],0,0]],[]],["공통",9,0,"연도덱 강화",11,36,71,"모든 능력치 +1","",[[2,[1],0,0]],[]],["공통",9,0,"구단덱 보강",11,37,72,"세트덱 필요 선수 수 -1","",[],[]],["공통",9,0,"듀얼 연도덱 보강",11,38,73,"적용 중인 연도 세트덱 효과 유지","",[],[]],["공통",9,0,"듀얼 연도덱 강화",11,39,74,"코치 효과 적용","",[],[]]],"CK":[0,2,2,1,1,2,2,1,1,1,2,2,2,1,2,2,2,2,2,1,1,2,2,2,2,2,2,2,2,2,1,1,1,1,1,1,2,2,1,2,2,1,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,1,1,1,1,1,1,1,1,1,1,1,1,1]};
-var AB=P.AB,CD=P.CD,CK=P.CK,SRC=P.SRC,TG=P.TG,GR=P.GR,BS=P.BS,NT=P.NT,SC=P.SC;
-var ENT=P.E.map(function(r,i){return{i:i,side:r[0],src:SRC[r[1]],grade:GR[r[2]],name:r[3],
-  base:BS[r[4]],scope:SC[r[5]],note:NT[r[6]],rawS:r[7],rawSP:r[8],
-  eff:r[9].map(m),effp:r[10].map(m)};});
-function m(x){return{ab:AB[x[0]],v:x[1],cond:CD[x[2]],ck:CK[x[2]],tgt:TG[x[3]]};}
-
-var GRP=[["안타 계열",["안타","피안타 감소"]],["장타 계열",["장타","장타 억제"]],
- ["홈런 계열",["홈런","홈런 억제"]],["땅볼 계열",["땅볼","땅볼 억제"]],
- ["볼넷 계열",["볼넷","볼넷 억제"]],["삼진 계열",["삼진 억제","탈삼진"]],
- ["타구 · 주루",["타구의 위력","라인드라이브성 타구 생산","범타 생성","도루 성공"]],
- ["예측 · 타이밍",["상대 투수 투구 위치 예측","상대 투수 실투 유도","타격 타이밍 한 단계 향상","타격 타이밍 한 단계 저하"]],
- ["투구 움직임",["포심 착시효과","포심 외 구종 움직임","결정구 발동"]],
- ["타자 능력치",["정확","파워","선구","주력","수비"]],
- ["투수 능력치",["제구","구위","체력","직구","변화구","체력 소모 감소%"]],
- ["전 능력치",["모든 능력치","체력 제외 능력치"]]];
-var GOF={};GRP.forEach(function(g){g[1].forEach(function(a){GOF[a]=g[0];});});
-
-var KEY="cpy-abil-v4";
-var S={side:"",abil:"",q:"",src:{},cond:true};
-var SETS={"타자":{mine:{},comp:{}},"투수":{mine:{},comp:{}}};
-var SAVED=null;
-try{SAVED=JSON.parse(localStorage.getItem(KEY)||"null");
-    if(SAVED&&SAVED.sets)["타자","투수"].forEach(function(k){
-      if(SAVED.sets[k])SETS[k]={mine:SAVED.sets[k].mine||{},comp:SAVED.sets[k].comp||{}};});}catch(e){}
-function SS(w){return SETS[GS.side][w];}
-function save(){try{localStorage.setItem(KEY,JSON.stringify({sets:SETS,side:GS.side,basis:GS.basis,grade:GS.grade,sit:GS.sit}));}catch(e){}}
-
+"use strict";
+var BUILD="v14 · 2026-12-25";
+var SK=[["pb01","위압감","레전드",[["상대 투수 실투 유도","me",[],[48],[54]],["안타","me",[],[56],[62]]],"상대 투수 실투 유도 +48; 안타 +56","상대 투수 실투 유도 능력 +54; 안타 능력 +62","실투 유도와 안타 강화"],["pb02","캡틴","레전드",[["모든 능력치","me",[],[6],[7]],["안타","me",[],[31],[36]],["모든 능력치","tb",[],[6],[7]]],"본인 모든 능력치 +6, 안타 +31; 본인 포함 모든 타자 모든 능력치 +6","본인 모든 능력치 +7; 안타 능력 +36; 조건·추가: 본인 포함 모든 타자의 모든 능력치 +7","개인 효과와 팀 타자 효과를 함께 제공"],["pb03","슈퍼스타","레전드",[["안타","me",[],[46],[50]],["안타","me",["run123"],[46,92,138],[50,100,150]]],"안타 +46; 루상 주자 1/2/3명일 때 안타 +46/+92/+138 추가","안타 능력 +50; 조건·추가: 루상 주자 1/2/3명: 안타 능력 +50/+100/+150 추가","주자가 많을수록 안타 강화"],["pb04","핵심타자","레전드",[["장타","me",[],[70],[78]],["장타","pv",[],[35],[39]]],"장타 +70; 앞 타자에게 우산효과: 장타 +35","장타 능력 +78; 조건·추가: 앞 타자에게 우산효과: 장타 능력 +39","본인과 바로 앞 타자 장타 지원"],["pb05","베테랑","레전드",[["모든 능력치","me",[],[16],[17]],["안타","me",[],[32],[40]]],"모든 능력치 +16; 안타 +32","모든 능력치 +17; 안타 능력 +40","능력치와 안타를 함께 강화"],["pb06","대포군단","레전드",[["장타","me",[],[76],[83]],["파워","me",[],[3],[3]],["장타","me",["xbh"],[8,15,23],[8,17,25]],["파워","me",["xbh"],[1,2,3],[1,2,3]]],"장타 +76, 파워 +3; 팀 장타 수 1/2/3개 이상: 장타 +8/+15/+23, 파워 +1/+2/+3 추가","장타 능력 +83; 파워 능력치 +3; 조건·추가: 팀 장타 수 1/2/3개 이상: 장타 +8/+17/+25, 파워 +1/+2/+3 추가","보유 선수 수가 아닌 팀 장타 기록 조건"],["pb07","타격의 달인","레전드",[["안타","me",[],[74],[81]],["정확","me",[],[3],[3]],["안타","me",["hits"],[7,15,22],[8,16,24]],["정확","me",["hits"],[1,2,3],[1,2,3]]],"안타 +74, 정확 +3; 선수 안타 수 1/2/3개 이상: 안타 +7/+15/+22, 정확 +1/+2/+3 추가","안타 능력 +81; 정확 능력 +3; 조건·추가: 선수 안타 수 1/2/3개 이상: 안타 +8/+16/+24, 정확 +1/+2/+3 추가","본인의 안타 기록에 따라 강화"],["pb08","다이너마이트","레전드",[["장타","me",[],[76],[82]],["상대 투수 실투 유도","me",["o35"],[36],[40]],["정확","me",["o35","have35"],[5],[5]],["파워","me",["o35","have35"],[5],[5]]],"장타 +76; 3~5번 타자: 상대 투수 실투 유도 +36; 3~5번 모두 보유: 정확·파워 각각 +5","장타 능력 +82; 조건·추가: 3~5번 타자: 상대 투수 실투 유도 +40; 3~5번 타자 모두 보유: 정확·파워 각각 +5","중심 타순 배치 및 공동 보유 조건"],["pb09","불굴의 승부사","레전드",[["모든 능력치","me",[],[17],[18]],["안타","me",[],[36],[39]],["장타","me",["gap2"],[8],[9]]],"모든 능력치 +17, 안타 +36; 2점 차 이하 승부 시 장타 +8","모든 능력치 +18; 안타 능력 +39; 조건·추가: 2점 차 이하 승부: 장타 능력 +9","접전에서 장타 추가"],["pb10","슬러거","플래티넘",[["홈런","me",[],[39],[43]],["장타","me",[],[20],[22]]],"홈런 +39, 장타 +20","홈런 능력 +43; 장타 능력 +22","홈런·장타 강화"],["pb11","레전드","플래티넘",[["모든 능력치","me",[],[8],[9]],["모든 능력치","me",["pa4"],[3],[3]],["안타","me",["pa4"],[24],[26]]],"모든 능력치 +8; 네 번째 타석 전까지 모든 능력치 +3 추가, 안타 +24","모든 능력치 +9; 조건·추가: 네 번째 타석 전까지: 모든 능력치 +3 추가, 안타 능력 +26","이름은 레전드지만 분류는 플래티넘"],["pb12","카리스마","플래티넘",[["모든 능력치","op",[],[-9],[-10]]],"타석과 루상에 있을 때 상대 투수 모든 능력치 -9","상대 투수의 모든 능력치 -10; 조건·추가: 본인이 타석 또는 루상에 있을 때","출루 후에도 상대 투수 약화"],["pb13","예지력","플래티넘",[["상대 투수 투구 위치 예측","me",[],[45],[48]]],"상대 투수 투구 위치 예측 능력 +45","상대 투수의 투구 위치 예측 능력 +48","투구 위치 예측"],["pb14","주루도사","플래티넘",[["도루 성공","me",[],[49],[53]]],"도루 성공 능력 +49","도루 성공 능력 +53","도루 강화"],["pb15","배팅머신","플래티넘",[["타격 타이밍 한 단계 향상","me",[],[42],[45]]],"타격 타이밍 한 단계 향상 능력 +42; 가장 좋은 타이밍·헛스윙에는 미발동","타격 타이밍을 한 단계 끌어올릴 능력 +45; 조건·추가: 가장 좋은 타이밍과 헛스윙에는 발동하지 않음","타격 타이밍 보정"],["pb16","게스히터","플래티넘",[["홈런","me",["timing"],[60],[65]],["홈런","me",["cond"],[10,20],[10,20]]],"가장 좋은 타격 타이밍: 홈런 +60; 컨디션 보통/최상: 홈런 +10/+20 추가","타격 타이밍이 가장 좋을 때 홈런 능력 +65; 조건·추가: 컨디션 보통/최상: 홈런 능력 +10/+20 추가","최상 타이밍·컨디션 조건"],["pb17","에이스킬러","플래티넘",[["안타","me",["strong"],[48],[52]]],"상대 투수 종합 능력치가 더 높을 때 안타 +48","안타 능력 +52; 조건·추가: 상대 투수의 종합 능력치가 더 높을 때","강한 투수 상대 조건"],["pb18","스프레이 히터","플래티넘",[["라인드라이브성 타구 생산","me",[],[56],[60]]],"라인드라이브성 타구 생산 +56","라인드라이브성 타구 생산 능력 +60","라인드라이브 강화"],["pb19","클러치 히터","플래티넘",[["장타","me",["risp"],[58],[62]]],"득점권에서 장타 +58","장타 능력 +62; 조건·추가: 득점권에서","득점권 장타 강화"],["pb20","리드오프","플래티넘",[["타격 타이밍 한 단계 향상","me",["o1"],[60],[63]]],"1번 타순: 타격 타이밍 한 단계 향상 능력 +60; 가장 좋은 타이밍·헛스윙에는 미발동","타격 타이밍을 한 단계 끌어올릴 능력 +63; 조건·추가: 1번 타순; 가장 좋은 타이밍과 헛스윙에는 발동하지 않음","1번 타자용 타이밍 보정"],["pb21","파워히터","플래티넘",[["라인드라이브성 타구 생산","me",["o4"],[70],[75]]],"4번 타순: 라인드라이브성 타구 생산 +70","라인드라이브성 타구 생산 능력 +75; 조건·추가: 4번 타순에서","4번 타자용 라인드라이브 강화"],["pb22","호타준족","플래티넘",[["장타","me",[],[38],[42]],["도루 성공","me",[],[30],[33]],["도루 성공","me",["hr"],[9],[10]],["장타","me",["sb"],[12],[13]]],"장타 +38, 도루 성공 +30; 홈런 후 도루 성공 +9, 도루 성공 후 장타 +12 추가","장타 능력 +42; 도루 성공 능력 +33; 조건·추가: 홈런 후 도루 성공 능력 +10; 도루 성공 후 장타 능력 +13 추가","홈런과 도루 기록에 따른 추가 효과"],["pb23","멀티히터","플래티넘",[["안타","me",[],[64],[69]],["장타","me",["hit1"],[15],[16]]],"안타 +64; 경기 중 안타 1개 이상 기록 시 장타 +15","안타 능력 +69; 조건·추가: 경기 중 안타 1개 이상 기록: 장타 능력 +16","첫 안타 이후 장타 추가"],["pb24","약속의 8회","플래티넘",[["안타","me",[],[60],[66]],["장타","me",["inn8"],[22],[24]]],"안타 +60; 8회부터 장타 +22","안타 능력 +66; 조건·추가: 8회부터 장타 능력 +24","후반 장타 추가"],["pp01","라이징 패스트볼","레전드",[["범타 생성","me",[],[72],[78]],["포심 착시효과","me",[],[49],[55]]],"범타 생성 +72; 포심 투구 시 착시효과 +49","범타 생성 능력 +78; 조건·추가: 포심 투구 시 착시효과 +55","포심 추가 효과"],["pp02","캡틴","레전드",[["모든 능력치","me",[],[6],[7]],["피안타 감소","me",[],[36],[40]],["모든 능력치","tp",[],[6],[7]]],"본인 모든 능력치 +6, 피안타 감소 +36; 본인 포함 모든 투수의 모든 능력치 +6","본인 모든 능력치 +7; 피안타 감소 능력 +40; 조건·추가: 본인 포함 모든 투수의 모든 능력치 +7","개인 효과와 팀 투수 효과를 함께 제공"],["pp03","슈퍼스타","레전드",[["피안타 감소","me",[],[30],[33]],["피안타 감소","me",["run123"],[30,60,90],[33,66,99]]],"피안타 감소 +30; 루상 주자 1/2/3명일 때 피안타 감소 +30/+60/+90 추가","피안타 감소 능력 +33; 조건·추가: 루상 주자 1/2/3명: 피안타 감소 능력 +33/+66/+99 추가","주자가 많을수록 피안타 억제 강화"],["pp04","팔색조","레전드",[["범타 생성","me",[],[55],[59]],["포심 외 구종 움직임","me",[],[47],[51]]],"범타 생성 +55; 포심 외 구종 사용 시 공의 움직임 +47","범타 생성 능력 +59; 조건·추가: 포심을 제외한 구종 사용 시 공의 움직임 +51","포심 외 구종 추가 효과"],["pp05","베테랑","레전드",[["모든 능력치","me",[],[16],[17]],["범타 생성","me",[],[48],[56]]],"모든 능력치 +16, 범타 생성 +48","모든 능력치 +17; 범타 생성 능력 +56","능력치와 범타 생성을 함께 강화"],["pp06","닥터K","레전드",[["피안타 감소","me",[],[49],[53]],["탈삼진","me",[],[50],[55]],["구위","me",[],[3],[3]],["피안타 감소","me",["k"],[5,10,15],[5,11,16]],["탈삼진","me",["k"],[5,10,15],[6,11,17]],["구위","me",["k"],[1,2,3],[1,2,3]]],"피안타 감소 +49, 탈삼진 +50, 구위 +3; 탈삼진 2~3/4~5/6개 이상: 피안타 감소 +5/+10/+15, 탈삼진 +5/+10/+15, 구위 +1/+2/+3 추가","피안타 감소 능력 +53; 탈삼진 능력 +55; 구위 능력치 +3; 조건·추가: 탈삼진 2~3/4~5/6개 이상: 피안타 감소 +5/+11/+16, 탈삼진 +6/+11/+17, 구위 +1/+2/+3 추가","탈삼진 기록에 따라 강화"],["pp07","투혼","레전드",[["피안타 감소","me",[],[66],[72]],["체력 소모 감소%","me",[],[10],[10]],["피안타 감소","me",["ip246"],[13,33,66],[14,36,72]],["체력 소모 감소%","me",["ip246"],[5,10,20],[5,10,20]]],"피안타 감소 +66, 체력 소모량 10% 감소; 2~3/4~5/6이닝 이상: 피안타 감소 +13/+33/+66, 체력 소모량 5/10/20% 추가 감소","피안타 감소 능력 +72; 체력 수치 소모량 10% 감소; 조건·추가: 2~3/4~5/6이닝 이상: 피안타 감소 +14/+36/+72; 체력 수치 소모량 5/10/20% 추가 감소","투구 이닝에 따라 강화"],["pp08","선발 트로이카","레전드",[["피안타 감소","me",[],[60],[65]],["포심 외 구종 움직임","me",["s13"],[23],[24]],["포심 착시효과","me",["s13"],[24],[25]],["제구","me",["s13","have13"],[5],[5]],["구위","me",["s13","have13"],[5],[5]]],"피안타 감소 +60; 1~3선발: 포심 외 구종 움직임 +23, 포심 착시효과 +24; 1~3선발 모두 보유 시 제구·구위 각각 +5","피안타 감소 능력 +65; 조건·추가: 1~3선발: 포심 외 구종 움직임 +24, 포심 착시효과 +25; 1~3선발 모두 보유: 제구·구위 각각 +5","선발 순번과 공동 보유 조건"],["pp09","불굴의 승부사","레전드",[["모든 능력치","me",[],[17],[18]],["피안타 감소","me",[],[54],[59]],["장타 억제","me",["gap2"],[8],[9]]],"모든 능력치 +17, 피안타 감소 +54; 2점 차 이하 승부 시 장타 억제 +8","모든 능력치 +18; 피안타 감소 능력 +59; 조건·추가: 2점 차 이하 승부: 장타 억제 능력 +9","접전에서 장타 억제 추가"],["pp10","이닝이터","플래티넘",[["범타 생성","me",["sp"],[30],[32]],["범타 생성","me",["sp","sta15"],[1],[1]]],"선발 등판 시 범타 생성 +30; 체력 능력치 15당 범타 생성 +1 추가","선발 투수로 등판 시 범타 생성 능력 +32; 조건·추가: 체력 능력치 15당 범타 생성 능력 +1 추가","선발·체력 능력치 조건"],["pp11","에이스","플래티넘",[["모든 능력치","me",[],[8],[9]],["모든 능력치","me",["ip3"],[3],[3]],["범타 생성","me",["ip3"],[24],[26]]],"모든 능력치 +8; 등판 후 3이닝 동안 모든 능력치 +3 추가, 범타 생성 +24","모든 능력치 +9; 조건·추가: 등판 후 3이닝 동안 모든 능력치 +3 추가, 범타 생성 능력 +26","등판 초기 추가 효과"],["pp12","투지","플래티넘",[["타격 타이밍 한 단계 저하","me",["reach"],[39],[42]],["범타 생성","me",["reach"],[49],[53]]],"경기 중 출루했던 타자 상대 시 타격 타이밍 한 단계 저하 능력 +39, 범타 생성 +49","타격 타이밍을 한 단계 끌어내릴 능력 +42; 범타 생성 능력 +53; 조건·추가: 경기 중 출루했던 타자를 상대할 때","이미 출루한 타자 상대 강화"],["pp13","끝판왕","플래티넘",[["모든 능력치","op",[],[-8],[-9]]],"상대 타자와 주자의 모든 능력치 -8","상대 타자와 주자의 모든 능력치 -9","타자와 주자를 함께 약화"],["pp14","결자해지","플래티넘",[["체력 제외 능력치","me",["own"],[8],[9]],["피안타 감소","me",["own"],[24],[26]]],"루상 주자가 자책일 때 체력 제외 능력치 +8, 감소된 능력치 복구, 피안타 감소 +24","체력 제외 능력치 +9; 감소된 능력치 복구; 피안타 감소 능력 +26; 조건·추가: 루상의 주자가 자책일 때","본인 책임 주자가 있는 상황의 강화"],["pp15","언터처블","플래티넘",[["타격 타이밍 한 단계 저하","me",[],[42],[45]]],"상대 타격 타이밍 한 단계 저하 능력 +42","상대 타자의 타격 타이밍을 한 단계 끌어내릴 능력 +45","상대 타격 타이밍 저하"],["pp16","결정구","플래티넘",[["결정구 발동","me",["two"],[42],[44]],["탈삼진","me",["two","put"],[44],[47]]],"2스트라이크에서 결정구 발동 능력 +42; 결정구 투구 시 탈삼진 +44; 한 타석당 한 번","결정구 발동 능력 +44; 결정구를 던지면 탈삼진 능력 +47; 조건·추가: 2스트라이크 상황; 한 타석당 한 번만 발동","2스트라이크 이후 결정구 강화"],["pp17","자이언트 킬러","플래티넘",[["범타 생성","me",["strong"],[72],[78]]],"상대 타자 종합 능력치가 더 높을 때 범타 생성 +72","범타 생성 능력 +78; 조건·추가: 상대 타자의 종합 능력치가 더 높을 때","강한 타자 상대 조건"],["pp18","수호신","플래티넘",[["모든 능력치","me",["inn9"],[20],[22]]],"9회 이후 동점 또는 리드 중 모든 능력치 +20","모든 능력치 +22; 조건·추가: 9회 이후 동점이거나 리드 중일 때","후반 동점·리드 상황 강화"],["pp19","각성","플래티넘",[["모든 능력치","me",["scored"],[10],[11]],["피안타 감소","me",["scored","out0"],[72],[78]]],"첫 실점 이후 모든 능력치 +10; 첫 실점 이후 노아웃 상황에서 피안타 감소 +72","첫 실점 이후 모든 능력치 +11; 조건·추가: 첫 실점 이후 노아웃 상황: 피안타 감소 능력 +78","실점 이후 효과, 노아웃 추가 조건"],["pp20","뒷심","플래티넘",[["모든 능력치","me",["outs2"],[1],[1]],["피안타 감소","me",["ip2","first"],[72],[78]]],"아웃 카운트 2개마다 모든 능력치 +1; 등판 두 번째 이닝부터 첫 타자 상대 시 피안타 감소 +72","아웃 카운트 2개를 잡을 때마다 모든 능력치 +1; 조건·추가: 등판 두 번째 이닝부터 첫 타자를 상대할 때 피안타 감소 능력 +78","아웃 누적 및 이닝 첫 타자 조건"],["pp21","버닝","플래티넘",[["모든 능력치","me",["clean"],[10],[11]],["피안타 감소","me",["clean"],[20],[21]]],"첫 실점 전까지 모든 능력치 +10, 피안타 감소 +20","모든 능력치 +11; 피안타 감소 능력 +21; 조건·추가: 첫 실점 전까지","무실점 유지 중 효과"],["pp22","벌떼야구","플래티넘",[["모든 능력치","me",["rp","ent4"],[13],[14]],["피안타 감소","me",["rp","ent4","entI"],[60],[65]]],"4회 이후 중간계투 또는 마무리 등판 시 모든 능력치 +13; 등판한 이닝 피안타 감소 +60","4회 이후 중간계투나 마무리로 등판하면 모든 능력치 +14; 조건·추가: 등판한 이닝에는 피안타 감소 능력 +65","구원 등판 조건, 등판 이닝 추가 효과"],["pp23","이닝 장악","플래티넘",[["피안타 감소","me",[],[52],[56]],["장타 억제","me",["out1"],[17],[18]]],"피안타 감소 +52; 1아웃 이상 장타 억제 +17","피안타 감소 능력 +56; 조건·추가: 1아웃 이상: 장타 억제 능력 +18","아웃 확보 후 장타 억제 추가"],["pp24","약속의 8회","플래티넘",[["피안타 감소","me",[],[58],[62]],["장타 억제","me",["inn8"],[21],[23]]],"피안타 감소 +58; 8회부터 장타 억제 +21","피안타 감소 능력 +62; 조건·추가: 8회부터 장타 억제 능력 +23","후반 장타 억제 추가"]];
 var $=function(id){return document.getElementById(id);};
+var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});};
+var sgn=function(n){return(n>0?"+":"")+n;};
+var last=function(a){return a[a.length-1];};
+var each=function(l,f){Array.prototype.forEach.call(l,f);};
+var NUMS=["①","②","③"];
+var SIDE={b:"타자",p:"투수"};
+var TG={me:"이 선수",tb:"팀 타자 전체",tp:"팀 투수 전체",pv:"앞 타자",op:"상대"};
 
-var srcBox=$("abSrc");
-SRC.forEach(function(s){
-  var b=document.createElement("button");b.type="button";b.textContent=s;
-  b.setAttribute("aria-pressed","false");b.dataset.v=s;
-  b.onclick=function(){var on=b.getAttribute("aria-pressed")==="true";
-    b.setAttribute("aria-pressed",on?"false":"true");
-    if(on)delete S.src[s];else S.src[s]=1;render();};
-  srcBox.appendChild(b);
-});
-
-var sel=$("abAbil");
-sel.appendChild(new Option("전체",""));
-GRP.forEach(function(g){
-  var og=document.createElement("optgroup");og.label=g[0];
-  g[1].forEach(function(a){if(AB.indexOf(a)>=0)og.appendChild(new Option(a,a));});
-  if(og.children.length)sel.appendChild(og);
-});
-sel.onchange=function(){S.abil=sel.value;render();};
-
-$("abQ").oninput=function(){S.q=this.value.trim();render();};
-$("abCondOn").onchange=function(){S.cond=this.checked;render();};
-Array.prototype.forEach.call($("abSide").children,function(b){
-  b.onclick=function(){Array.prototype.forEach.call($("abSide").children,function(x){
-    x.setAttribute("aria-pressed","false");});
-    b.setAttribute("aria-pressed","true");S.side=b.dataset.v;render();};
-});
-
-function vtxt(v){return v.map(function(n){return(n>0?"+":"")+n;}).join(" / ");}
-function effHTML(list,link){
-  if(!list.length)return'<i><u>수치 효과 없음 (설명만 수록)</u></i>';
-  return list.map(function(x){
-    var nm=link?'<button type="button" class="ablink" data-ab="'+esc(x.ab)+'">'+esc(x.ab)+'</button>'
-               :esc(x.ab);
-    var t='<i>'+nm+' <b>'+vtxt(x.v)+'</b>';
-    var tail=[];
-    if(x.tgt&&x.tgt!=="본인")tail.push(x.tgt);
-    if(x.cond)tail.push(x.cond);
-    if(tail.length)t+=' <u>· '+esc(tail.join(" · "))+'</u>';
-    return t+'</i>';
-  }).join("");
-}
-function esc(s){return String(s).replace(/[&<>"]/g,function(c){
-  return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
-
-function rowHTML(e,hit){
-  var h='<div class="abrow'+(hit?" hit":"")+'" data-i="'+e.i+'">';
-  h+='<div class="h"><span class="nm">'+esc(e.name)+'</span>';
-  h+='<span class="abtag'+(e.side==="타자"?" ba":e.side==="투수"?" pi":"")+'">'+esc(e.side)+'</span>';
-  h+='<span class="abtag">'+esc(e.src)+'</span>';
-  if(e.grade)h+='<span class="abtag">'+esc(e.grade)+'</span>';
-  h+='<span class="abtag">'+esc(e.base)+'</span></div>';
-  if(e.eff.length)h+='<div class="ef">'+effHTML(e.eff,1)+'</div>';
-  else h+='<div class="ef"><i>'+esc(e.rawS)+'</i></div>';
-  if(e.scope)h+='<div class="ef"><i><u>적용 범위 · '+esc(e.scope)+'</u></i></div>';
-  if(e.note)h+='<p class="memo">'+esc(e.note)+'</p>';
-  if(e.eff.length||e.rawSP){
-    h+='<details><summary></summary><div class="sp"><b>S</b> '+esc(e.rawS);
-    if(e.rawSP)h+='<br><b>S+</b> '+esc(e.rawSP)+
-      (e.effp.length?'<div class="ef" style="margin-top:7px">'+effHTML(e.effp,0)+'</div>':'');
-    h+='</div></details>';
-  }
-  return h+'</div>';
-}
-
-function match(e){
-  if(S.side&&e.side!==S.side&&e.side!=="공통")return false;
-  var ks=Object.keys(S.src);
-  if(ks.length&&ks.indexOf(e.src)<0)return false;
-  if(S.abil&&!hasAb(e,S.abil))return false;
-  if(S.q){
-    var q=S.q.toLowerCase();
-    var hay=(e.name+" "+e.rawS+" "+e.rawSP+" "+e.scope+" "+e.src).toLowerCase();
-    if(hay.indexOf(q)<0)return false;
-  }
-  return true;
-}
-function hasAb(e,a){
-  var L=e.eff.concat(e.effp);
-  for(var i=0;i<L.length;i++){
-    if(L[i].ab!==a)continue;
-    if(!S.cond&&L[i].cond)continue;
-    return true;
-  }
-  return false;
-}
-
-function render(){
-  var out=ENT.filter(match);
-  var q=S.q.toLowerCase();
-  if(q){out=out.map(function(e,n){var nm=e.name.toLowerCase();
-      return[nm===q?0:nm.indexOf(q)>=0?1:2,n,e];})
-    .sort(function(a,b){return a[0]-b[0]||a[1]-b[1];})
-    .map(function(x){return x[2];});}
-  $("abCount").textContent=out.length+"건 / 전체 "+ENT.length+"건";
-  if(!out.length)$("abList").innerHTML='<div class="abempty">조건에 맞는 항목이 없습니다.</div>';
-  else if(q)$("abList").innerHTML=out.map(function(e){
-    return rowHTML(e,e.name.toLowerCase()===q);}).join("");
-  else{
-    var cnt={};out.forEach(function(e){cnt[e.src]=(cnt[e.src]||0)+1;});
-    var cur="",hh="";
-    out.forEach(function(e){
-      if(e.src!==cur){cur=e.src;
-        hh+='<div class="srchead"><span>'+esc(cur)+'</span><b>'+cnt[cur]+'종</b></div>';}
-      hh+=rowHTML(e,false);
-    });
-    $("abList").innerHTML=hh;
-  }
-
-  var w=$("abSimWrap");
-  if(S.abil&&GOF[S.abil]){
-    var sibs=[];GRP.forEach(function(g){if(g[0]===GOF[S.abil])sibs=g[1];});
-    sibs=sibs.filter(function(a){return a!==S.abil;});
-    var sim=ENT.filter(function(e){
-      if(S.side&&e.side!==S.side&&e.side!=="공통")return false;
-      if(hasAb(e,S.abil))return false;
-      for(var i=0;i<sibs.length;i++)if(hasAb(e,sibs[i]))return true;
-      return false;
-    });
-    $("abSimLab").textContent=GOF[S.abil]+" · "+sim.length+"건";
-    $("abSim").innerHTML=sim.length?sim.map(function(e){return rowHTML(e,false);}).join(""):
-      '<div class="abempty">같은 계열의 다른 효과가 없습니다.</div>';
-    w.hidden=false;
-  }else w.hidden=true;
-
-  setSync();setDiff();grid();
-}
-
-/* ---- 내 세팅 / 비교 세팅 ---- */
-var KEYS=["p1","p2","p3","c1m","c1t","c2m","c2t","c3m","c3t","c4m","c4t",
-          "ms","co1","co2","co3","gm","mt"];
-var ROUTE={"선수 고유능력":["p1","p2","p3"],
-           "세 번째 고유능력":["c1t","c2t","c3t","c4t"],
-           "마스터 코치":["c1m","c2m","c3m","c4m"],
-           "마스코트":["ms"],
-           "코어 특성":["co1","co2","co3"],
-           "코어 보석 세트":["gm"],
-           "멘토 세트덱":["mt"]};
-var CATS=[];
-function coachLabs(){
-  return GS.side==="타자"?["감독","수석코치","타격코치","주&수코치"]
-                        :["감독","수석코치","투수코치","불펜코치"];
-}
-function buildCats(){
-  var L=[{grp:"선수 본인 · 고유능력 3칸"},
-   {k:"p1",lab:"고유능력 \u2460",pool:"player"},
-   {k:"p2",lab:"고유능력 \u2461",pool:"player"},
-   {k:"p3",lab:"고유능력 \u2462",pool:"player"},
-   {grp:"코치 4명 · 각 2개"}];
-  coachLabs().forEach(function(nm,i){
-    L.push({lab:nm,subs:[{k:"c"+(i+1)+"m",lab:"마스터",pool:"mc"},
-                         {k:"c"+(i+1)+"t",lab:"세 번째",pool:"third"}]});
-  });
-  L.push({grp:"마스코트 · 코어 · 멘토"},
-   {k:"ms",lab:"마스코트",pool:"mascot"},
-   {k:"co1",lab:"코어 \u2460",pool:"core"},
-   {k:"co2",lab:"코어 \u2461",pool:"core"},
-   {k:"co3",lab:"코어 \u2462",pool:"core"},
-   {k:"gm",lab:"코어 보석 세트",pool:"gem"},
-   {k:"mt",lab:"멘토 세트덱",pool:"mentor"});
-  return L;
-}
-function has(v){return v!==""&&v!==undefined&&v!==null;}
-function bySrc(src){
-  return ENT.filter(function(e){
-    return e.src===src&&(e.side===GS.side||e.side==="공통");});
-}
-function optLab(e){
-  var t=e.name;
-  if(e.grade)t+=" ("+e.grade+")";
-  if(e.src==="마스터 코치"&&e.eff.length&&e.eff[0].cond)t+=" \u00b7 "+e.eff[0].cond;
-  return t;
-}
-function optsHTML(pool){
-  var h="";
-  if(pool==="mentor"){
-    var byG={};bySrc("멘토 세트덱").forEach(function(e){byG[e.grade]=e;});
-    ["E","D","C","B","A","S"].forEach(function(g){
-      if(byG[g])h+='<option value="'+byG[g].i+'">'+esc(g+" \u00b7 "+byG[g].rawS)+'</option>';
-      else h+='<option disabled>'+g+" \u2014 \uc218\uce58 \uc790\ub8cc \uc5c6\uc74c</option>";
-    });
-    return h;
-  }
-  if(pool==="core"){
-    var L=bySrc("코어 특성"),order=[],byN={};
-    L.forEach(function(e){if(!byN[e.name]){byN[e.name]=[];order.push(e.name);}byN[e.name].push(e);});
-    order.forEach(function(n){
-      h+='<optgroup label="'+esc(n)+'">';
-      byN[n].forEach(function(e){
-        h+='<option value="'+e.i+'">'+esc(e.grade+" \u00b7 "+e.rawS)+'</option>';});
-      h+='</optgroup>';
-    });
-    return h;
-  }
-  var groups;
-  if(pool==="player")groups=[["선수 고유능력",bySrc("선수 고유능력")],
-                             ["세 번째 고유능력",bySrc("세 번째 고유능력")]];
-  else{
-    var m={mc:"마스터 코치",third:"세 번째 고유능력",mascot:"마스코트",
-           core:"코어 특성",gem:"코어 보석 세트"};
-    groups=[["",bySrc(m[pool])]];
-  }
-  groups.forEach(function(g){
-    if(!g[1].length)return;
-    if(g[0])h+='<optgroup label="'+esc(g[0])+'">';
-    h+=g[1].map(function(e){return '<option value="'+e.i+'">'+esc(optLab(e))+'</option>';}).join("");
-    if(g[0])h+='</optgroup>';
-  });
-  return h;
-}
-function selHTML(w,k,pool){
-  return '<select data-set="'+w+'" data-k="'+k+'"><option value="">\u2014 \uc5c6\uc74c \u2014</option>'+
-         optsHTML(pool)+'</select>';
-}
-function setBuild(){
-  CATS=buildCats();
-  var h='<thead><tr><th>항목</th><th class="mine">내 세팅</th><th class="comp">비교 세팅</th></tr></thead><tbody>';
-  CATS.forEach(function(c){
-    if(c.grp){h+='<tr class="setgrp"><td colspan="3">'+esc(c.grp)+'</td></tr>';return;}
-    h+='<tr><td class="cat">'+esc(c.lab)+'</td>';
-    ["mine","comp"].forEach(function(w){
-      h+='<td class="'+w+'">';
-      if(c.subs)c.subs.forEach(function(sb){
-        h+='<div class="sub"><span>'+esc(sb.lab)+'</span>'+selHTML(w,sb.k,sb.pool)+'</div>';});
-      else h+=selHTML(w,c.k,c.pool);
-      h+='</td>';
-    });
-    h+='</tr>';
-  });
-  $("setTab").innerHTML=h+'</tbody>';
-}
-function setSync(){
-  var sels=$("setTab").getElementsByTagName("select");
-  Array.prototype.forEach.call(sels,function(sel){
-    var v=SS(sel.dataset.set)[sel.dataset.k];
-    sel.value=has(v)?String(v):"";
-    if(sel.selectedIndex<0)sel.value="";
-  });
-}
-function inSet(w,i){
-  var set=SS(w);
-  for(var j=0;j<KEYS.length;j++)if(set[KEYS[j]]===i)return true;
-  return false;
-}
-function addTo(w,i){
-  var e=ENT[i];if(!e)return;
-  var ks=ROUTE[e.src];if(!ks)return;
-  var set=SS(w),j;
-  for(j=0;j<ks.length;j++)if(set[ks[j]]===i){set[ks[j]]="";return;}
-  for(j=0;j<ks.length;j++)if(!has(set[ks[j]])){set[ks[j]]=i;return;}
-  set[ks[ks.length-1]]=i;
-}
-/* ---- 상황 판정 ---- */
-var SITMAP={
- "루상 주자 1/2/3명일 때":function(S2){return S2.run;},
- "루상 주자 1/2/3명":function(S2){return S2.run;},
- "팀 장타 수 1/2/3개 이상":function(S2){return S2.prog;},
- "선수 안타 수 1/2/3개 이상":function(S2){return S2.prog;},
- "탈삼진 2~3/4~5/6개 이상":function(S2){return S2.prog;},
- "컨디션 보통/최상":function(S2){return S2.cond==="최상"?2:(S2.cond==="보통"?1:0);},
- "2~3/4~5/6이닝 이상":function(S2){return S2.inn>=6?3:(S2.inn>=4?2:(S2.inn>=2?1:0));},
- "득점권에서":function(S2){return S2.run>=2?1:0;},
- "득점권(주자 2루 이상)":function(S2){return S2.run>=2?1:0;},
- "주자 없음(0명)":function(S2){return S2.run===0?1:0;},
- "주자 있음(1명 이상)":function(S2){return S2.run>=1?1:0;},
- "3세트 · 주자 1명 이상":function(S2){return S2.run>=1?1:0;},
- "루상 주자가 자책일 때":function(S2){return S2.run>=1?1:0;},
- "루상 주자가 자책일 때 감소된 능력치 복구":function(S2){return S2.run>=1?1:0;},
- "노아웃":function(S2){return S2.out===0?1:0;},
- "2아웃":function(S2){return S2.out===2?1:0;},
- "1아웃 이상":function(S2){return S2.out>=1?1:0;},
- "첫 실점 이후":function(S2){return S2.scored?1:0;},
- "첫 실점 이후 노아웃 상황에서":function(S2){return(S2.scored&&S2.out===0)?1:0;},
- "첫 실점 이후 노아웃 상황":function(S2){return(S2.scored&&S2.out===0)?1:0;},
- "첫 실점 전까지":function(S2){return S2.scored?0:1;},
- "8회부터":function(S2){return S2.inn>=8?1:0;},
- "9회 이후 동점 또는 리드 중":function(S2){return(S2.inn>=9&&S2.lead)?1:0;},
- "4회 이후 중간계투 또는 마무리 등판 시":function(S2){return S2.inn>=4?1:0;},
- "4회 이후 중간계투나 마무리로 등판하면":function(S2){return S2.inn>=4?1:0;},
- "등판한 이닝":function(S2){return S2.inn>=4?1:0;},
- "등판한 이닝에는":function(S2){return S2.inn>=4?1:0;},
- "등판 후 3이닝 동안":function(S2){return S2.inn<=3?1:0;},
- "등판 두 번째 이닝부터 첫 타자 상대 시":function(S2){return S2.inn>=2?1:0;},
- "등판 두 번째 이닝부터 첫 타자를 상대할 때":function(S2){return S2.inn>=2?1:0;},
- "네 번째 타석 전까지":function(S2){return S2.prog<=2?1:0;},
- "좌투수 상대":function(S2){return S2.hand==="L"?1:0;},
- "우투수 상대":function(S2){return S2.hand==="R"?1:0;},
- "좌타자 상대":function(S2){return S2.hand==="L"?1:0;},
- "우타자 상대":function(S2){return S2.hand==="R"?1:0;},
- "2점 차 이하 승부 시":function(S2){return S2.gap<=2?1:0;},
- "2점 차 이하 승부":function(S2){return S2.gap<=2?1:0;},
- "6세트 · 3점 이내 승부":function(S2){return S2.gap<=3?1:0;},
- "홈런 후":function(S2){return S2.prog>=1?1:0;},
- "도루 성공 후":function(S2){return S2.prog>=1?1:0;},
- "홈런 후 도루 성공 후":function(S2){return S2.prog>=2?1:0;},
- "경기 중 안타 1개 이상 기록 시":function(S2){return S2.prog>=1?1:0;},
- "경기 중 안타 1개 이상 기록":function(S2){return S2.prog>=1?1:0;},
- "경기 중 출루했던 타자 상대 시":function(S2){return S2.prog>=1?1:0;},
- "아웃 카운트 2개마다":function(S2){return S2.prog>=1?1:0;},
- "아웃 카운트 2개를 잡을 때마다":function(S2){return S2.prog>=1?1:0;},
- "조건 충족 시 추가":function(S2){return S2.prog>=1?1:0;}
+/* ================= 입력 항목 ================= */
+var yn=[["1","예"],["0","아니오"]];
+function opts(a,b,s){var r=[];for(var i=a;i<=b;i++)r.push([String(i),i+s]);return r;}
+var IN={
+ order:{l:"타순",g:"who",o:opts(1,9,"번")},
+ role:{l:"보직",g:"who",o:[["S1","1선발"],["S2","2선발"],["S3","3선발"],["S4","4선발"],["S5","5선발"],
+   ["R1","1중계"],["R2","2중계"],["R3","3중계"],["R4","4중계"],["R5","5중계"],["CL","마무리"]]},
+ nat:{l:"국가대표 선수인가요?",g:"who",o:yn},
+ few:{l:"같은 팀 선수가 7명 이하?",g:"who",o:yn},
+ have35:{l:"3~5번 모두 다이너마이트?",g:"who",o:yn},
+ have13:{l:"1~3선발 모두 선발 트로이카?",g:"who",o:yn},
+ ment:{l:"이 선수에게 멘토 등록?",g:"who",o:yn},
+ sta:{l:"체력 능력치",g:"who",num:1},
+ base:{l:"주자",g:"sc",base:1,d:"000"},
+ outs:{l:"아웃",g:"sc",o:[["0","무사"],["1","1아웃"],["2","2아웃"]],d:"0"},
+ inn:{l:"경기 이닝",g:"sc",o:opts(1,8,"회").concat([["9","9회 이후"]]),d:"1"},
+ hand:{l:"상대 투수",lp:"상대 타자",g:"sc",o:[["L","좌"],["R","우"]]},
+ score:{l:"점수",g:"sc",o:[["0L","동점"],["2L","1~2점 리드"],["3L","3점 리드"],["9L","4점 이상 리드"],
+   ["2T","1~2점 열세"],["3T","3점 열세"],["9T","4점 이상 열세"]],d:"0L"},
+ cond:{l:"컨디션",g:"sc",o:[["2","최상"],["1","보통"],["0","나쁨"]]},
+ xbh:{l:"팀 장타 수",g:"rec",o:[["0","0개"],["1","1개"],["2","2개"],["3","3개 이상"]]},
+ hits:{l:"이 타자의 안타 수",g:"rec",o:[["0","0개"],["1","1개"],["2","2개"],["3","3개 이상"]]},
+ hr:{l:"이 타자가 홈런을 쳤나요?",g:"rec",o:yn},
+ sb:{l:"이 타자가 도루 성공?",g:"rec",o:yn},
+ pa:{l:"몇 번째 타석?",g:"rec",o:[["1","1번째"],["2","2번째"],["3","3번째"],["4","4번째 이후"]]},
+ k:{l:"이 투수의 탈삼진",g:"rec",o:[["0","0~1개"],["1","2~3개"],["2","4~5개"],["3","6개 이상"]]},
+ got:{l:"이 투수가 잡은 아웃",g:"rec",o:(function(){var r=[];for(var i=0;i<27;i++)
+   r.push([String(i),i+"개"+(i%3===0&&i?" ("+i/3+"이닝)":"")]);return r;})()},
+ first:{l:"이닝 첫 타자 상대?",g:"rec",o:yn},
+ ent4:{l:"4회 이후에 등판했나요?",g:"rec",o:yn},
+ entI:{l:"등판한 바로 그 이닝?",g:"rec",o:yn},
+ sco:{l:"실점했나요?",g:"rec",o:yn},
+ own:{l:"루상 주자가 내 책임?",g:"rec",o:yn},
+ reach:{l:"이미 출루했던 타자?",g:"rec",o:yn}
 };
-function sitTier(cd,ck){
-  if(!cd)return 1;
-  if(ck===1)return 1;
-  var f=SITMAP[cd];
-  if(!f)return GS.sit.wild?1:0;
-  return f(GS.sit)|0;
-}
-function valOf(x,t){
-  if(x.v.length>1&&t>=1)return x.v[Math.min(t,x.v.length)-1];
-  return Math.max.apply(null,x.v);
-}
-var SCORES={"동점":[0,true],"1~2점 리드":[2,true],"3점 리드":[3,true],"4점 이상 리드":[9,true],
-            "1~2점 열세":[2,false],"3점 열세":[3,false],"4점 이상 열세":[9,false]};
-function sitWire(){
-  var map=[["sRun","run",1],["sOut","out",1],["sInn","inn",1],["sHand","hand",0],
-           ["sCond","cond",0],["sProg","prog",1],["sScored","scored",2]];
-  map.forEach(function(m){
-    var el=$(m[0]);if(!el)return;
-    el.value=m[2]===2?(GS.sit.scored?"1":"0"):String(GS.sit[m[1]]);
-    el.onchange=function(){
-      GS.sit[m[1]]=m[2]===1?+this.value:(m[2]===2?this.value==="1":this.value);
-      save();setDiff();};
-  });
-  var sc=$("sScore");
-  sc.value=GS.sit.score;
-  sc.onchange=function(){GS.sit.score=this.value;
-    var p=SCORES[this.value]||[0,true];GS.sit.gap=p[0];GS.sit.lead=p[1];save();setDiff();};
-  var w=$("sWild");w.checked=!!GS.sit.wild;
-  w.onchange=function(){GS.sit.wild=this.checked;save();setDiff();};
-  var p=SCORES[GS.sit.score]||[0,true];GS.sit.gap=p[0];GS.sit.lead=p[1];
-}
+var INKEYS=Object.keys(IN);
 
-function setSum(w){
-  var acc={},mx={},rows=[],set=SS(w);
-  KEYS.forEach(function(k){
-    var i=set[k];
-    if(!has(i)||!ENT[i])return;
-    var e=ENT[i],L=(GS.grade==="SP"&&e.effp.length)?e.effp:e.eff;
-    L.forEach(function(x){
-      var kk=x.ab+"\u0001"+x.tgt,mv=Math.max.apply(null,x.v),ck=x.ck||0,v=mv,take,why;
-      mx[kk]=(mx[kk]||0)+mv;
-      if(ck===0){take=true;why="상시";}
-      else if(GS.basis==="max"){take=true;why="최대 가정";}
-      else if(GS.basis==="setup"){take=(ck===1);why=take?"세팅 조건":"상황 조건 제외";}
-      else if(GS.basis==="sit"){
-        var t=sitTier(x.cond,ck);take=t>0;
-        if(take){v=valOf(x,t);why=(ck===1?"세팅 조건":"상황 충족"+(x.v.length>1?" "+t+"단계":""));}
-        else why="상황 불충족";
-      }else{take=false;why=(ck===1?"세팅 조건 제외":"상황 조건 제외");}
-      if(take)acc[kk]=(acc[kk]||0)+v;
-      rows.push({w:w,nm:e.name,src:e.src,ab:x.ab,tgt:x.tgt,v:v,mx:mv,
-                 cond:x.cond,ck:ck,on:take,why:why});
-    });
-  });
-  return {v:acc,m:mx,rows:rows};
-}
-function sgn(n){return(n>0?"+":"")+n;}
-function setDiff(){
-  var box=$("abDiff"),A=setSum("mine"),B=setSum("comp");
-  var ks=Object.keys(A.m).concat(Object.keys(B.m)).filter(function(v,i,z){return z.indexOf(v)===i;});
-  if(!ks.length){
-    box.innerHTML='<div class="abempty">위 표에서 항목을 고르거나, 능력치 표의 <b>내</b> \u00b7 <b>비교</b> 버튼을 눌러 보세요.</div>';
-    return;
-  }
-  ks.sort();
-  function cell(v,mv,cls){
-    var h='<td class="'+cls+'">'+sgn(v);
-    if(mv!==v)h+='<u>최대 '+sgn(mv)+'</u>';
-    return h+'</td>';
-  }
-  var h='<table><thead><tr><th>능력치</th><th>대상</th><th class="v">내 세팅</th><th class="v">비교 세팅</th><th class="v">차이</th></tr></thead><tbody>';
-  ks.forEach(function(k){
-    var p=k.split("\u0001"),av=A.v[k]||0,bv=B.v[k]||0,am=A.m[k]||0,bm=B.m[k]||0;
-    var d=bv-av,dm=bm-am;
-    h+='<tr><td>'+esc(p[0])+'</td><td style="color:var(--ink-3);font-size:12px">'+esc(p[1])+'</td>'+
-       cell(av,am,"v")+cell(bv,bm,"v")+
-       cell(d,dm,"d "+(d>0?"up":d<0?"dn":"eq"))+'</tr>';
-  });
-  box.innerHTML=h+'</tbody></table>';
-  brk(A.rows.concat(B.rows));
-}
-function brk(rows){
-  var w=$("brkWrap");
-  if(!rows.length){w.hidden=true;return;}
-  w.hidden=false;
-  var h='<thead><tr><th>세팅</th><th>항목</th><th>능력치</th><th class="n">수치</th><th>조건</th><th>상태</th></tr></thead><tbody>';
-  rows.forEach(function(r){
-    h+='<tr class="'+(r.on?"":"off")+'">'+
-       '<td class="w '+r.w+'">'+(r.w==="mine"?"내":"비교")+'</td>'+
-       '<td>'+esc(r.nm)+'</td><td>'+esc(r.ab)+(r.tgt!=="본인"?' <span style="color:var(--ink-3)">('+esc(r.tgt)+')</span>':'')+'</td>'+
-       '<td class="n">'+(r.on?sgn(r.v):"—")+(r.on&&r.v!==r.mx?' <span style="color:var(--ink-3);font-weight:400">/ 최대 '+sgn(r.mx)+'</span>':'')+'</td>'+
-       '<td>'+esc(r.cond||"—")+'</td><td class="st" style="color:'+(r.on?"var(--g-s)":"var(--ink-3)")+'">'+esc(r.why)+'</td></tr>';
-  });
-  $("brkTab").innerHTML=h+'</tbody>';
-}
+/* ================= 조건 =================
+   k: set=라인업 조건, sit=경기 상황, luck=지정 불가 / f: null=미입력, 0=불충족, n=단계(또는 배수) */
+function rng(k,a,b){return function(v){return v[k]==null?null:(+v[k]>=a&&+v[k]<=b?1:0);};}
+function eq(k,x){return function(v){return v[k]==null?null:(v[k]===x?1:0);};}
+function rol(re){return function(v){return v.role==null?null:(re.test(v.role)?1:0);};}
+function both(a,b){return function(v){var x=a(v),y=b(v);return x===0||y===0?0:(x==null||y==null?null:1);};}
+function runs(v){return v.base.split("").filter(function(c){return c==="1";}).length;}
+var C={
+ o1:{l:"1번 타순",k:"set",n:["order"],f:rng("order",1,1)},
+ o4:{l:"4번 타순",k:"set",n:["order"],f:rng("order",4,4)},
+ o12:{l:"1~2번 타자",k:"set",n:["order"],f:rng("order",1,2)},
+ o35:{l:"3~5번 타자",k:"set",n:["order"],f:rng("order",3,5)},
+ o69:{l:"6~9번 타자",k:"set",n:["order"],f:rng("order",6,9)},
+ o15:{l:"타격코치 범위 1~5번",k:"set",n:["order"],f:rng("order",1,5)},
+ c69:{l:"주&수코치 범위 6~9번",k:"set",n:["order"],f:rng("order",6,9)},
+ n15:{l:"국가대표 1~5번 타자",k:"set",n:["nat","order"],f:both(eq("nat","1"),rng("order",1,5))},
+ n59:{l:"국가대표 5~9번 타자",k:"set",n:["nat","order"],f:both(eq("nat","1"),rng("order",5,9))},
+ few:{l:"동일 팀 선수 7명 이하",k:"set",n:["few"],f:eq("few","1")},
+ have35:{l:"3~5번 타자 모두 보유",k:"set",n:["have35"],f:eq("have35","1")},
+ have13:{l:"1~3선발 모두 보유",k:"set",n:["have13"],f:eq("have13","1")},
+ sp:{l:"선발 등판",k:"set",n:["role"],f:rol(/^S/)},
+ csp:{l:"투수코치 범위 1~5선발",k:"set",n:["role"],f:rol(/^S/)},
+ crp:{l:"불펜코치 범위 중계·마무리",k:"set",n:["role"],f:rol(/^(R|CL)/)},
+ rp:{l:"중간계투 또는 마무리",k:"set",n:["role"],f:rol(/^(R|CL)/)},
+ s13:{l:"1~3선발",k:"set",n:["role"],f:rol(/^S[123]/)},
+ s12:{l:"1~2선발",k:"set",n:["role"],f:rol(/^S[12]/)},
+ s35:{l:"3~5선발",k:"set",n:["role"],f:rol(/^S[345]/)},
+ r12:{l:"1~2중계·마무리",k:"set",n:["role"],f:rol(/^(R[12]|CL)/)},
+ r35:{l:"3~5중계",k:"set",n:["role"],f:rol(/^R[345]/)},
+ nsp:{l:"국가대표 1~5선발",k:"set",n:["nat","role"],f:both(eq("nat","1"),rol(/^S/))},
+ nrp:{l:"국가대표 불펜",k:"set",n:["nat","role"],f:both(eq("nat","1"),rol(/^(R|CL)/))},
+ ment:{l:"멘토가 등록된 선수",k:"set",n:["ment"],f:eq("ment","1")},
+ sta15:{l:"체력 능력치 15당",k:"set",n:["sta"],mul:1,f:function(v){return v.sta?Math.floor(+v.sta/15):null;}},
+ run123:{l:"루상 주자 1/2/3명",k:"sit",n:["base"],st:["주자 1명","주자 2명","주자 3명"],f:runs},
+ risp:{l:"득점권(주자 2루 이상)",k:"sit",n:["base"],f:function(v){return v.base[1]==="1"||v.base[2]==="1"?1:0;}},
+ run0:{l:"주자 없음",k:"sit",n:["base"],f:function(v){return runs(v)?0:1;}},
+ run1:{l:"주자 1명 이상",k:"sit",n:["base"],f:function(v){return runs(v)?1:0;}},
+ out0:{l:"노아웃",k:"sit",n:["outs"],f:eq("outs","0")},
+ out2:{l:"2아웃",k:"sit",n:["outs"],f:eq("outs","2")},
+ out1:{l:"1아웃 이상",k:"sit",n:["outs"],f:rng("outs",1,2)},
+ hL:{l:"좌투수 상대",lp:"좌타자 상대",k:"sit",n:["hand"],f:eq("hand","L")},
+ hR:{l:"우투수 상대",lp:"우타자 상대",k:"sit",n:["hand"],f:eq("hand","R")},
+ gap2:{l:"2점 차 이하 승부",k:"sit",n:["score"],f:function(v){return +v.score[0]<=2?1:0;}},
+ gap3:{l:"3점 이내 승부",k:"sit",n:["score"],f:function(v){return +v.score[0]<=3?1:0;}},
+ inn8:{l:"8회부터",k:"sit",n:["inn"],f:rng("inn",8,9)},
+ inn9:{l:"9회 이후 동점 또는 리드",k:"sit",n:["inn","score"],f:function(v){return v.inn==="9"&&v.score[1]==="L"?1:0;}},
+ cond:{l:"컨디션 보통/최상",k:"sit",n:["cond"],st:["보통","최상"],f:function(v){return v.cond==null?null:+v.cond;}},
+ xbh:{l:"팀 장타 1/2/3개 이상",k:"sit",n:["xbh"],st:["1개","2개","3개+"],f:function(v){return v.xbh==null?null:+v.xbh;}},
+ hits:{l:"이 타자 안타 1/2/3개 이상",k:"sit",n:["hits"],st:["1개","2개","3개+"],f:function(v){return v.hits==null?null:+v.hits;}},
+ hit1:{l:"경기 중 안타 1개 이상",k:"sit",n:["hits"],f:rng("hits",1,3)},
+ hr:{l:"홈런 후",k:"sit",n:["hr"],f:eq("hr","1")},
+ sb:{l:"도루 성공 후",k:"sit",n:["sb"],f:eq("sb","1")},
+ pa4:{l:"네 번째 타석 전까지",k:"sit",n:["pa"],f:rng("pa",1,3)},
+ k:{l:"탈삼진 2~3/4~5/6개 이상",k:"sit",n:["k"],st:["2~3개","4~5개","6개+"],f:function(v){return v.k==null?null:+v.k;}},
+ ip246:{l:"2~3/4~5/6이닝 이상",k:"sit",n:["got"],st:["2~3이닝","4~5이닝","6이닝+"],f:function(v){
+   if(v.got==null)return null;var i=Math.floor(+v.got/3);return i>=6?3:i>=4?2:i>=2?1:0;}},
+ ip3:{l:"등판 후 3이닝 동안",k:"sit",n:["got"],f:rng("got",0,8)},
+ ip2:{l:"등판 두 번째 이닝부터",k:"sit",n:["got"],f:rng("got",3,99)},
+ first:{l:"이닝 첫 타자",k:"sit",n:["first"],f:eq("first","1")},
+ outs2:{l:"아웃카운트 2개마다",k:"sit",n:["got"],mul:13,f:function(v){return v.got==null?null:Math.floor(+v.got/2);}},
+ ent4:{l:"4회 이후 등판",k:"sit",n:["ent4"],f:eq("ent4","1")},
+ entI:{l:"등판한 이닝",k:"sit",n:["entI"],f:eq("entI","1")},
+ scored:{l:"첫 실점 이후",k:"sit",n:["sco"],f:eq("sco","1")},
+ clean:{l:"첫 실점 전까지",k:"sit",n:["sco"],f:eq("sco","0")},
+ own:{l:"루상 주자가 자책일 때",k:"sit",n:["own"],f:eq("own","1")},
+ reach:{l:"출루했던 타자 상대",k:"sit",n:["reach"],f:eq("reach","1")},
+ timing:{l:"타격 타이밍이 가장 좋을 때",k:"luck",n:[]},
+ strong:{l:"상대 종합 능력치가 더 높을 때",k:"luck",n:[]},
+ two:{l:"2스트라이크",k:"luck",n:[]},
+ put:{l:"결정구를 던질 때",k:"luck",n:[]}
+};
+function cl(id,sd){return sd==="p"&&C[id].lp||C[id].l;}
+function cls(ids,sd){return ids.map(function(i){return cl(i,sd);}).join(" + ");}
 
-document.addEventListener("click",function(ev){
-  var t=ev.target;if(!t||!t.dataset)return;
-  if(t.dataset.ab){S.abil=t.dataset.ab;$("abAbil").value=t.dataset.ab;
-    render();$("abList").scrollTop=0;return;}
-  if(t.dataset.add){addTo(t.dataset.add,+t.dataset.i);save();render();return;}
-  if(t.dataset.clr){
-    if(t.dataset.clr==="copy"){var m=SS("mine");SETS[GS.side].comp={};
-      KEYS.forEach(function(k){SETS[GS.side].comp[k]=m[k];});}
-    else SETS[GS.side][t.dataset.clr]={};
-    save();render();return;}
-});
-document.addEventListener("change",function(ev){
-  var t=ev.target;
-  if(!t||!t.dataset||!t.dataset.set)return;
-  SS(t.dataset.set)[t.dataset.k]=t.value===""?"":+t.value;
-  save();
-  if(GS.view==="list")render(); else {setDiff();grid();}
-});
+/* ================= 자료 =================
+   E: {id,sd,src,cls,name,eff:[{ab,tg,c,s,p}],raw,rawp,memo,scope} */
+var E=[],BY={};
+function add(e){E.push(e);BY[e.id]=e;return e;}
+function ef(ab,c,v,tg){return{ab:ab,tg:tg||"me",c:c||[],s:Array.isArray(v)?v:[v],p:null};}
+function rawOf(l){return l.map(function(x){return x.ab+" "+x.s.map(sgn).join("/");}).join(", ");}
+SK.forEach(function(r){add({id:r[0],sd:r[0][1],src:"선수 고유능력",name:r[1],cls:r[2],raw:r[4],rawp:r[5],memo:r[6],
+  eff:r[3].map(function(x){return{ab:x[0],tg:x[1],c:x[2],s:x[3],p:x[4]};})});});
+var AIM="상대 투수 투구 위치 예측",SPOT="제구 지점 좁힘";
+var MC={b:[["안타 증가",[["안타",32]]],["장타 증가",[["장타",33]]],["땅볼 감소",[["땅볼 억제",32]]],
+  ["볼넷 증가",[[AIM,9],["볼넷",10]]],["삼진 감소",[[AIM,9],["삼진 억제",12]]],["비거리 증가",[["타구의 위력",33]]],["홈런 증가",[["홈런",32]]]],
+ p:[["안타 감소",[["피안타 감소",32]]],["장타 감소",[["장타 억제",31]]],["땅볼 증가",[["땅볼",31]]],
+  ["볼넷 감소",[[SPOT,32]]],["삼진 증가",[["탈삼진",18]]],["비거리 감소",[["타구의 위력",-31]]],["홈런 감소",[["홈런 억제",32]]]]};
+var MCC=["risp","run0","run1","out0","out2","hL","hR"];
+["b","p"].forEach(function(sd){MCC.forEach(function(c){MC[sd].forEach(function(m,i){
+  var l=m[1].map(function(x){return ef(x[0],[c],x[1]);});
+  add({id:"m"+sd+"-"+c+"-"+(i+1),sd:sd,src:"마스터 코치",name:m[0],cc:c,eff:l,raw:cl(c,sd)+": "+rawOf(l),
+   scope:sd==="b"?"감독 1~9번 · 타격코치 1~5번 · 주&수코치 6~9번":"수석코치 전체 · 투수코치 1~5선발 · 불펜코치 중계·마무리"});
+});});});
+var T3={b:[["상위 타선","o12"],["중심 타선","o35"],["하위 타선","o69"],["외인구단","few"],["국가대표 상위 타선","n15"],["국가대표 하위 타선","n59"]],
+ p:[["원투 펀치","s12"],["5선발 체계","s35"],["철벽 계투","r12"],["뒷심 확보","r35"],["외인구단","few"],["국가대표 선발 투수","nsp"],["국가대표 불펜 투수","nrp"]]};
+var STAT={b:["정확","파워","선구","주력","수비"],p:["제구","구위","체력","직구","변화구"]};
+["b","p"].forEach(function(sd){T3[sd].forEach(function(t,ti){STAT[sd].forEach(function(a,ai){
+  add({id:"t"+sd+"-"+(ti+1)+"-"+(ai+1),sd:sd,src:"세 번째 고유능력",name:t[0]+" · "+a,grp:t[0],eff:[ef(a,[t[1]],6)],
+   raw:cl(t[1],sd)+": "+a+" +6"});
+});});});
+[["감독","b","모든 능력치","오버롤","p","모든 능력치","오버롤"],["수석코치","b","정확","정확","p","체력","체력"],
+ ["타격코치","b","파워","파워","b","선구","선구"],["주&수코치","b","주력","주력","b","수비","수비"],
+ ["투수코치","p","구위","구위","p","직구","직구"],["불펜코치","p","제구","제구","p","변화구","변화구"]].forEach(function(r,i){
+  [["연도",1],["팀",4]].forEach(function(k){[["일반",5],["마스터",6]].forEach(function(t){
+   add({id:"y"+(i+1)+(k[0]==="연도"?"y":"t")+t[1],sd:r[k[1]],src:"코치 연도·팀",name:r[0]+" · "+k[0]+" 효과",cls:t[0],
+    eff:[ef(r[k[1]+1],[],t[1])],raw:r[k[1]+1]+" +"+t[1],doc:1,
+    scope:"해당 "+k[0]+" 선수 중 "+r[k[1]+2]+"이(가) 상한 이하인 선수 (상한 수치는 코치 카드마다 다름)"});});});});
+/* 코어: 값은 해당 레벨의 효과(누적 아님). [Lv1..Lv8, Lv9=null, Lv10] */
+var LA=[1,2,3,4,5,6,9,12,null,20],LB=[1,2,4,5,6,7,10,12,null,20],LG=[1,2,4,5,6,7,10,12,null,21],
+    LP=[1,2,3,4,4,5,6,8,null,13],LW=[1,2,2,3,4,5,6,8,null,13],LH=[1,3,4,5,7,8,11,13,null,20];
+var neg=function(l){return l.map(function(v){return v==null?null:-v;});};
+var CO={b:[["안타 증가",[["안타",LA]]],["장타 증가",[["장타",LB]]],["땅볼 감소",[["땅볼 억제",LG]]],["볼넷 증가",[[AIM,LP],["볼넷",LW]]],
+  ["삼진 감소",[[AIM,LP],["삼진 억제",LW]]],["비거리 증가",[["타구의 위력",LB]]],["홈런 증가",[["홈런",LH]]]],
+ p:[["안타 감소",[["피안타 감소",LA]]],["장타 감소",[["장타 억제",LB]]],["땅볼 증가",[["땅볼",LG]]],["볼넷 감소",[[SPOT,LB]]],
+  ["삼진 증가",[["탈삼진",LB]]],["비거리 감소",[["타구의 위력",neg(LB)]]],["홈런 감소",[["홈런 억제",LH]]]]};
+["b","p"].forEach(function(sd){CO[sd].forEach(function(c,i){
+  add({id:"c"+sd+(i+1),sd:sd,src:"코어 특성",name:c[0],lv:c[1],eff:c[1].map(function(x){return ef(x[0],[],x[1][9]);}),
+   raw:"Lv.10: "+c[1].map(function(x){return x[0]+" "+sgn(x[1][9]);}).join(", ")});});});
+var RAR={n:["노멀",6],p:["플래티넘",8],l:["레전드",10]};
+[["b","정밀 승부",[["안타",16,14,13]]],["b","정면 승부",[["장타",15,12,9]]],
+ ["b","영점 야구",[[AIM,9,6,3],["볼넷",6,5,5],["삼진 억제",7,7,6]]],["b","땅볼 승부",[["땅볼 억제",15,13,12]]],
+ ["p","정밀 승부",[["피안타 감소",16,14,11]]],["p","정면 승부",[["장타 억제",15,12,8]]],
+ ["p","영점 야구",[["볼넷 억제",6,5,3],["탈삼진",8,6,5]]],["p","땅볼 승부",[["땅볼",15,12,9]]]].forEach(function(r,i){
+  var l=[];[[1,[],0],[2,["run1"],3],[3,["gap3"],6]].forEach(function(t){r[2].forEach(function(x){
+    var e=ef(x[0],t[1],x[t[0]]);e.need=t[2];l.push(e);});});
+  add({id:"s"+r[0]+(i%4+1),sd:r[0],src:"마스코트",name:r[1],eff:l,scope:"같은 팀 선수 (국가대표는 모든 팀 마스코트 적용)",
+   raw:["기본","3세트(주자 1명 이상)","6세트(3점 이내 승부)"].map(function(n,k){return n+" "+r[2].map(function(x){return x[0]+" +"+x[k+1];}).join(", ");}).join(" / ")});});
+var GEM=[["r","빨간색"],["b","파란색"],["o","주황색"],["g","초록색"],["w","흰색"]];
+GEM.forEach(function(g,i){["b","p"].forEach(function(sd){add({id:"g"+sd+g[0],sd:sd,src:"코어 보석 세트",name:g[1]+" 3개 세트",
+  eff:[ef(STAT[sd][i],[],3)],raw:"같은 색 코어 3개 장착: "+STAT[sd][i]+" +3"});});});
+var MT={b:["안타",[1,2,4,7,10,14],[6,12,18,24,30,36]],p:["피안타 감소",[1,2,4,6,8,11],[5,11,16,22,27,32]]},MG=["E","D","C","B","A","S"];
+["b","p"].forEach(function(sd){MG.forEach(function(g,i){var m=MT[sd];add({id:"n"+sd+g,sd:sd,src:"멘토 세트덱",name:"멘토 세트덱 "+g,cls:g,need:m[1][i],
+  eff:[ef(m[0],["ment"],m[2][i])],raw:"멘토 등록 "+SIDE[sd]+" "+m[1][i]+"명 이상: "+m[0]+" +"+m[2][i],memo:"등급별 효과는 누적되지 않습니다"});});});
+[["압도","주자 없음","상대 야수 반응 시작 시간 50% 증가"],["작전 야구","주자 1루 이상","번트·도루 성공 확률 11% 증가"],
+ ["영웅 스윙","주자 2루 이상","타자 비거리 10% 증가"],["팀 배팅","만루","땅볼 확률 10% 감소, 비거리 10% 증가"],
+ ["안방 마님","주자 1루 이상","폭투 확률 11% 감소, 도루 저지 확률 11% 증가"],["철벽 수비","주자 2루 이상","야수 수비 이동 속도 10% 증가"],
+ ["빅 픽처","만루","상대 타자 비거리 10% 감소"]].forEach(function(r,i){add({id:"z"+(i+1),sd:"",src:"경기 상황 시너지",name:r[0],eff:[],
+  raw:r[2],scope:r[1]+" · Lv.10",memo:"%는 능력 수치와 단위가 달라 합산하지 않습니다"});});
+[["구단덱 강화","모든 능력치 +1","해당 구단 세트덱 착용"],["연도덱 강화","모든 능력치 +1","해당 연도 세트덱 착용"],
+ ["구단덱 보강","세트덱 필요 선수 수 -1","구단 세트덱"],["듀얼 연도덱 보강","적용 중인 연도 세트덱 효과 유지","해당 팀·연도 선수 11명 이하"],
+ ["듀얼 연도덱 강화","코치 효과 적용","보강 적용 + 전체 슬롯 활성화"]].forEach(function(r,i){add({id:"d"+(i+1),sd:"",src:"세트덱",name:r[0],
+  eff:i<2?[ef("모든 능력치",[],1)]:[],raw:r[1],scope:r[2]});});
+var SRC=[];E.forEach(function(e){if(SRC.indexOf(e.src)<0)SRC.push(e.src);});
 
-(function(){
-  var c={};ENT.forEach(function(e){c[e.src]=(c[e.src]||0)+1;});
-  $("abStat").innerHTML=SRC.map(function(s){
-    return '<div class="cutbox"><span>'+esc(s)+'</span><b>'+c[s]+'</b></div>';}).join("");
+/* 능력치 묶음 · 순서 · 줄임말 */
+var GRP=[["안타",["안타","피안타 감소"]],["장타",["장타","장타 억제"]],["홈런",["홈런","홈런 억제"]],["땅볼",["땅볼","땅볼 억제"]],
+ ["볼넷·제구",["볼넷","볼넷 억제",SPOT]],["삼진",["삼진 억제","탈삼진"]],["타구·주루",["타구의 위력","라인드라이브성 타구 생산","범타 생성","도루 성공"]],
+ ["예측·타이밍",[AIM,"상대 투수 실투 유도","타격 타이밍 한 단계 향상","타격 타이밍 한 단계 저하"]],
+ ["투구 움직임",["포심 착시효과","포심 외 구종 움직임","결정구 발동"]],["타자 능력치",STAT.b],["투수 능력치",STAT.p.concat(["체력 소모 감소%"])],
+ ["전체",["모든 능력치","체력 제외 능력치"]]];
+var ORD=["모든 능력치","체력 제외 능력치"];GRP.forEach(function(g){g[1].forEach(function(a){if(ORD.indexOf(a)<0)ORD.push(a);});});
+var ABBR={"모든 능력치":"전체 능력치","체력 제외 능력치":"체력 외 전체","라인드라이브성 타구 생산":"라인드라이브","상대 투수 투구 위치 예측":"투구위치 예측",
+ "상대 투수 실투 유도":"실투 유도","타격 타이밍 한 단계 향상":"타이밍 ↑","타격 타이밍 한 단계 저하":"상대 타이밍 ↓","포심 외 구종 움직임":"변화구 움직임",
+ "포심 착시효과":"포심 착시","체력 소모 감소%":"체력소모 ↓%","결정구 발동":"결정구","제구 지점 좁힘":"제구 지점"};
+
+/* ================= 상태 · 저장 ================= */
+var KEY="cpy-set-v5",OLD="cpy-abil-v4";
+var SLOTS=["p1","p2","p3","c1m","c1t","c2m","c2t","c3m","c3t","c4m","c4t","ms","co1","co2","co3","mt"];
+var COACH={b:[["감독",null],["수석코치",null,1],["타격코치","o15"],["주&수코치","c69"]],
+           p:[["감독",null,1],["수석코치",null],["투수코치","csp"],["불펜코치","crp"]]};
+function blankIn(){var r={};INKEYS.forEach(function(k){r[k]=IN[k].d||null;});return r;}
+function blank(){return{mine:{},comp:{},in:blankIn()};}
+var ST={v:5,side:"b",mode:"setup",wild:false,b:blank(),p:blank(),note:[]};
+var UI={view:"grid",src:"선수 고유능력",cls:"",cell:"both",open:false,onlyDiff:true,onlyChg:false,f:{sd:"",ab:"",q:"",src:"",cond:true}};
+var saveOK=true,ver=0,undo=null;
+function save(){ver++;try{localStorage.setItem(KEY,JSON.stringify(ST));saveOK=localStorage.getItem(KEY)!=null;}catch(e){saveOK=false;}
+  $("kSaved").textContent=saveOK?"이 브라우저에 저장됨":"저장되지 않음 — 창을 닫으면 사라집니다";$("kSaved").className=saveOK?"":"bad";}
+function clone(o){return JSON.parse(JSON.stringify(o));}
+function cur(w){return ST[ST.side][w];}
+
+/* v8~v13 저장값 이관: 번호 → 고정 ID. v12에서 코어가 늘며 번호가 밀려 두 가지 번호 체계가 섞여 있다. */
+function oldId(k,i){
+  var sd2=["b","p"],n;
+  if(i<48){n=i<24?i+1:i-23;return"p"+(i<24?"b":"p")+(n<10?"0":"")+n;}
+  if(i<146){n=i-48;var s=n<49?"b":"p";n%=49;return"m"+s+"-"+MCC[Math.floor(n/7)]+"-"+(n%7+1);}
+  if(i<211){n=i-146;s=n<30?"b":"p";if(s==="p")n-=30;return"t"+s+"-"+(Math.floor(n/5)+1)+"-"+(n%5+1);}
+  if(k==="ms"){n=i>=361&&i<369?i-361:i>=249&&i<257?i-249:-1;return n<0?null:"s"+(n<4?"b":"p")+(n%4+1);}
+  if(k==="gm"){n=i>=369&&i<379?i-369:i>=257&&i<267?i-257:-1;return n<0?null:"g"+sd2[n%2]+GEM[Math.floor(n/2)][0];}
+  if(k==="mt"){if(i>=379&&i<391){n=i-379;return"n"+(n<6?"b":"p")+MG[n%6];}
+    if(i>=267&&i<271)return["nbE","nbS","npE","npS"][i-267];return null;}
+  return null;
+}
+function oldCore(i,sd){
+  if(i<235||i>=361)return null;
+  if(sd==="p"&&i<249)return i>=242?{r:"l",t:"cp"+(i-241),lv:10}:null;
+  if(sd==="b"&&i<242)return null;                       /* 두 체계 모두 가능 → 추측하지 않음 */
+  var n=i-235,s=n<63?"b":"p";if(s!==sd)return null;n%=63;var lv=n%9+1;if(lv===9)lv=10;
+  return{r:lv<=6?"n":lv<=8?"p":"l",t:"c"+s+(Math.floor(n/9)+1),lv:lv};
+}
+function migrate(o){
+  var lost=[];
+  [["타자","b"],["투수","p"]].forEach(function(q){["mine","comp"].forEach(function(w){
+    var a=o.sets&&o.sets[q[0]]&&o.sets[q[0]][w];if(!a)return;var t=ST[q[1]][w];
+    Object.keys(a).forEach(function(k){var i=a[k];if(typeof i!=="number")return;
+      var where=q[0]+" "+(w==="mine"?"내 세팅":"비교 세팅");
+      if(/^co/.test(k)){var c=oldCore(i,q[1]);if(c)t[k]=Object.assign(t[k]||{},c);else lost.push(where+" 코어 "+NUMS[k[2]-1]);return;}
+      var id=oldId(k,i),e=id&&BY[id];
+      if(!e||e.sd!==q[1]){lost.push(where+" "+({ms:"마스코트",gm:"보석 세트",mt:"멘토"}[k]||"항목"));return;}
+      if(/^p/.test(k)&&e.src==="선수 고유능력")t[k]={id:id,g:o.grade==="SP"?"SP":"S"};
+      else if(/^p/.test(k))t[k]={id:id};
+      else if(k==="ms")t.ms={id:id,n:null};
+      else if(k==="gm")["co1","co2","co3"].forEach(function(z){t[z]=Object.assign(t[z]||{},{c:id[2]});});
+      else t[k]={id:id};
+    });});});
+  ST.side=o.side==="투수"?"p":"b";if(/^(base|setup|sit|max)$/.test(o.basis))ST.mode=o.basis;
+  if(o.sit){ST.wild=!!o.sit.wild;["b","p"].forEach(function(s){var n=ST[s].in;n.outs=String(o.sit.out||0);n.inn=String(o.sit.inn||1);
+    if(+o.sit.run===3)n.base="111";});
+    if(o.basis==="sit"&&(+o.sit.run===1||+o.sit.run===2))lost.push("주자 위치(1·2·3루 중 어디인지)");}
+  ST.note=lost;
+}
+(function load(){
+  var n=null,o=null;
+  try{n=JSON.parse(localStorage.getItem(KEY)||"null");}catch(e){}
+  if(n&&n.v===5){
+    ["side","mode","wild","note"].forEach(function(k){if(n[k]!==undefined)ST[k]=n[k];});
+    ["b","p"].forEach(function(s){if(!n[s])return;ST[s].mine=n[s].mine||{};ST[s].comp=n[s].comp||{};
+      INKEYS.forEach(function(k){if(n[s].in&&n[s].in[k]!=null)ST[s].in[k]=n[s].in[k];});});return;}
+  try{o=JSON.parse(localStorage.getItem(OLD)||"null");}catch(e){}
+  if(o)migrate(o);
 })();
+try{UI.view=localStorage.getItem("cpy-abview")==="list"?"list":"grid";}catch(e){}
 
-/* ---- 표형(매트릭스) ---- */
-var GORD={"타자":["모든 능력치","안타","장타","홈런","땅볼 억제","볼넷","삼진 억제","타구의 위력",
- "라인드라이브성 타구 생산","상대 투수 투구 위치 예측","상대 투수 실투 유도","타격 타이밍 한 단계 향상",
- "도루 성공","정확","파워","선구","주력","수비"],
- "투수":["모든 능력치","체력 제외 능력치","피안타 감소","장타 억제","홈런 억제","땅볼","볼넷 억제","탈삼진",
- "범타 생성","타구의 위력","포심 착시효과","포심 외 구종 움직임","결정구 발동",
- "타격 타이밍 한 단계 저하","제구","구위","체력","체력 소모 감소%","직구","변화구"]};
-var GS={view:"grid",side:"타자",src:"선수 고유능력",cls:"",cell:"both",cond:"",showCond:false,basis:"setup",grade:"S",
-  sit:{run:0,out:0,inn:1,hand:"R",score:"동점",gap:0,lead:true,cond:"최상",prog:0,scored:false,wild:false}};
-var ABBR={"모든 능력치":"전체 능력치","체력 제외 능력치":"체력 외 전체",
- "라인드라이브성 타구 생산":"라인드라이브","상대 투수 투구 위치 예측":"투구위치 예측",
- "상대 투수 실투 유도":"실투 유도","타격 타이밍 한 단계 향상":"타이밍 \u2191",
- "타격 타이밍 한 단계 저하":"타이밍 \u2193","포심 외 구종 움직임":"변화구 움직임",
- "포심 착시효과":"포심 착시","체력 소모 감소%":"체력소모 \u2193","결정구 발동":"결정구",
- "라인드라이브성 타구 생산":"라인드라이브"};
-
-function gMcConds(){
-  var seen=[];
-  ENT.forEach(function(e){
-    if(e.src==="마스터 코치"&&e.side===GS.side&&e.eff.length){
-      var c=e.eff[0].cond;if(seen.indexOf(c)<0)seen.push(c);}});
-  return seen;
+/* ================= 계산 ================= */
+function coreOk(c){return c&&c.r&&c.t&&BY[c.t]&&c.lv&&c.lv<=RAR[c.r][1]&&BY[c.t].lv[0][1][c.lv-1]!=null;}
+function slotLab(k){
+  if(k[0]==="p")return"고유능력 "+NUMS[k[1]-1];
+  if(/^c\d/.test(k))return COACH[ST.side][k[1]-1][0]+(k[2]==="m"?" 마스터":" 세 번째");
+  if(/^co/.test(k))return"코어 "+NUMS[k[2]-1];
+  return k==="ms"?"마스코트":k==="gm"?"보석 세트":"멘토";
 }
+function gemOf(set){var c=["co1","co2","co3"].map(function(k){return set[k]&&set[k].c;});return c[0]&&c[0]===c[1]&&c[1]===c[2]?c[0]:null;}
+function effects(w){
+  var set=cur(w),sd=ST.side,out=[];
+  function push(k,nm,x,v,cs,unk){out.push({k:k,nm:nm,ab:x.ab,tg:x.tg,v:v,c:cs,unk:unk});}
+  SLOTS.forEach(function(k){
+    var s=set[k];if(!s)return;
+    if(/^co/.test(k)){
+      if(!s.t)return;var ce=BY[s.t];
+      if(coreOk(s))ce.lv.forEach(function(x){push(k,ce.name+" "+RAR[s.r][0]+" Lv."+s.lv,{ab:x[0],tg:"me"},[x[1][s.lv-1]],[]);});
+      else push(k,ce.name,{ab:ce.lv[0][0],tg:"me"},[0],[],"등급·레벨을 골라 주세요");
+      return;}
+    var e=BY[s.id];if(!e)return;
+    e.eff.forEach(function(x){
+      var sp=s.g==="SP"&&x.p,cs=x.c.slice(),unk=null;
+      if(/^c\dm/.test(k)&&COACH[sd][k[1]-1][1])cs.unshift(COACH[sd][k[1]-1][1]);
+      if(x.need){if(s.n==null)unk="마스코트 세트 수를 골라 주세요";else if(s.n<x.need)return;}
+      push(k,e.name+(e.src==="선수 고유능력"?(s.g==="SP"?" S+":" S"):""),x,sp?x.p:x.s,cs,unk);});
+  });
+  var g=gemOf(set);if(g){var ge=BY["g"+sd+g];push("gm",ge.name,ge.eff[0],ge.eff[0].s,[]);}
+  return out;
+}
+/* 상태: on 적용 / off 미적용 / ex 기준에서 제외 / unk 확인 필요 / asm 가정 */
+function judge(x,mode){
+  var v=ST[ST.side].in,mx=last(x.v),r,mult=1,tier=0,need=[],kinds={},bad=null,unk=[];
+  x.c.forEach(function(id){var c=C[id];kinds[c.k]=1;
+    if(c.k==="luck")return;r=c.f(v);
+    if(c.mul){if(id==="sta15"&&r==null){unk.push(id);mult=0;}else if(id==="sta15"){mult=r;mx*=r;}else{mx*=c.mul;if(r==null)unk.push(id);else{mult=r;if(!r)bad=bad||id;}}return;}
+    if(r==null)unk.push(id);else if(r===0)bad=bad||id;else if(x.v.length>1)tier=r;});
+  function res(s,val,why){return{s:s,v:val,why:why,mx:mxOK?mx:0,unk:unk};}
+  var setBad=x.c.some(function(id){return C[id].k==="set"&&!C[id].mul&&C[id].f(v)===0;}),mxOK=!setBad&&!x.unk&&!(x.c.indexOf("sta15")>=0&&v.sta==null);
+  if(x.unk)return res("unk",0,x.unk);
+  if(!x.c.length)return res("on",x.v[0],"상시");
+  if(setBad)return res("off",0,cl(bad&&C[bad].k==="set"?bad:x.c.filter(function(i){return C[i].k==="set"&&C[i].f(v)===0;})[0],ST.side)+" 아님");
+  if(mode==="max")return mxOK?res("asm",mx,"최대로 가정"):res("unk",0,"체력 능력치 입력 필요");
+  if(mode==="base")return res("ex",0,"조건부라 제외");
+  if(mode==="setup"&&(kinds.sit||kinds.luck))return res("ex",0,"경기 상황 조건이라 제외");
+  if(bad)return res("off",0,"상황 불충족: "+cl(bad,ST.side));
+  if(unk.length)return res("unk",0,"입력 필요: "+cls(unk,ST.side));
+  if(kinds.luck&&!ST.wild)return res("ex",0,"지정할 수 없는 조건");
+  var val=(tier?x.v[Math.min(tier,x.v.length)-1]:x.v[0])*mult;
+  if(kinds.luck)return res("asm",val,"발동한다고 가정");
+  return res("on",val,kinds.sit?"상황 충족"+(x.v.length>1?" ("+tier+"단계)":""):"라인업 조건 충족");
+}
+function calc(w){
+  var a={},m={},rows=effects(w).map(function(x){var j=judge(x,ST.mode),k=x.ab+"|"+x.tg;
+    a[k]=(a[k]||0)+j.v;m[k]=(m[k]||0)+j.mx;return{w:w,x:x,j:j};});
+  return{a:a,m:m,rows:rows};
+}
+/* 숫자가 작을수록 유리한 효과 */
+function lower(k){var p=k.split("|");return p[1]==="op"||(p[0]==="타구의 위력"&&ST.side==="p");}
+function same(a,b){return JSON.stringify(norm(a))===JSON.stringify(norm(b));}
+function norm(s){if(!s)return null;var r=[s.id||"",s.g||(s.id&&s.id[0]==="p"?"S":""),s.n==null?"":s.n,s.r||"",s.t||"",s.lv||"",s.c||""];return r.join("")?r:null;}
+function changed(){return SLOTS.filter(function(k){return!same(cur("mine")[k],cur("comp")[k]);});}
+
+/* ================= 세팅 입력 ================= */
+function bySrc(src,sd){return E.filter(function(e){return e.src===src&&e.sd===sd;});}
+function opt(v,l,on,dis){return'<option value="'+v+'"'+(on?" selected":"")+(dis?" disabled":"")+'>'+esc(l)+'</option>';}
+function grpOpts(list,key,sel){var o=[],m={};list.forEach(function(e){var g=key(e);if(!m[g]){m[g]=[];o.push(g);}m[g].push(e);});
+  return o.map(function(g){return'<optgroup label="'+esc(g)+'">'+m[g].map(function(e){return opt(e.id,e.name,e.id===sel);}).join("")+'</optgroup>';}).join("");}
+function sel(w,k,f,html,lab){return'<select data-w="'+w+'" data-k="'+k+'" data-f="'+f+'" aria-label="'+esc((w==="mine"?"내 세팅 ":"비교 세팅 ")+lab)+'">'+html+'</select>';}
+function slotHTML(w,k){
+  var s=cur(w)[k]||{},sd=ST.side,none=opt("","— 없음 —",!s.id);
+  if(k[0]==="p")return'<div class="k-row">'+sel(w,k,"id",none+
+      grpOpts(bySrc("선수 고유능력",sd),function(e){return e.cls;},s.id)+grpOpts(bySrc("세 번째 고유능력",sd),function(e){return"세 번째 · "+e.grp;},s.id),slotLab(k))+
+    (BY[s.id]&&BY[s.id].src==="선수 고유능력"?'<div class="k-sg" role="group" aria-label="강화등급">'+["S","SP"].map(function(g){
+      return'<button type="button" data-gw="'+w+'" data-gk="'+k+'" data-gv="'+g+'" aria-pressed="'+((s.g||"S")===g)+'">'+(g==="S"?"S":"S+")+'</button>';}).join("")+'</div>':"")+'</div>';
+  if(/^c\dm/.test(k))return sel(w,k,"id",none+grpOpts(bySrc("마스터 코치",sd),function(e){return cl(e.cc,sd);},s.id),slotLab(k));
+  if(/^c\dt/.test(k))return sel(w,k,"id",none+grpOpts(bySrc("세 번째 고유능력",sd),function(e){return e.grp+" ("+cl(e.eff[0].c[0],sd)+")";},s.id),slotLab(k));
+  if(k==="ms")return'<div class="k-row">'+sel(w,k,"id",none+bySrc("마스코트",sd).map(function(e){return opt(e.id,e.name,e.id===s.id);}).join(""),"마스코트")+
+    (s.id?sel(w,k,"n",opt("","세트 수?",s.n==null)+opt("0","기본만",s.n===0)+opt("3","3세트",s.n===3)+opt("6","6세트",s.n===6),"마스코트 세트 수"):"")+'</div>';
+  if(k==="mt")return sel(w,k,"id",none+bySrc("멘토 세트덱",sd).map(function(e){return opt(e.id,e.cls+" · "+e.need+"명 이상 · "+e.eff[0].ab+" +"+e.eff[0].s[0],e.id===s.id);}).join(""),"멘토 세트덱");
+  var lv="",cap=s.r?RAR[s.r][1]:0;
+  if(s.r){lv=opt("","레벨?",!s.lv);for(var i=cap;i>=1;i--)lv+=opt(i,"Lv."+i+(i===9?" 미확인":i===cap?" 최대":""),+s.lv===i,i===9);}
+  return'<div class="k-core">'+sel(w,k,"r",opt("","등급",!s.r)+Object.keys(RAR).map(function(r){return opt(r,RAR[r][0],s.r===r);}).join(""),slotLab(k)+" 등급")+
+    sel(w,k,"t",opt("","특성",!s.t)+bySrc("코어 특성",sd).map(function(e){return opt(e.id,e.name,e.id===s.t);}).join(""),slotLab(k)+" 특성")+
+    sel(w,k,"lv",lv||opt("","레벨",1),slotLab(k)+" 레벨")+
+    sel(w,k,"c",opt("","색상",!s.c)+GEM.map(function(g){return opt(g[0],g[1],s.c===g[0]);}).join(""),slotLab(k)+" 색상")+'</div>';
+}
+function rowHTML(k,lab,sub){
+  var ch=!same(cur("mine")[k],cur("comp")[k]);
+  return'<div class="k-slot'+(ch?" chg":"")+'" data-slot="'+k+'"><div class="k-lab"><b>'+esc(lab)+'</b>'+(sub?'<small>'+esc(sub)+'</small>':"")+(ch?'<em>변경</em>':"")+'</div>'+
+    '<div class="k-c mine"><span>내</span>'+slotHTML("mine",k)+'</div><div class="k-c comp"><span>비교</span>'+slotHTML("comp",k)+'</div></div>';
+}
+function form(){
+  var sd=ST.side,h='<div class="k-head"><span></span><b class="mine">내 세팅</b><b class="comp">비교 세팅</b></div>',ks,ch=changed();
+  function sec(t,l){l=l.filter(function(x){return!UI.onlyChg||ch.indexOf(x[0])>=0;});if(l.length)h+='<h3>'+t+'</h3>'+l.map(function(x){return rowHTML(x[0],x[1],x[2]);}).join("");}
+  sec("선수 고유능력",["p1","p2","p3"].map(function(k){return[k,slotLab(k)];}));
+  ks=[];COACH[sd].forEach(function(c,i){var sc=c[1]?cl(c[1],sd).replace(/^.*범위 /,""):c[2]?"적용 범위 미확인":sd==="b"?"1~9번":"전체 투수";
+    ks.push(["c"+(i+1)+"m",c[0]+" · 마스터",sc]);ks.push(["c"+(i+1)+"t",c[0]+" · 세 번째"]);});
+  sec("코치",ks);
+  sec("코어 <small>같은 색 3개면 보석 세트 +3이 자동 계산됩니다</small>",["co1","co2","co3"].map(function(k){return[k,slotLab(k)];}));
+  sec("마스코트 · 멘토",[["ms","마스코트"],["mt","멘토 세트덱"]]);
+  if(UI.onlyChg&&!ch.length)h+='<p class="k-empty">바뀐 항목이 없습니다.</p>';
+  var a=document.activeElement,fid=a&&a.dataset&&a.dataset.k?[a.dataset.w,a.dataset.k,a.dataset.f]:null;
+  $("kForm").innerHTML=h;
+  if(fid){var el=$("kForm").querySelector('select[data-w="'+fid[0]+'"][data-k="'+fid[1]+'"][data-f="'+fid[2]+'"]');if(el)el.focus({preventScroll:true});}
+}
+
+/* ================= 자리 · 상황 입력 ================= */
+function needs(){var n={};["mine","comp"].forEach(function(w){effects(w).forEach(function(x){x.c.forEach(function(c){C[c].n.forEach(function(i){n[i]=1;});if(C[c].k==="luck")n.luck=1;});});});return n;}
+function inHTML(k){
+  var d=IN[k],v=ST[ST.side].in[k],l=ST.side==="p"&&d.lp||d.l;
+  if(d.base)return'<div class="k-in base" id="kin-base" tabindex="-1"><span>'+l+'</span><div role="group" aria-label="주자 위치">'+["1루","2루","3루"].map(function(b,i){
+    return'<button type="button" data-base="'+i+'" aria-pressed="'+(v[i]==="1")+'">'+b+'</button>';}).join("")+'</div></div>';
+  if(d.num)return'<label class="k-in'+(v==null?" ask":"")+'"><span>'+l+'</span><input id="kin-'+k+'" data-in="'+k+'" type="number" inputmode="numeric" min="0" max="400" value="'+(v||"")+'" placeholder="미입력"></label>';
+  return'<label class="k-in'+(v==null?" ask":"")+'"><span>'+l+'</span><select id="kin-'+k+'" data-in="'+k+'">'+(d.d?"":opt("","미입력",v==null))+
+    d.o.map(function(o){return opt(o[0],o[1],v===o[0]);}).join("")+'</select></label>';
+}
+function inputs(){
+  var n=needs(),who=INKEYS.filter(function(k){return IN[k].g==="who"&&(n[k]||k===(ST.side==="b"?"order":"role"));}),
+      sc=INKEYS.filter(function(k){return IN[k].g!=="who"&&n[k];}),a=document.activeElement&&document.activeElement.id;
+  $("kWho").innerHTML=who.map(inHTML).join("");
+  $("kSit").hidden=ST.mode!=="sit";
+  $("kSitIn").innerHTML=sc.length?sc.map(inHTML).join(""):'<p class="k-empty">고른 항목 중 경기 상황에 따라 달라지는 것이 없습니다.</p>';
+  $("kWildWrap").hidden=!n.luck;$("kWild").checked=ST.wild;
+  each($("kMode").children,function(b){b.setAttribute("aria-pressed",b.dataset.v===ST.mode);});
+  $("kModeTx").textContent={base:"조건 없이 늘 붙는 수치만 더합니다.",setup:"상시 효과에 타순·보직처럼 라인업으로 정해지는 조건까지 더합니다.",
+    sit:"아래에서 정한 장면에서 실제로 발동하는 효과만 더합니다.",max:"모든 조건을 최대로 가정한 참고값입니다. 한 장면에서 동시에 성립하지 않을 수 있습니다."}[ST.mode];
+  if(a&&/^kin-/.test(a)&&$(a))$(a).focus({preventScroll:true});
+}
+
+/* ================= 결과 ================= */
+function result(){
+  var A=calc("mine"),B=calc("comp"),ch=changed(),rows=A.rows.concat(B.rows),ks=[];
+  [A.m,B.m,A.a,B.a].forEach(function(o){Object.keys(o).forEach(function(k){if(ks.indexOf(k)<0)ks.push(k);});});
+  ks.sort(function(a,b){return ORD.indexOf(a.split("|")[0])-ORD.indexOf(b.split("|")[0]);});
+  var unk=rows.filter(function(r){return r.j.s==="unk";}),asm=rows.filter(function(r){return r.j.s==="asm";}),hid=0,up=0,dn=0,h="";
+  ks.forEach(function(k){var p=k.split("|"),a=A.a[k]||0,b=B.a[k]||0,am=A.m[k]||0,bm=B.m[k]||0,d=b-a,dm=bm-am,g=d*(lower(k)?-1:1);
+    if(g>0)up++;if(g<0)dn++;
+    if(UI.onlyDiff&&!d&&(ST.mode==="max"||!dm)&&ch.length){hid++;return;}
+    function c(v,m,l){return'<td data-l="'+l+'"><b>'+(v?sgn(v):"0")+'</b>'+(m!==v?'<small>최대 '+sgn(m)+'</small>':"")+'</td>';}
+    h+='<tr><th scope="row">'+esc(p[0])+(p[1]!=="me"?'<small>'+TG[p[1]]+'</small>':"")+'</th>'+c(a,am,"내")+c(b,bm,"비교")+
+      '<td class="k-d '+(g>0?"up":g<0?"dn":"")+'" data-l="차이"><b>'+(d?sgn(d):"0")+'</b>'+(g?'<i>'+(g>0?"유리":"불리")+'</i>':"")+
+      (dm!==d?'<small>최대 '+sgn(dm)+'</small>':"")+'</td></tr>';});
+  var any=rows.length>0;
+  $("kSum").innerHTML=!any?"아직 고른 항목이 없습니다.":!ch.length?"두 세팅이 같습니다.":
+    "바뀐 항목 <b>"+ch.length+"개</b> · 유리 <b>"+up+"</b> · 불리 <b>"+dn+"</b>";
+  $("kRes").innerHTML=h?'<table><thead><tr><th scope="col">효과</th><th scope="col">내 세팅</th><th scope="col">비교 세팅</th><th scope="col">차이</th></tr></thead><tbody>'+h+'</tbody></table>':
+    '<p class="k-empty">'+(any?(ch.length?"이 기준에서는 차이가 나는 효과가 없습니다.":"비교 세팅에서 한 가지를 바꿔 보세요."):"아래 표나 입력칸에서 능력을 골라 보세요.")+'</p>';
+  $("kHid").hidden=!ch.length;$("kDiffOnly").checked=UI.onlyDiff;$("kHidTx").textContent="차이 나는 효과만 보기"+(hid?" ("+hid+"개 숨김)":"");
+  var seen={},ask=unk.filter(function(r){var t=r.w+r.x.k+r.j.why;if(seen[t])return false;seen[t]=1;return true;});
+  $("kUnk").hidden=!ask.length;
+  $("kUnk").innerHTML='<b>확인 필요 '+ask.length+'개</b> — 입력하기 전에는 합계에 넣지 않습니다.<ul>'+ask.map(function(r){
+    var i=r.j.unk[0],t=i&&C[i].n.filter(function(q){return ST[ST.side].in[q]==null;})[0];
+    return'<li>'+(r.w==="mine"?"내":"비교")+' · '+esc(slotLab(r.x.k))+' '+esc(r.x.nm)+' <button type="button" data-go="'+(t?"in:"+t:"slot:"+r.w+":"+r.x.k)+'">'+
+      esc(t?(ST.side==="p"&&IN[t].lp||IN[t].l).replace(/\?$/,"")+" 입력":r.x.unk||"확인")+'</button></li>';}).join("")+'</ul>';
+  /* S+ 잠금 해제 코어 안내 */
+  var tip=[];["mine","comp"].forEach(function(w){var s=cur(w),n=["p1","p2","p3"].filter(function(k){return s[k]&&s[k].g==="SP";}).length,
+    u=["co1","co2","co3"].filter(function(k){var c=s[k];return c&&((c.r==="p"&&+c.lv===8)||(c.r==="l"&&+c.lv===10));}).length;
+    if(n>u)tip.push((w==="mine"?"내 세팅":"비교 세팅")+"의 S+ "+n+"개 중 "+(n-u)+"개는 잠금을 풀 코어(플래티넘 Lv.8 또는 레전드 Lv.10)가 입력되지 않았습니다.");});
+  $("kTip").hidden=!tip.length;$("kTip").textContent=tip.join(" ");
+  var ST_L={on:"적용",off:"미적용",ex:"제외",unk:"확인 필요",asm:"가정"};
+  $("kBrk").innerHTML=rows.length?'<table><thead><tr><th>세팅</th><th>항목</th><th>효과</th><th>수치</th><th>조건</th><th>상태</th></tr></thead><tbody>'+rows.map(function(r){
+    var on=r.j.s==="on"||r.j.s==="asm";
+    return'<tr class="'+r.j.s+'"><td class="'+r.w+'">'+(r.w==="mine"?"내":"비교")+'</td><td>'+esc(slotLab(r.x.k))+'<small>'+esc(r.x.nm)+'</small></td><td>'+esc(r.x.ab)+
+      (r.x.tg!=="me"?'<small>'+TG[r.x.tg]+'</small>':"")+'</td><td class="n">'+(on?sgn(r.j.v):"—")+(r.j.mx&&r.j.mx!==r.j.v?'<small>최대 '+sgn(r.j.mx)+'</small>':"")+
+      '</td><td>'+esc(r.x.c.length?cls(r.x.c,ST.side):"상시")+'</td><td><b>'+ST_L[r.j.s]+'</b><small>'+esc(r.j.why)+'</small></td></tr>';}).join("")+'</tbody></table>':"";
+  $("kBrkW").hidden=!rows.length;
+  $("kBarTx").innerHTML=any?"변경 <b>"+ch.length+"</b> · 유리 <b>"+up+"</b> · 불리 <b>"+dn+"</b>"+(ask.length?" · 확인 필요 <b>"+ask.length+"</b>":""):"고른 항목 없음";
+  $("kLive").textContent=$("kBarTx").textContent;
+  var nt=ST.note||[];$("kNote").hidden=!nt.length;
+  if(nt.length)$("kNote").innerHTML='<b>이전 버전에서 옮기지 못한 항목이 있습니다.</b> 다시 골라 주세요: '+esc(nt.filter(function(x,i){return nt.indexOf(x)===i;}).join(", "))+' <button type="button" data-noteok="1">확인</button>';
+}
+
+/* ================= 능력치 표 ================= */
 function gRows(){
-  var r=ENT.filter(function(e){return e.src===GS.src&&e.side===GS.side;});
-  if(GS.src==="선수 고유능력"&&GS.cls)r=r.filter(function(e){return e.grade===GS.cls;});
-  if(GS.src==="코어 특성")r=r.filter(function(e){
-    return GS.cls==="MAX"?e.grade.indexOf("최대")>=0:(!GS.cls||e.grade.indexOf(GS.cls)>=0);});
-  if(GS.src==="마스터 코치")r=r.filter(function(e){return e.eff.length&&e.eff[0].cond===GS.cond;});
-  return r;
+  var r=bySrc(UI.src,ST.side);
+  if(UI.src==="선수 고유능력")return r.filter(function(e){return!UI.cls||e.cls===UI.cls;}).map(function(e){return{e:e,sub:e.cls,eff:e.eff};});
+  if(UI.src==="세 번째 고유능력")return r.filter(function(e){return!UI.cls||e.grp===UI.cls;}).map(function(e){return{e:e,sub:"",eff:e.eff};});
+  if(UI.src==="마스터 코치")return r.filter(function(e){return e.cc===(UI.cls||"risp");}).map(function(e){return{e:e,sub:cl(e.cc,ST.side),eff:e.eff};});
+  var o=[];r.forEach(function(e){(UI.cls?[UI.cls]:["n","p","l"]).forEach(function(q){var lv=RAR[q][1];
+    o.push({e:e,core:q+lv,sub:RAR[q][0]+" Lv."+lv,eff:e.lv.map(function(x){return ef(x[0],[],x[1][lv-1]);})});});});return o;
 }
-function gMode(){return GS.src==="선수 고유능력"?GS.cell:"S";}
-
-function gCell(e,a,mode){
-  var sB=[],sC=[],pB=[],pC=[];
-  e.eff.forEach(function(x){if(x.ab===a)(x.cond?sC:sB).push(x);});
-  e.effp.forEach(function(x){if(x.ab===a)(x.cond?pC:pB).push(x);});
-  var useS=mode!=="SP",useP=mode!=="S";
-  if(!((useS&&(sB.length||sC.length))||(useP&&(pB.length||pC.length))))
-    return '<td class="gv gnil">\u00b7</td>';
-  var main=[],tip=[a],body="";
-  if(useS&&sB.length)main.push(vtxt(sB[0].v));
-  if(useP&&pB.length)main.push(main.length?'<u>S\u207A '+vtxt(pB[0].v)+'</u>':vtxt(pB[0].v));
-  if(main.length){
-    body+=main.join("");
-    var bt="\uc0c1\uc2dc  "+(useS&&sB.length?vtxt(sB[0].v):"");
-    if(useP&&pB.length)bt+=(useS&&sB.length?"   S\u207A ":"")+vtxt(pB[0].v);
-    tip.push(bt);
-  }
-  var list=(useS&&sC.length)?sC:(useP?pC:[]);
-  list.forEach(function(x,k){
-    var v=vtxt(x.v),pm=null,tv=vtxt(x.v);
-    if(useS&&useP&&sC.length){
-      for(var i=0;i<pC.length;i++)if(pC[i].cond===x.cond){pm=pC[i];break;}
-      if(!pm&&pC.length===sC.length)pm=pC[k];
-    }
-    if(pm){v+=' <em>S\u207A '+vtxt(pm.v)+'</em>';tv+="   S\u207A "+vtxt(pm.v);}
-    body+='<i>'+v+' \u00b7 '+esc(x.cond)+'</i>';
-    tip.push((x.ck===1?"\uc138\ud305":"\uc0c1\ud669")+"  "+tv+"  \u2190 "+x.cond);
-  });
-  if(!main.length&&!list.length)body+='\u00b7';
-  var cls=((useS&&sC.length)||(useP&&pC.length))?" gyel":"";
-  return '<td class="gv'+cls+'" title="'+esc(tip.join("\n"))+'">'+body+'</td>';
+function gCtl(){
+  each($("kSide").children,function(b){b.setAttribute("aria-pressed",b.dataset.v===ST.side);});
+  $("kSrc").value=UI.src;
+  var o=UI.src==="선수 고유능력"?[["","전체"],["레전드","레전드"],["플래티넘","플래티넘"]]:
+    UI.src==="세 번째 고유능력"?[["","전체"]].concat(T3[ST.side].map(function(t){return[t[0],t[0]];})):
+    UI.src==="마스터 코치"?MCC.map(function(c){return[c==="risp"?"":c,cl(c,ST.side)];}):[["","등급별 최대 레벨"],["n","노멀 Lv.6"],["p","플래티넘 Lv.8"],["l","레전드 Lv.10"]];
+  if(!o.some(function(x){return x[0]===UI.cls;}))UI.cls="";
+  $("kClsL").textContent={"선수 고유능력":"분류","세 번째 고유능력":"적용 대상","마스터 코치":"발동 조건","코어 특성":"코어 등급"}[UI.src];
+  $("kCls").innerHTML=o.map(function(x){return opt(x[0],x[1],x[0]===UI.cls);}).join("");
+  $("kCellW").hidden=UI.src!=="선수 고유능력";
+  each($("kCell").children,function(b){b.setAttribute("aria-pressed",b.dataset.v===UI.cell);});
 }
-
+function vt(v){return v.map(sgn).join("/");}
+function cell(row,a){
+  var l=row.eff.filter(function(x){return x.ab===a;}),m=UI.src==="선수 고유능력"?UI.cell:"S",cond=l.some(function(x){return x.c.length;}),nm=row.e.name+" "+a;
+  if(!l.length)return'<td class="z"><span class="k-vh">효과 없음</span></td>';
+  var b=l.filter(function(x){return!x.c.length&&x.tg!=="tb"&&x.tg!=="tp";}),h="";
+  (b.length?b.slice(0,1):[]).forEach(function(x){h+=m==="SP"?'<b>'+vt(x.p)+'</b>':'<b>'+vt(x.s)+'</b>'+(m==="both"&&x.p?'<u>S+ 등급 '+vt(x.p)+'</u>':"");});
+  if(UI.open)l.forEach(function(x){if(x===b[0])return;h+='<i>'+vt(m==="SP"&&x.p?x.p:x.s)+' · '+esc(x.c.length?cls(x.c,ST.side):TG[x.tg])+'</i>';});
+  else if(l.length>b.slice(0,1).length)h+='<em>'+(b.length?"+ 조건":(vt([last(m==="SP"&&l[0].p?l[0].p:l[0].s)])+" 조건부"))+'</em>';
+  var tip=[];l.forEach(function(x){tip.push((x.c.length?cls(x.c,ST.side):"상시")+(x.tg!=="me"?" ("+TG[x.tg]+")":"")+": "+vt(x.s)+(x.p?" / S+ "+vt(x.p):""));});
+  return'<td class="v'+(cond?" c":"")+'" tabindex="0" role="button" data-tip="'+esc(a+"\n"+tip.join("\n"))+'" title="'+esc(a+"\n"+tip.join("\n"))+'" aria-label="'+esc(nm)+' 자세히">'+h+'</td>';
+}
+function where(w,row){var s=cur(w);return SLOTS.filter(function(k){var x=s[k];return x&&(row.core?x.t===row.e.id&&x.r===row.core[0]&&x.lv===+row.core.slice(1):x.id===row.e.id);});}
 function grid(){
-  if(GS.view!=="grid")return;
-  var rows=gRows(),mode=gMode(),used={};
-  rows.forEach(function(e){
-    if(mode!=="SP")e.eff.forEach(function(x){used[x.ab]=1;});
-    if(mode!=="S")e.effp.forEach(function(x){used[x.ab]=1;});
-  });
-  var cols=GORD[GS.side].filter(function(a){return used[a];});
-  $("gLab").textContent=GS.side+" · "+GS.src+" · "+rows.length+"종 / 능력치 "+cols.length+"열";
-  $("gTab").className="gtab"+(GS.showCond?"":" nocond");
-  var h='<thead><tr><th class="gname">스킬</th>';
-  cols.forEach(function(a){h+='<th title="'+esc(a)+'">'+esc(ABBR[a]||a)+'</th>';});
-  h+='</tr></thead><tbody>';
-  rows.forEach(function(e){
-    var inA=inSet("mine",e.i),inB=inSet("comp",e.i);
-    h+='<tr data-nm="'+esc(e.name)+'" class="'+(inA?"pinA ":"")+(inB?"pinB":"")+'"><td class="gname">'+esc(e.name)+
-       '<small>'+esc([e.grade,e.base].filter(Boolean).join(" · "))+'</small>'+
-       '<div class="gacts"><button type="button" class="'+(inA?"on":"")+'" data-add="mine" data-i="'+e.i+'">내</button>'+
-       '<button type="button" class="gb'+(inB?" on":"")+'" data-add="comp" data-i="'+e.i+'">비교</button></div></td>';
-    cols.forEach(function(a){h+=gCell(e,a,mode);});
-    h+='</tr>';
-  });
-  $("gTab").innerHTML=h+'</tbody>';
-  hideTip();
+  var rows=gRows(),u={};rows.forEach(function(r){r.eff.forEach(function(x){u[x.ab]=1;});});
+  var cols=ORD.filter(function(a){return u[a];}),h='<thead><tr><th scope="col">능력</th>'+cols.map(function(a){return'<th scope="col" title="'+esc(a)+'">'+esc(ABBR[a]||a)+'</th>';}).join("")+'</tr></thead><tbody>';
+  rows.forEach(function(r){
+    var bt=[["mine","내 세팅"],["comp","비교"]].map(function(p){var k=where(p[0],r);
+      return'<button type="button" class="'+p[0]+(k.length?" on":"")+'" data-add="'+p[0]+'" data-id="'+r.e.id+'"'+(r.core?' data-core="'+r.core+'"':"")+' aria-label="'+esc(r.e.name)+' '+p[1]+'에 추가">'+(k.length?"✓ ":"+ ")+p[1]+'</button>';}).join("");
+    h+='<tr data-nm="'+esc(r.e.name)+'"><th scope="row"><b>'+esc(r.e.name)+'</b>'+(r.sub?'<small>'+esc(r.sub)+'</small>':"")+'<div class="k-add">'+bt+'</div></th>'+cols.map(function(a){return cell(r,a);}).join("")+'</tr>';});
+  var y=$("kTabW").scrollTop,x=$("kTabW").scrollLeft;$("kTab").innerHTML=h+'</tbody>';$("kTabW").scrollTop=y;$("kTabW").scrollLeft=x;
+  $("kTabN").textContent=SIDE[ST.side]+" "+rows.length+"종";hideTip();
 }
-
-/* 셀을 눌러 조건 보기 (모바일에서 마우스오버 대체) */
-function hideTip(){
-  var t=$("gTip");if(t){t.hidden=true;t.innerHTML="";}
-  var sel=$("gTab").querySelector("td.gsel");if(sel)sel.classList.remove("gsel");
-}
+function hideTip(){$("kPop").hidden=true;var s=$("kTab").querySelector(".sel");if(s)s.classList.remove("sel");}
 function showTip(td){
-  var prev=$("gTab").querySelector("td.gsel");
-  if(prev===td){hideTip();return;}
-  if(prev)prev.classList.remove("gsel");
-  td.classList.add("gsel");
-  var lines=(td.getAttribute("title")||"").split("\n"),ab=lines.shift()||"";
-  var nm=(td.parentNode&&td.parentNode.dataset.nm)||"";
-  var h='<button type="button" class="x" data-tipclose="1" aria-label="닫기">\u00d7</button>';
-  h+='<p class="t">'+esc(nm)+' <u>\u00b7 '+esc(ab)+'</u></p>';
-  lines.forEach(function(L){
-    var tag="",rest=L;
-    var m=L.match(/^(\uc0c1\uc2dc|\uc138\ud305|\uc0c1\ud669)\s+([\s\S]*)$/);
-    if(m){tag=m[1];rest=m[2];}
-    var parts=rest.split("\u2190");
-    h+='<p class="l"><span>'+esc(tag)+'</span><span style="flex:1"><i>'+esc(parts[0].trim())+'</i>'+
-       (parts[1]?'<em>'+esc(parts[1].trim())+'</em>':'')+'</span></p>';
-  });
-  $("gTip").innerHTML=h;
-  $("gTip").hidden=false;
+  if(td.classList.contains("sel")){hideTip();return;}hideTip();td.classList.add("sel");
+  var l=td.dataset.tip.split("\n"),a=l.shift();
+  $("kPop").innerHTML='<button type="button" data-popx="1" aria-label="닫기">×</button><b>'+esc(td.parentNode.dataset.nm)+' · '+esc(a)+'</b><dl>'+l.map(function(s){var i=s.lastIndexOf(": ");
+    return'<dt>'+esc(s.slice(0,i))+'</dt><dd>'+esc(s.slice(i+2))+'</dd>';}).join("")+'</dl>';$("kPop").hidden=false;
 }
-$("gTab").addEventListener("click",function(ev){
-  var t=ev.target;
-  while(t&&t!==this&&t.tagName!=="TD")t=t.parentNode;
-  if(!t||t.tagName!=="TD")return;
-  if(t.className.indexOf("gv")<0||!t.getAttribute("title")){hideTip();return;}
-  showTip(t);
+
+/* ================= 추가 · 교체 · 되돌리기 ================= */
+var toastT;
+function toast(msg,un){
+  $("kToast").innerHTML='<span>'+esc(msg)+'</span>'+(un?'<button type="button" data-undo="1">되돌리기</button>':"");$("kToast").hidden=false;
+  clearTimeout(toastT);toastT=setTimeout(function(){$("kToast").hidden=true;undo=null;},9000);
+}
+function edit(fn,msg){var b=clone({b:ST.b,p:ST.p,side:ST.side});fn();save();undo={st:b,ver:ver};all();if(msg)toast(msg,1);}
+function lab2(w){return w==="mine"?"내 세팅":"비교 세팅";}
+function route(e){return{"선수 고유능력":["p1","p2","p3"],"세 번째 고유능력":["c1t","c2t","c3t","c4t"],"마스터 코치":["c1m","c2m","c3m","c4m"],"코어 특성":["co1","co2","co3"]}[e.src];}
+function nameOf(s,k){if(!s)return"비어 있음";if(/^co/.test(k)){return s.t?BY[s.t].name+(s.r?" "+RAR[s.r][0]:"")+(s.lv?" Lv."+s.lv:""):"비어 있음";}
+  return s.id?BY[s.id].name+(BY[s.id].src==="마스터 코치"?" · "+cl(BY[s.id].cc,ST.side):"")+(s.g==="SP"?" S+":""):"비어 있음";}
+function put(w,k,e,core){
+  var old=cur(w)[k],full=old&&(old.id||old.t);
+  edit(function(){cur(w)[k]=core?Object.assign({},old||{},{t:e.id,r:core[0],lv:+core.slice(1)}):e.src==="선수 고유능력"?{id:e.id,g:"S"}:{id:e.id};},
+    lab2(w)+" "+slotLab(k)+(full?"을(를) "+e.name+"(으)로 바꿨습니다.":"에 "+e.name+"을(를) 넣었습니다."));
+}
+function addTo(w,id,core){
+  var e=BY[id],ks=route(e),s=cur(w),free=ks.filter(function(k){return!s[k]||!(s[k].id||s[k].t);});
+  if(e.src==="선수 고유능력"){var d=ks.filter(function(k){return s[k]&&s[k].id===id;})[0];if(d){toast(lab2(w)+" "+slotLab(d)+"에 이미 있습니다. 빼려면 아래 입력칸에서 ‘없음’을 고르세요.");return;}}
+  if(free.length&&!/^c\d/.test(ks[0])){put(w,free[0],e,core);return;}
+  var dl=$("kDlg");dl.dataset.w=w;dl.dataset.id=id;dl.dataset.core=core||"";
+  $("kDlgT").textContent=lab2(w)+": "+e.name;
+  $("kDlgP").textContent=/^c\d/.test(ks[0])?"어느 코치에게 넣을까요?":"빈 칸이 없습니다. 바꿀 칸을 고르세요.";
+  $("kDlgL").innerHTML=ks.map(function(k){return'<button type="button" data-put="'+k+'"><b>'+esc(slotLab(k))+'</b><span>'+esc(nameOf(s[k],k))+'</span></button>';}).join("");
+  if(dl.showModal)dl.showModal();else dl.setAttribute("open","");
+}
+
+/* ================= 도감 ================= */
+var ALIAS=[[/플레티넘|플리티넘|플레티늄/g,"플래티넘"],[/노말/g,"노멀"],[/레카/g,"레전드"]];
+function hit(e){var f=UI.f;
+  if(f.sd&&e.sd&&e.sd!==f.sd)return false;if(f.src&&e.src!==f.src)return false;
+  if(f.ab&&!hasAb(e,f.ab))return false;
+  if(f.q){var q=f.q.toLowerCase();ALIAS.forEach(function(a){q=q.replace(a[0],a[1]);});
+    var t=[e.name,e.cls,e.src,e.raw,e.rawp,e.scope,e.memo,e.lv?"노멀 플래티넘 레전드":"",e.eff.map(function(x){return x.ab+" "+cls(x.c,e.sd);}).join(" ")].join(" ").toLowerCase();
+    if(!q.split(/\s+/).every(function(w){return t.indexOf(w)>=0;}))return false;}
+  return true;}
+function hasAb(e,a){return e.eff.some(function(x){return x.ab===a&&(UI.f.cond||!x.c.length);});}
+function abBtn(a){return'<button type="button" class="k-ab" data-ab="'+esc(a)+'">'+esc(a)+'</button>';}
+function card(e){
+  var h='<article class="k-card"><header><h4>'+esc(e.name)+'</h4><span>'+esc([SIDE[e.sd],e.cls,e.cc&&cl(e.cc,e.sd)].filter(Boolean).join(" · "))+'</span></header>';
+  if(e.lv){
+    var L=[1,2,3,4,5,6,7,8,10];
+    h+=e.lv.map(function(x){return'<div class="k-lv">'+abBtn(x[0])+'<ol>'+L.map(function(i){return'<li'+(i===6||i===8||i===10?' class="m"':"")+'><small>Lv.'+i+'</small>'+sgn(x[1][i-1])+'</li>';}).join("")+'</ol></div>';}).join("")+
+      '<p class="k-sc">최대: 노멀 Lv.6 · 플래티넘 Lv.8 · 레전드 Lv.10 (Lv.9 수치 미확인)</p>';
+  }else if(e.eff.length){
+    var sp=!!e.rawp;
+    h+='<table class="k-ef"><thead><tr><th scope="col">효과</th><th scope="col">'+(sp?"S":"수치")+'</th>'+(sp?'<th scope="col">S+</th><th scope="col">증가</th>':"")+'</tr></thead><tbody>'+e.eff.map(function(x){
+      var st=x.c.map(function(i){return C[i].st;}).filter(Boolean)[0],sub=[x.need?x.need+"세트":"",x.c.length?cls(x.c,e.sd):"",x.tg!=="me"?"대상: "+TG[x.tg]:""].filter(Boolean).join(" · "),hd='<th scope="row">'+abBtn(x.ab)+(sub?'<small'+(x.c.length?' class="c"':"")+'>'+esc(sub)+'</small>':"")+'</th>';
+      function col(v){return'<td>'+(v.length>1&&st?v.map(function(n,i){return'<span><small>'+st[i]+'</small>'+sgn(n)+'</span>';}).join(""):vt(v))+'</td>';}
+      return'<tr>'+hd+col(x.s)+(sp?col(x.p)+'<td class="g">'+x.p.map(function(n,i){return'<span>'+(n-x.s[i]?sgn(n-x.s[i]):"0")+'</span>';}).join("")+'</td>':"")+'</tr>';}).join("")+'</tbody></table>';
+  }else h+='<p>'+esc(e.raw)+'</p>';
+  if(e.scope)h+='<p class="k-sc">적용: '+esc(e.scope)+'</p>';
+  if(e.memo)h+='<p class="k-sc">'+esc(e.memo)+'</p>';
+  if(e.rawp)h+='<details><summary>원문 보기</summary><p><b>S</b> '+esc(e.raw)+'</p><p><b>S+</b> '+esc(e.rawp)+'</p></details>';
+  return h+'</article>';
+}
+function codex(){
+  var f=UI.f,l=E.filter(hit),q=f.q.toLowerCase(),h="",c="";
+  if(q)l=l.map(function(e,i){var n=e.name.toLowerCase();return[n===q?0:n.indexOf(q)>=0?1:2,i,e];}).sort(function(a,b){return a[0]-b[0]||a[1]-b[1];}).map(function(x){return x[2];});
+  $("kCnt").textContent=l.length+"종";
+  if(!l.length)h='<p class="k-empty">맞는 항목이 없습니다. 조건을 줄여 보세요.</p>';
+  else if(q)h='<div class="k-cards">'+l.map(card).join("")+'</div>';
+  else SRC.forEach(function(s){var g=l.filter(function(e){return e.src===s;});if(g.length)h+='<h3>'+s+' <small>'+g.length+'종</small></h3><div class="k-cards">'+g.map(card).join("")+'</div>';});
+  if(f.ab){var gr=GRP.filter(function(g){return g[1].indexOf(f.ab)>=0;})[0],sib=gr[1].filter(function(a){return a!==f.ab;}),
+    m=E.filter(function(e){return(!f.sd||!e.sd||e.sd===f.sd)&&!hasAb(e,f.ab)&&sib.some(function(a){return hasAb(e,a);});});
+    if(m.length)h+='<h3>비슷한 유형 <small>'+esc(gr[0])+' 계열 '+m.length+'종</small></h3><div class="k-cards">'+m.map(card).join("")+'</div>';}
+  $("kList").innerHTML=h;
+  [["sd",SIDE[f.sd]],["src",f.src],["ab",f.ab],["q",f.q&&"“"+f.q+"”"],["cond",f.cond?"":"상시 효과만"]].forEach(function(x){if(x[1])c+='<button type="button" data-rm="'+x[0]+'" aria-label="'+esc(x[1])+' 필터 해제">'+esc(x[1])+' ×</button>';});
+  $("kChips").innerHTML=c+(c?'<button type="button" class="all" data-rm="all">모두 초기화</button>':"");
+  each($("kfSide").children,function(b){b.setAttribute("aria-pressed",b.dataset.v===f.sd);});
+  $("kfSrc").value=f.src;$("kfAb").value=f.ab;$("kfCond").checked=f.cond;if($("kfQ").value.trim()!==f.q)$("kfQ").value=f.q;
+}
+
+/* ================= 그리기 · 이벤트 ================= */
+function all(){if(UI.view==="list"){codex();return;}gCtl();grid();form();inputs();result();}
+function view(v){UI.view=v;each($("kView").children,function(b){b.setAttribute("aria-pressed",b.dataset.v===v);});
+  $("kListV").hidden=v!=="list";$("kGridV").hidden=v!=="grid";$("kBar").hidden=v!=="grid"||$("tab-abil").hidden;try{localStorage.setItem("cpy-abview",v);}catch(e){}all();}
+function setIn(k,v){ST[ST.side].in[k]=v===""?(IN[k].d||null):v;save();inputs();result();}
+var root=$("tab-abil");
+root.addEventListener("click",function(ev){
+  var t=ev.target.closest("button,td[data-tip]");if(!t){if(!ev.target.closest("#kPop"))hideTip();return;}var d=t.dataset;
+  if(d.tip!==undefined){showTip(t);return;}
+  if(d.popx){hideTip();return;}
+  if(t.parentNode.id==="kView")return view(d.v);
+  if(t.parentNode.id==="kSide"){ST.side=d.v;save();return all();}
+  if(t.parentNode.id==="kCell"){UI.cell=d.v;gCtl();return grid();}
+  if(t.parentNode.id==="kMode"){ST.mode=d.v;save();inputs();return result();}
+  if(t.parentNode.id==="kfSide"){UI.f.sd=d.v;return codex();}
+  if(d.add)return addTo(d.add,d.id,d.core);
+  if(d.put){var dl=$("kDlg");dl.close?dl.close():dl.removeAttribute("open");return put(dl.dataset.w,d.put,BY[dl.dataset.id],dl.dataset.core);}
+  if(d.dlgx){$("kDlg").close?$("kDlg").close():$("kDlg").removeAttribute("open");return;}
+  if(d.gk)return edit(function(){cur(d.gw)[d.gk].g=d.gv;});
+  if(d.base){var b=ST[ST.side].in.base.split("");b[d.base]=b[d.base]==="1"?"0":"1";setIn("base",b.join(""));var n=$("kSitIn").querySelector('[data-base="'+d.base+'"]');if(n)n.focus();return;}
+  if(d.act==="copy")return edit(function(){ST[ST.side].comp=clone(cur("mine"));},"내 세팅을 비교 세팅으로 복사했습니다.");
+  if(d.act==="cm"||d.act==="cc")return edit(function(){ST[ST.side][d.act==="cm"?"mine":"comp"]={};},(d.act==="cm"?"내":"비교")+" 세팅을 비웠습니다.");
+  if(d.undo){if(undo&&undo.ver===ver){ST.b=undo.st.b;ST.p=undo.st.p;ST.side=undo.st.side;undo=null;save();all();toast("되돌렸습니다.");}else toast("이후에 다른 변경이 있어 되돌릴 수 없습니다.");return;}
+  if(d.go){var g=d.go.split(":"),el;if(g[0]==="in"){if(IN[g[1]].g!=="who"&&ST.mode!=="sit"){ST.mode="sit";save();inputs();result();}el=$("kin-"+g[1]);}
+    else{if(UI.onlyChg){UI.onlyChg=false;$("kChg").checked=false;form();}el=$("kForm").querySelector('[data-w="'+g[1]+'"][data-k="'+g[2]+'"]:last-of-type');}
+    if(el){el.scrollIntoView({block:"center"});el.focus({preventScroll:true});}return;}
+  if(d.noteok){ST.note=[];save();return result();}
+  if(d.ab!==undefined){UI.f.ab=d.ab;codex();$("kChips").scrollIntoView({block:"start"});return;}
+  if(d.rm){if(d.rm==="all")UI.f={sd:"",ab:"",q:"",src:"",cond:true};else UI.f[d.rm]=d.rm==="cond"?true:"";return codex();}
+  if(d.jump){$("kResBox").scrollIntoView({block:"start"});$("kResBox").focus({preventScroll:true});}
 });
-document.addEventListener("click",function(ev){
-  var t=ev.target;
-  if(t&&t.dataset&&t.dataset.tipclose){hideTip();return;}
-  var n=t;
-  while(n&&n!==document.body){
-    if(n.id==="gTab"||n.id==="gTip")return;
-    n=n.parentNode;
-  }
-  hideTip();
+root.addEventListener("keydown",function(ev){if((ev.key==="Enter"||ev.key===" ")&&ev.target.dataset&&ev.target.dataset.tip!==undefined){ev.preventDefault();showTip(ev.target);}
+  if(ev.key==="Escape")hideTip();});
+root.addEventListener("change",function(ev){var t=ev.target,d=t.dataset;
+  if(d.k)return edit(function(){
+    var s=clone(cur(d.w)[d.k]||{}),v=t.value;
+    if(d.f==="id"){if(!v)s={};else{var e=BY[v];s=e.src==="선수 고유능력"?{id:v,g:s.g||"S"}:e.src==="마스코트"?{id:v,n:s.n==null?null:s.n}:{id:v};}}
+    else if(d.f==="n")s.n=v===""?null:+v;
+    else if(d.f==="lv")s.lv=v?+v:null;
+    else if(d.f==="r"){s.r=v||null;if(!v)s.lv=null;else if(!s.lv)s.lv=RAR[v][1];else if(s.lv>RAR[v][1]){s.lv=null;setTimeout(function(){toast(RAR[v][0]+" 코어는 Lv."+RAR[v][1]+"까지입니다. 레벨을 다시 골라 주세요.",1);},0);}}
+    else s[d.f]=v||null;
+    if(norm(s))cur(d.w)[d.k]=s;else delete cur(d.w)[d.k];});
+  if(d.in)return setIn(d.in,t.value);
+  if(t.id==="kSrc"){UI.src=t.value;UI.cls="";gCtl();return grid();}
+  if(t.id==="kCls"){UI.cls=t.value;return grid();}
+  if(t.id==="kOpen"){UI.open=t.checked;return grid();}
+  if(t.id==="kWild"){ST.wild=t.checked;save();return result();}
+  if(t.id==="kDiffOnly"){UI.onlyDiff=t.checked;return result();}
+  if(t.id==="kChg"){UI.onlyChg=t.checked;return form();}
+  if(t.id==="kfSrc"){UI.f.src=t.value;return codex();}
+  if(t.id==="kfAb"){UI.f.ab=t.value;return codex();}
+  if(t.id==="kfCond"){UI.f.cond=t.checked;return codex();}
 });
+$("kfQ").addEventListener("input",function(){UI.f.q=this.value.trim();codex();});
+$("kfSrc").innerHTML=opt("","전체")+SRC.map(function(s){return opt(s,s);}).join("");
+$("kfAb").innerHTML=opt("","전체")+GRP.map(function(g){return'<optgroup label="'+g[0]+'">'+g[1].map(function(a){return opt(a,a);}).join("")+'</optgroup>';}).join("");
+$("kRange").textContent=SRC.map(function(s){return s+" "+E.filter(function(e){return e.src===s;}).length+"종";}).join(" · ");
 
-function gSync(){
-  var player=GS.src==="선수 고유능력",mc=GS.src==="마스터 코치",core=GS.src==="코어 특성";
-  $("gClsWrap").hidden=!(player||core);
-  if(player)$("gCls").innerHTML='<option value="">전체</option><option value="레전드">레전드</option><option value="플래티넘">플래티넘</option>';
-  else if(core)$("gCls").innerHTML='<option value="MAX">최대 레벨만</option><option value="">전체 레벨</option>'+
-    '<option value="노멀 최대">노멀 Lv.6</option><option value="플래티넘 최대">플래티넘 Lv.8</option>'+
-    '<option value="레전드 최대">레전드 Lv.10</option>';
-  if(player||core)$("gCls").value=GS.cls;
-  $("gCondWrap").hidden=!mc;
-  var active=player?GS.cell:"S";
-  Array.prototype.forEach.call($("gCell").children,function(b){
-    b.disabled=!player;b.style.opacity=player?"":"0.45";
-    b.setAttribute("aria-pressed",b.dataset.v===active?"true":"false");});
-  if(mc){
-    var cs=gMcConds();
-    if(cs.indexOf(GS.cond)<0)GS.cond=cs[0]||"";
-    $("gCond").innerHTML=cs.map(function(c){
-      return '<option value="'+esc(c)+'"'+(c===GS.cond?' selected':'')+'>'+esc(c)+'</option>';}).join("");
-  }
-}
-function gView(v){
-  GS.view=v;
-  Array.prototype.forEach.call($("abView").children,function(b){
-    b.setAttribute("aria-pressed",b.dataset.v===v?"true":"false");});
-  $("viewList").hidden=v!=="list";
-  $("viewGrid").hidden=v!=="grid";
-  try{localStorage.setItem("cpy-abview",v);}catch(e){}
-  if(v==="grid")gSync();
-  render();
-}
-Array.prototype.forEach.call($("abView").children,function(b){
-  b.onclick=function(){gView(b.dataset.v);};});
-Array.prototype.forEach.call($("gSide").children,function(b){
-  b.onclick=function(){Array.prototype.forEach.call($("gSide").children,function(x){
-    x.setAttribute("aria-pressed","false");});
-    b.setAttribute("aria-pressed","true");GS.side=b.dataset.v;
-    save();setBuild();setSync();setDiff();gSync();grid();};});
-$("gShowCond").onchange=function(){GS.showCond=this.checked;grid();};
-function segWire(id,key,after){
-  Array.prototype.forEach.call($(id).children,function(b){
-    b.onclick=function(){
-      Array.prototype.forEach.call($(id).children,function(x){x.setAttribute("aria-pressed","false");});
-      b.setAttribute("aria-pressed","true");GS[key]=b.dataset.v;save();if(after)after();};});
-}
-segWire("sBasis","basis",function(){$("sitBox").hidden=GS.basis!=="sit";setDiff();});
-segWire("sGrade","grade",function(){setDiff();});
-Array.prototype.forEach.call($("gCell").children,function(b){
-  b.onclick=function(){GS.cell=b.dataset.v;gSync();grid();};});
-$("gSrc").onchange=function(){GS.src=this.value;GS.cls=(GS.src==="코어 특성")?"MAX":"";gSync();grid();};
-$("gCls").onchange=function(){GS.cls=this.value;grid();};
-$("gCond").onchange=function(){GS.cond=this.value;grid();};
-
-var BUILD="v13 \u00b7 2026-12-24";
-window.addEventListener("load",function(){
-  var bt=$("buildTag");if(bt)bt.textContent="\ube4c\ub4dc "+BUILD;});
-
-var TK="cpy-tab";
-function tab(n){
-  Array.prototype.forEach.call($("tabnav").children,function(b){
-    b.setAttribute("aria-pressed",b.dataset.tab===n?"true":"false");});
-  $("tab-cut").hidden=n!=="cut";
-  $("tab-abil").hidden=n!=="abil";
-  try{localStorage.setItem(TK,n);}catch(e){}
-  window.scrollTo(0,0);
-}
-Array.prototype.forEach.call($("tabnav").children,function(b){
-  b.onclick=function(){tab(b.dataset.tab);};});
-var t0="cut";try{t0=localStorage.getItem(TK)||"cut";}catch(e){}
-tab(t0==="abil"?"abil":"cut");
-if(SAVED&&SAVED.sit)for(var sk in SAVED.sit)if(sk in GS.sit)GS.sit[sk]=SAVED.sit[sk];
-if(SAVED&&SAVED.basis)GS.basis=SAVED.basis;
-if(SAVED&&SAVED.grade)GS.grade=SAVED.grade;
-["sBasis|basis","sGrade|grade"].forEach(function(p){
-  var q=p.split("|");
-  Array.prototype.forEach.call($(q[0]).children,function(b){
-    b.setAttribute("aria-pressed",b.dataset.v===GS[q[1]]?"true":"false");});
-});
-if(SAVED&&(SAVED.side==="타자"||SAVED.side==="투수")){
-  GS.side=SAVED.side;
-  Array.prototype.forEach.call($("gSide").children,function(b){
-    b.setAttribute("aria-pressed",b.dataset.v===GS.side?"true":"false");});
-}
-gSync();setBuild();sitWire();$("sitBox").hidden=GS.basis!=="sit";
-var v0="grid";try{v0=localStorage.getItem("cpy-abview")||"grid";}catch(e){}
-gView(v0==="list"?"list":"grid");
-
-render();
+function tab(n){each($("tabnav").children,function(b){b.setAttribute("aria-pressed",b.dataset.tab===n);});
+  $("tab-cut").hidden=n!=="cut";root.hidden=n!=="abil";$("kBar").hidden=n!=="abil"||UI.view!=="grid";
+  try{localStorage.setItem("cpy-tab",n);}catch(e){}window.scrollTo(0,0);}
+each($("tabnav").children,function(b){b.onclick=function(){tab(b.dataset.tab);};});
+var t0="cut";try{t0=localStorage.getItem("cpy-tab")||"cut";}catch(e){}
+save();view(UI.view);tab(t0==="abil"?"abil":"cut");
+if("IntersectionObserver"in window)new IntersectionObserver(function(e){$("kBar").classList.toggle("off",e[0].isIntersecting);},{rootMargin:"-10% 0px -25% 0px"}).observe($("kResBox"));
+window.addEventListener("load",function(){$("buildTag").textContent="빌드 "+BUILD;});
 })();
 </script>
 
